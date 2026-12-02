@@ -44,6 +44,14 @@ export const rodionskillData = {
         { skillName: "Excruciating Study", icon: "IDs/Rodion/Icons/Dieci/Skill3.webp", skillNum: "Skill 3" },
         { skillName: "Fixated Study", icon: "IDs/Rodion/Icons/Dieci/Defense.webp", skillNum: "Defense" }
     ] satisfies Skill[],
+    HauteRodion: [
+        { skillName: "Retouche", icon: "IDs/Rodion/Icons/Haute/Skill1.webp", skillNum: "Skill 1"},
+        { skillName: "Patterning", icon: "IDs/Rodion/Icons/Haute/Skill1_2.webp", skillNum: "Skill 1-2"},
+        { skillName: "Pin and Trim Along the Patterns", icon: "IDs/Rodion/Icons/Haute/Skill2.webp", skillNum: "Skill 2"},
+        { skillName: "Cutout", icon: "IDs/Rodion/Icons/Haute/Skill2_2.webp", skillNum: "Skill 2-2"},
+        { skillName: "Coupez dans le Biais", icon: "IDs/Rodion/Icons/Haute/Skill3.webp", skillNum: "Skill 3"},
+        { skillName: "Trimming", icon: "IDs/Rodion/Icons/Haute/Defense.webp", skillNum: "Defense"},
+    ] satisfies Skill[],
     HeishouRodion: [
         { skillName: "Serpent Glint", icon: "IDs/Rodion/Icons/Heishou/Skill1.webp", skillNum: "Skill 1" },
         { skillName: "Snake Fang", icon: "IDs/Rodion/Icons/Heishou/Skill2.webp", skillNum: "Skill 2" },

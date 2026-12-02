@@ -89,10 +89,39 @@ export const sinclairskillData = {
         { skillName: "Self-destructive Purge", icon: "IDs/Sinclair/Icons/NCorp/Skill3.webp", skillNum: "Skill 3" },
         { skillName: "Enough...", icon: "IDs/Sinclair/Icons/NCorp/Defense.webp", skillNum: "Defense" }
     ],
+    RougeSinclair: [
+        { skillName: "La Pulsion", icon: "IDs/Sinclair/Icons/Rouge/Skill1.webp", skillNum: "Skill 1" },
+        { skillName: "Je vous aide", icon: "IDs/Sinclair/Icons/Rouge/Skill1_2.webp", skillNum: "Skill 1-2" },
+        { skillName: "Je m'expulse", icon: "IDs/Sinclair/Icons/Rouge/Skill1_3.webp", skillNum: "Skill 1-3" },
+        { skillName: "L'Appétit", icon: "IDs/Sinclair/Icons/Rouge/Skill2.webp", skillNum: "Skill 2" },
+        { skillName: "Je m'abjecte", icon: "IDs/Sinclair/Icons/Rouge/Skill2_2.webp", skillNum: "Skill 2-2" },
+        { skillName: "La Demande", icon: "IDs/Sinclair/Icons/Rouge/Skill2_3.webp", skillNum: "Skill 2-3" },
+        { skillName: "Le Baptême rouge", icon: "IDs/Sinclair/Icons/Rouge/Skill3.webp", skillNum: "Skill 3" },
+        { skillName: "Le Manque-á-être", icon: "IDs/Sinclair/Icons/Rouge/Skill3_2.webp", skillNum: "Skill 3-2" },
+        { skillName: "La Voracité", icon: "IDs/Sinclair/Icons/Rouge/Skill3_3.webp", skillNum: "Skill 3-3" },
+        { skillName: "La Castration", icon: "IDs/Sinclair/Icons/Rouge/Skill3_4.webp", skillNum: "Skill 3-4" },
+        { skillName: "La Fuite", icon: "IDs/Sinclair/Icons/Rouge/Defense.webp", skillNum: "Defense" },
+        { skillName: "La Garde", icon: "IDs/Sinclair/Icons/Rouge/Defense2.webp", skillNum: "Defense 2" },
+        { skillName: "Le Trait unaire", icon: "IDs/Sinclair/Icons/Rouge/Defense3.webp", skillNum: "Defense 3" },
+    ],
     ThumbSinclair: [
         { skillName: "Adherence to Propriety.", icon: "IDs/Sinclair/Icons/Thumb/Skill1.webp", skillNum: "Skill 1" },
         { skillName: "Respect the Thumb.", icon: "IDs/Sinclair/Icons/Thumb/Skill2.webp", skillNum: "Skill 2" },
         { skillName: "Thruster Compression", icon: "IDs/Sinclair/Icons/Thumb/Skill3.webp", skillNum: "Skill 3" },
         { skillName: "Ferrous Guard", icon: "IDs/Sinclair/Icons/Thumb/Defense.webp", skillNum: "Defense" }
+    ],
+    WedgeSinclair: [
+        { skillName: "Collision", icon: "IDs/Sinclair/Icons/Wedge/Skill1.webp", skillNum: "Skill 1" },
+        { skillName: "Riding the Tide of the Offensive", icon: "IDs/Sinclair/Icons/Wedge/Skill2.webp", skillNum: "Skill 2" },
+        { skillName: "Speared Sweep", icon: "IDs/Sinclair/Icons/Wedge/Skill3.webp", skillNum: "Skill 3" },
+        { skillName: "I'll Run You Through Quick & True", icon: "IDs/Sinclair/Icons/Wedge/Skill3_2.webp", skillNum: "Skill 3-2" },
+        { skillName: "Catch Breath", icon: "IDs/Sinclair/Icons/Wedge/Defense.webp", skillNum: "Defense" },
+    ],
+    WIPSinclair: [
+        { skillName: "???", icon: "Concept/WIP.png", skillNum: "Skill 1" },
+        { skillName: "???", icon: "Concept/WIP.png", skillNum: "Skill 2" },
+        { skillName: "???", icon: "Concept/WIP.png", skillNum: "Skill 3" },
+        { skillName: "???", icon: "Concept/WIP.png", skillNum: "Defense" },
     ]
 };
+//# sourceMappingURL=Sinclair.js.map

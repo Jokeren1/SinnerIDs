@@ -101,6 +101,16 @@ export const outisskillData = {
         { skillName: "Rip Dimension", icon: "IDs/Outis/Icons/WCorp/Skill3.webp", skillNum: "Skill 3" },
         { skillName: "Deploy Plasma", icon: "IDs/Outis/Icons/WCorp/Defense.webp", skillNum: "Defense" }
     ] satisfies Skill[],
+    WedgeOutis: [
+        { skillName: "High-speed Stabbing", icon: "IDs/Outis/Icons/Wedge/Skill1.webp", skillNum: "Skill 1" },
+        { skillName: "Sparking Spear", icon: "IDs/Outis/Icons/Wedge/Skill2.webp", skillNum: "Skill 2" },
+        { skillName: "Transpierce", icon: "IDs/Outis/Icons/Wedge/Skill3.webp", skillNum: "Skill 3" },
+        { skillName: "Assume Wedge Formation", icon: "IDs/Outis/Icons/Wedge/Skill3_2.webp", skillNum: "Skill 3-2" },
+        { skillName: "… All units, engage for collision.", icon: "IDs/Outis/Icons/Wedge/Skill3_3.webp", skillNum: "Skill 3-3" },
+        { skillName: "The Wedge in the Wake of Dawnbreak", icon: "IDs/Outis/Icons/Wedge/Skill3_4.webp", skillNum: "Skill 3-4" },
+        { skillName: "Catch breath", icon: "IDs/Outis/Icons/Wedge/Defense.webp", skillNum: "Defense" },
+        { skillName: "Step Aside.", icon: "IDs/Outis/Icons/Wedge/Defense2.webp", skillNum: "Defense 2" },
+    ] satisfies Skill[],
     ButlerOutis: [
         { skillName: "Knocking", icon: "IDs/Outis/Icons/Butler/Skill1.webp", skillNum: "Skill 1" },
         { skillName: "Dusting", icon: "IDs/Outis/Icons/Butler/Skill2.webp", skillNum: "Skill 2" },

@@ -39,6 +39,13 @@ export const heathcliffskillData = {
         { skillName: "Combat Poise", icon: "IDs/Heathcliff/Icons/FullStop/Defense.webp", skillNum: "Defense" },
         { skillName: "Taking Cover", icon: "IDs/Heathcliff/Icons/FullStop/Defense2.webp", skillNum: "Defense 2" }
     ] satisfies Skill[],
+    RougeHeathcliff: [
+        { skillName: "Bla Bla Warp Bla, Yap Yap Weft Yap", icon: "IDs/Heathcliff/Icons/Rouge/Skill1.webp", skillNum: "Skill 1" },
+        { skillName: "Stitch! Per! Inch!", icon: "IDs/Heathcliff/Icons/Rouge/Skill2.webp", skillNum: "Skill 2" },
+        { skillName: "Pick stitch too obvious, you say?! I'll pick-stitch your bum!", icon: "IDs/Heathcliff/Icons/Rouge/Skill3.webp", skillNum: "Skill 3" },
+        { skillName: "Double stitching past the side seam? Double-needle! Rejected!", icon: "IDs/Heathcliff/Icons/Rouge/Skill3_2.webp", skillNum: "Skill 3-2" },
+        { skillName: "Gnnnngh...", icon: "IDs/Heathcliff/Icons/Rouge/Defense.webp", skillNum: "Defense" },
+    ] satisfies Skill[],
     HeishouHeathcliff: [
         { skillName: "Peck 'em", icon: "IDs/Heathcliff/Icons/Heishou/Skill1.webp", skillNum: "Skill 1" },
         { skillName: "Mutilating Talons", icon: "IDs/Heathcliff/Icons/Heishou/Skill2.webp", skillNum: "Skill 2" },

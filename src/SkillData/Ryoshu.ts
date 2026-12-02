@@ -53,6 +53,13 @@ export const ryoshuskillData = {
         { skillName: "Receiving Arts 2: S.Y.N.C.", icon: "IDs/Ryoshu/Icons/Butler/Skill3.webp", skillNum: "Skill 3" },
         { skillName: "Mediocre", icon: "IDs/Ryoshu/Icons/Butler/Defense.webp", skillNum: "Defense" }
     ] satisfies Skill[],
+    NoirRyoshu: [
+        { skillName: "You, Revolting Thing.", icon: "IDs/Ryoshu/Icons/Noir/Skill1.webp", skillNum: "Skill 1" },
+        { skillName: "Come and Try It On", icon: "IDs/Ryoshu/Icons/Noir/Skill2.webp", skillNum: "Skill 2" },
+        { skillName: "Triple Stamped Stitching", icon: "IDs/Ryoshu/Icons/Noir/Skill3.webp", skillNum: "Skill 3" },
+        { skillName: "Single Kick - Couture Multiple", icon: "IDs/Ryoshu/Icons/Noir/Skill3_2.webp", skillNum: "Skill 3-2" },
+        { skillName: "Tch. Stupid Customer. You're Wrinkling the Merchandise!", icon: "IDs/Ryoshu/Icons/Noir/Defense.webp", skillNum: "Defense" },
+    ] satisfies Skill[],
     HeishouRyoshu: [
         { skillName: "Blinkstep", icon: "IDs/Ryoshu/Icons/Heishou/Skill1.webp", skillNum: "Skill 1" },
         { skillName: "As Written", icon: "IDs/Ryoshu/Icons/Heishou/Skill2.webp", skillNum: "Skill 2" },

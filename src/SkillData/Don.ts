@@ -43,6 +43,14 @@ export const donskillData = {
         { skillName: "Salut!", icon: "IDs/Don/Icons/CinqS/Skill3.webp", skillNum: "Skill 3" },
         { skillName: "Défensive", icon: "IDs/Don/Icons/CinqS/Defense.webp", skillNum: "Defense" }
     ] satisfies Skill[],
+    NoirDon: [
+        { skillName: "Cometh the Nail", icon: "IDs/Don/Icons/Noir/Skill1.webp", skillNum: "Skill 1" },
+        { skillName: "Judgment!", icon: "IDs/Don/Icons/Noir/Skill1_2.webp", skillNum: "Skill 1-2" },
+        { skillName: "Summoneth the Nail", icon: "IDs/Don/Icons/Noir/Skill2.webp", skillNum: "Skill 2" },
+        { skillName: "I Sever Thine Advent!", icon: "IDs/Don/Icons/Noir/Skill3.webp", skillNum: "Skill 3" },
+        { skillName: "With Each Smite, I Sever Thine Advent!", icon: "IDs/Don/Icons/Noir/Skill3_2.webp", skillNum: "Skill 3-2" },
+        { skillName: "Witness Ye in Silence", icon: "IDs/Don/Icons/Noir/Defense.webp", skillNum: "Defense" },
+    ] satisfies Skill[],
     HeishouDon: [
         { skillName: "Breakthrough", icon: "IDs/Don/Icons/Heishou/Skill1.webp", skillNum: "Skill 1" },
         { skillName: "Seize the Momentum, Shatter the Wall", icon: "IDs/Don/Icons/Heishou/Skill2.webp", skillNum: "Skill 2" },
@@ -95,5 +103,12 @@ export const donskillData = {
         { skillName: "Leap", icon: "IDs/Don/Icons/WCorp/Skill2.webp", skillNum: "Skill 2" },
         { skillName: "Rip Space", icon: "IDs/Don/Icons/WCorp/Skill3.webp", skillNum: "Skill 3" },
         { skillName: "Evade", icon: "IDs/Don/Icons/WCorp/Defense.webp", skillNum: "Defense" }
-    ] satisfies Skill[]
+    ] satisfies Skill[],
+    WedgeDon: [
+        { skillName: "Collision", icon: "IDs/Don/Icons/Wedge/Skill1.webp", skillNum: "Skill 1" },
+        { skillName: "Gap Strike", icon: "IDs/Don/Icons/Wedge/Skill2.webp", skillNum: "Skill 2" },
+        { skillName: "Speared Sweep", icon: "IDs/Don/Icons/Wedge/Skill3.webp", skillNum: "Skill 3" },
+        { skillName: "My Spear Shall Puncture Thee True!", icon: "IDs/Don/Icons/Wedge/Skill3_2.webp", skillNum: "Skill 3-2" },
+        { skillName: "Catch Breath", icon: "IDs/Don/Icons/Wedge/Defense.webp", skillNum: "Defense" },
+    ] satisfies Skill[],
 };

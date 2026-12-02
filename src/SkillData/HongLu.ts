@@ -38,10 +38,10 @@ export const hongluskillData = {
         { skillName: "Guard", icon: "IDs/HongLu/Icons/WCorp/Defense.webp", skillNum: "Defense" }
     ] satisfies Skill[],
     CinqHongLu: [ // Replace placeholder skills with actual skills when available
-        { skillName: "Fa Jin", icon: "Concept/WIP.png", skillNum: "Skill 1" },
-        { skillName: "Virescent Flame Palm", icon: "Concept/WIP.png", skillNum: "Skill 2" },
-        { skillName: "Take the Hit to the Last Blow, Please?", icon: "Concept/WIP.png", skillNum: "Skill 3" },
-        { skillName: "Light as a Tuft of Cloud", icon: "Concept/WIP.png", skillNum: "Defense" }
+        { skillName: "Fa Jin", icon: "IDs/HongLu/Icons/Cinq/Skill1.webp", skillNum: "Skill 1" },
+        { skillName: "Virescent Flame Palm", icon: "IDs/HongLu/Icons/Cinq/Skill2.webp", skillNum: "Skill 2" },
+        { skillName: "Take the Hit to the Last Blow, Please?", icon: "IDs/HongLu/Icons/Cinq/Skill3.webp", skillNum: "Skill 3" },
+        { skillName: "Light as a Tuft of Cloud", icon: "IDs/HongLu/Icons/Cinq/Defense.webp", skillNum: "Defense" }
     ] satisfies Skill[],
     DieciHongLu: [
         { skillName: "Expend Knowledge", icon: "IDs/HongLu/Icons/Dieci/Skill1.webp", skillNum: "Skill 1" },
@@ -65,6 +65,13 @@ export const hongluskillData = {
         { skillName: "Combat Poise", icon: "IDs/HongLu/Icons/FullStop/Defense.webp", skillNum: "Defense" },
         { skillName: "Beyond the Shadow", icon: "IDs/HongLu/Icons/FullStop/Defense2.webp", skillNum: "Defense 2" }
     ] satisfies Skill[],
+    NoirHongLu: [
+        { skillName: "Please Listen to Me", icon: "IDs/HongLu/Icons/Noir/Skill1.webp", skillNum: "Skill 1" },
+        { skillName: "Repeat on Repeat", icon: "IDs/HongLu/Icons/Noir/Skill2.webp", skillNum: "Skill 2" },
+        { skillName: "Horribly Infinite Replay", icon: "IDs/HongLu/Icons/Noir/Skill3.webp", skillNum: "Skill 3" },
+        { skillName: "Customer Announcement", icon: "IDs/HongLu/Icons/Noir/Defense.webp", skillNum: "Defense" },
+        { skillName: "Warning Announcement", icon: "IDs/HongLu/Icons/Noir/Defense2.webp", skillNum: "Defense 2" },
+    ] satisfies Skill[],
     RingHongLu: [
         { skillName: "Anatomize", icon: "IDs/HongLu/Icons/Ring/Skill1.webp", skillNum: "Skill 1" },
         { skillName: "My, How We Love the Flesh and the Blood", icon: "IDs/HongLu/Icons/Ring/Skill1_2.webp", skillNum: "Skill 1-2" },
@@ -86,7 +93,7 @@ export const hongluskillData = {
         { skillName: "Tarnished Blood's Absolute Cleaver of Ambitions [汚血絕志竟成]", icon: "IDs/HongLu/Icons/Lord/Skill2.webp", skillNum: "Skill 2" },
         { skillName: "Answer Me, Heishou Packs", icon: "IDs/HongLu/Icons/Lord/Skill3.webp", skillNum: "Skill 3" },
         { skillName: "I Carve the Path of a Lord", icon: "IDs/HongLu/Icons/Lord/Skill3_2.webp", skillNum: "Skill 3-2" },
-        { skillName: "Lonesome Stand: Sacrifice to Claim The Garden [孑孑單身，捨生取园]", icon: "IDs/HongLu/Icons/Lord/3_3.webp", skillNum: "Skill 3-3" },
+        { skillName: "Lonesome Stand: Sacrifice to Claim The Garden [孑孑單身，捨生取园]", icon: "IDs/HongLu/Icons/Lord/Skill3_3.webp", skillNum: "Skill 3-3" },
         { skillName: "Heishou Keenclaw [黑獸利爪]", icon: "IDs/HongLu/Icons/Lord/Defense.webp", skillNum: "Defense" },
         { skillName: "Lordsguard", icon: "IDs/HongLu/Icons/Lord/Defense2.webp", skillNum: "Defense 2" }
     ] satisfies Skill[],

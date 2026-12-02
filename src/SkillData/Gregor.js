@@ -55,6 +55,14 @@ export const gregorskillData = {
         { skillName: "Eviscerate", icon: "IDs/Gregor/Icons/GCorp/Skill3.webp", skillNum: "Skill 3" },
         { skillName: "Guard", icon: "IDs/Gregor/Icons/GCorp/Defense.webp", skillNum: "Defense" },
     ],
+    RougeGregor: [
+        { skillName: "Pulsating Thread", icon: "IDs/Gregor/Icons/Rouge/Skill1.webp", skillNum: "Skill 1" },
+        { skillName: "Tying Up Loose Ends", icon: "IDs/Gregor/Icons/Rouge/Skill1_2.webp", skillNum: "Skill 1-2" },
+        { skillName: "Yearning and Desire into a Single Thread", icon: "IDs/Gregor/Icons/Rouge/Skill2.webp", skillNum: "Skill 2" },
+        { skillName: "Draw Forth the Thread", icon: "IDs/Gregor/Icons/Rouge/Skill2_2.webp", skillNum: "Skill 2-2" },
+        { skillName: "A Radiant Tangle of Thread", icon: "IDs/Gregor/Icons/Rouge/Skill3.webp", skillNum: "Skill 3" },
+        { skillName: "Where the Thread Entwines", icon: "IDs/Gregor/Icons/Rouge/Defense.webp", skillNum: "Defense" },
+    ],
     HeishouGregor: [
         { skillName: "Snake Fang", icon: "IDs/Gregor/Icons/Heishou/Skill1.webp", skillNum: "Skill 1" },
         { skillName: "Blindsiding Cleave", icon: "IDs/Gregor/Icons/Heishou/Skill2.webp", skillNum: "Skill 2" },
@@ -101,3 +109,4 @@ export const gregorskillData = {
         { skillName: "The Best Defense", icon: "IDs/Gregor/Icons/Zwei/Defense.webp", skillNum: "Defense" },
     ]
 };
+//# sourceMappingURL=Gregor.js.map

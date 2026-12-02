@@ -93,5 +93,11 @@ export const meursaultskillData = {
         { skillName: "Energy Cycle", icon: "IDs/Meursault/Icons/WCorp/Skill2.webp", skillNum: "Skill 2" },
         { skillName: "Energy Current", icon: "IDs/Meursault/Icons/WCorp/Skill3.webp", skillNum: "Skill 3" },
         { skillName: "Guard", icon: "IDs/Meursault/Icons/WCorp/Defense.webp", skillNum: "Defense" }
-    ] satisfies Skill[]
+    ] satisfies Skill[],
+    WIPMeursault: [
+        { skillName: "???", icon: "Concept/WIP.png", skillNum: "Skill 1" },
+        { skillName: "???", icon: "Concept/WIP.png", skillNum: "Skill 2" },
+        { skillName: "???", icon: "Concept/WIP.png", skillNum: "Skill 3" },
+        { skillName: "???", icon: "Concept/WIP.png", skillNum: "Defense" },
+    ] satisfies Skill[],
 };

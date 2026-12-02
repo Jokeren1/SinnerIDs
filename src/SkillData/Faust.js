@@ -112,3 +112,4 @@ export const faustskillData = {
         { skillName: "Evade", icon: "IDs/Faust/Icons/Shi/Defense2.webp", skillNum: "Defense 2" }
     ]
 };
+//# sourceMappingURL=Faust.js.map

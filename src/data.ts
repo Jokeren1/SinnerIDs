@@ -31,6 +31,9 @@ export const yiSangIDs: SinnerID[] = [
     { sinner: "Yi Sang", idName: "Effloresced E.G.O::SpiceBush", image: "IDs/YiSang/Spicebush_YiSang.webp", portrait: "IDs/YiSang/Portraits/Spicebush_YiSang.jpg", 
         quote: "Now... Behold. These flowers are in full glory. Once all these flowers have been stained red... that shall be when 'I' bloom as well.", 
         skills: yiSangskillData.EfflorescedYiSang, voiceline: "IDs/YiSang/Voicelines/Effloresced.wav", rarity: "ØØØ" },
+    { sinner: "Yi Sang", idName: "Haute Couture::Le Noir B3F Drying Room", image: "IDs/YiSang/Noir_YiSang.webp", portrait: "IDs/YiSang/Portraits/Noir_YiSang.jpg", 
+        quote: "ThriceDescendedSubterraneanTetragon. We are within a square made from the model of a square made as a model; thus, you are subject to oversight and control mine.", 
+        skills: yiSangskillData.NoirYiSang, voiceline: "IDs/YiSang/Voicelines/Noir.wav", rarity: "ØØØ" },
     { sinner: "Yi Sang", idName: "Heishou Pack - Wu Branch Adept Yi Sang", image: "IDs/YiSang/Heishou_YiSang.webp", portrait: "IDs/YiSang/Portraits/Heishou_YiSang.jpg", 
         quote: "Ride, beating of hooves. Rise, grains of sang. Ring, cries of war. Rest, for your flight shall meet a dead end. Thus I felled the rogue rebel as His Majesty has commanded- then, Hongyuan, march on... without fear.",
         skills: yiSangskillData.HeishouYiSang, voiceline: "IDs/YiSang/Voicelines/Heishou.wav", rarity: "ØØØ" },
@@ -52,7 +55,7 @@ export const yiSangIDs: SinnerID[] = [
     { sinner: "Yi Sang", idName: "W Corp. L3 Cleanup Agent", image:"IDs/YiSang/WCorp_YiSang.webp", portrait:"IDs/YiSang/Portraits/WCorp_YiSang.jpg", 
         quote: "You insinuate that I am rather capable? ... Very well. ...I would appreciate it if you would take note of my teaching abilities also.", 
         skills: yiSangskillData.WCorpYiSang, voiceline: "IDs/YiSang/Voicelines/WCorp.ogg", rarity: "ØØØ" }
-    // { sinner: "Yi Sang", idName: "", image: "IDs/YiSang/_YiSang.webp", portrait: "IDs/YiSang/Portraits/", quote: "", voiceline: "", rarity: "ØØØ" } For future use
+    // { sinner: "Yi Sang", idName: "", image: "IDs/YiSang/_YiSang.webp", portrait: "IDs/YiSang/Portraits/_YiSang.jpg", quote: "", skills: yiSangskillData. , voiceline: "IDs/YiSang/Voicelines/", rarity: "ØØØ" }, For future use
 ];
 
 export const faustIDs: SinnerID[] = [
@@ -95,7 +98,7 @@ export const faustIDs: SinnerID[] = [
     { sinner: "Faust", idName: "Shi Assoc. East Section 3", image: "IDs/Faust/SE3_Faust.webp", portrait: "IDs/Faust/Portraits/SE3_Faust.jpg", 
         quote: "Nock the arrow, pull, loose—it punches through the target, felling it. It is simple, manual labor with very little chance of error.", 
         skills: faustskillData.ShiFaust, voiceline: "IDs/Faust/Voicelines/Shi.wav", rarity: "ØØØ" }
-    // { sinner: "Faust", idName: "", image: "IDs/Faust/_Faust.webp", portrait: "IDs/Faust/Portraits/", quote: "", skills: faustskillData. , voiceline: "", rarity: "ØØØ" } For future use
+    // { sinner: "Faust", idName: "", image: "IDs/Faust/_Faust.webp", portrait: "IDs/Faust/Portraits/_Faust.jpg", quote: "", skills: faustskillData. , voiceline: "IDs/Faust/Voicelines/", rarity: "ØØØ" }, For future use
 ];
 
 export const donIDs: SinnerID[] = [
@@ -116,6 +119,9 @@ export const donIDs: SinnerID[] = [
         skills: donskillData.CinqEDon, voiceline: "IDs/Don/Voicelines/CinqE.wav", rarity: "ØØØ" },
     { sinner: "Don Quixote", idName: "Cinq Assoc. South Section 5 Director", image: "IDs/Don/CS5_Don.webp", portrait: "IDs/Don/Portraits/CS5_Don.jpg", 
         quote: "Aha! To be recognized is to be bestowed with honor! I thank thee!", skills: donskillData.CinqSDon, voiceline: "IDs/Don/Voicelines/CinqS.wav", rarity: "ØØØ" },
+    { sinner: "Don Quixote", idName: "Haute Couture::Le Noir Brand Manager", image: "IDs/Don/Noir_Don.webp", portrait: "IDs/Don/Portraits/Noir_Don.jpg", 
+        quote: "The prophecy shall have its due—the dream of the Rouges will be consumed by stains of evil. I angle these nails mine upon thy dream of avarice and gluttony... and bring this hammer down with all my might.", 
+        skills: donskillData.NoirDon, voiceline: "IDs/Don/Voicelines/Noir.wav", rarity: "ØØØ" },    
     { sinner: "Don Quixote", idName: "Heishou Pack - Wei Branch", image: "IDs/Don/Heishou_Don.webp", portrait: "IDs/Don/Portraits/Heishou_Don.jpg", 
         quote: "Turn back not, I say! There, forward ye charge! The pack of sheep shall break and shatter all that standeth before ye!", 
         skills: donskillData.HeishouDon, voiceline: "IDs/Don/Voicelines/Heishou.wav", rarity: "ØØØ" },
@@ -134,8 +140,11 @@ export const donIDs: SinnerID[] = [
     { sinner: "Don Quixote", idName: "T Corp. Class 3 Collection Staff", image: "IDs/Don/TCorp_Don.webp", portrait: "IDs/Don/Portraits/TCorp_Don.jpg", 
         quote: "Commencing Time Collections. Watch thy distance, lest thine own time be siphoned.", skills: donskillData.TCorpDon, voiceline: "IDs/Don/Voicelines/TCorp.ogg", rarity: "ØØØ" },
     { sinner: "Don Quixote", idName: "W Corp.L3 Cleanup Agent", image: "IDs/Don/WCorp_Don.webp", portrait: "IDs/Don/Portraits/WCorp_Don.jpg", 
-        quote: "Will I finally be given an important task?!", skills: donskillData.WCorpDon, voiceline: "IDs/Don/Voicelines/WCorp.wav", rarity: "ØØØ" }
-    // { sinner: "Don Quixote", idName: "", image: "IDs/Don/_Don.webp", portrait: "IDs/Don/Portraits/", quote: "", voiceline: "", rarity: "ØØØ" } For future use
+        quote: "Will I finally be given an important task?!", skills: donskillData.WCorpDon, voiceline: "IDs/Don/Voicelines/WCorp.wav", rarity: "ØØØ" },
+    { sinner: "Don Quixote", idName: "Wedge Office Fixer", image: "IDs/Don/Wedge_Don.webp", portrait: "IDs/Don/Portraits/Wedge_Don.jpg", 
+        quote: `Hey, don't glare at us now. We just poked you to make sure. Heh heh, I had heard that thou wert supposed to be "nice"—I expect naught else but the maximum generosity from thee!`, 
+        skills: donskillData.WedgeDon, voiceline: "IDs/Don/Voicelines/Wedge.wav", rarity: "ØØØ" },
+    // { sinner: "Don Quixote", idName: "", image: "IDs/Don/_Don.webp", portrait: "IDs/Don/Portraits/_Don.jpg", quote: "", skills: donskillData. , voiceline: "IDs/Don/Voicelines/", rarity: "ØØØ" }, For future use
 ];
 
 export const ryoshuIDs: SinnerID[] = [
@@ -160,6 +169,9 @@ export const ryoshuIDs: SinnerID[] = [
     { sinner: "Ryōshū", idName: "Edgar Family Chief Butler", image: "IDs/Ryoshu/Edgar_Ryoshu.webp", portrait: "IDs/Ryoshu/Portraits/Edgar_Ryoshu.jpg", 
         quote: "Very well. It's about time we put an end to this, Heathcliff. Because you're… my 'housekeeping chore' to take care of.", 
         skills: ryoshuskillData.ButlerRyoshu, voiceline: "IDs/Ryoshu/Voicelines/Butler.ogg", rarity: "ØØØ" },
+    { sinner: "Ryōshū", idName: "Haute Couture::Le Noir Footwear", image: "IDs/Ryoshu/Noir_Ryoshu.webp", portrait: "IDs/Ryoshu/Portraits/Noir_Ryoshu.jpg", 
+        quote: "Ever tried holding your entire body up on a single leg? If you can't comprehend the nobility behind this gait, then you're bound to trip and fall.", 
+        skills: ryoshuskillData.NoirRyoshu, voiceline: "IDs/Ryoshu/Voicelines/Noir.wav", rarity: "ØØØ" },
     { sinner: "Ryōshū", idName: "Heishou Pack - Mao Branch", image: "IDs/Ryoshu/Heishou_Ryoshu.webp", portrait: "IDs/Ryoshu/Portraits/Heishou_Ryoshu.jpg", 
         quote: "How does it feel, as the teeth of a beast you once trusted sink deep into your neck? Explain it slowly, and in detail. I won't rush.", 
         skills: ryoshuskillData.HeishouRyoshu, voiceline: "IDs/Ryoshu/Voicelines/Heishou.wav", rarity: "ØØØ" },
@@ -176,7 +188,7 @@ export const ryoshuIDs: SinnerID[] = [
         quote: "Finally, I'm joining the Eight— This isn't about that? Tsk, not that interested then.", skills: ryoshuskillData.ChefRyoshu, voiceline: "IDs/Ryoshu/Voicelines/Chef.wav", rarity: "ØØØ" },
     { sinner: "Ryōshū", idName: "W Corp. L3 Cleanup Agent", image:"IDs/Ryoshu/WCorp_Ryoshu.webp", portrait: "IDs/Ryoshu/Portraits/WCorp_Ryoshu.jpg", 
         quote: "Hmph. So you acknowledge my abilities. Then assign me to proper fieldwork, not babysitting.", skills: ryoshuskillData.WCorpRyoshu, voiceline: "IDs/Ryoshu/Voicelines/WCorp.wav", rarity: "ØØØ" }
-    // { sinner: "Ryōshū", idName: "", image: "IDs/Ryoshu/_Ryoshu.webp", portrait: "IDs/Ryoshу/Portraits/", quote: "", voiceline: "", rarity: "ØØØ" } For future use
+    // { sinner: "Ryōshū", idName: "", image: "IDs/Ryoshu/_Ryoshu.webp", portrait: "IDs/Ryoshu/Portraits/_Ryoshu.jpg", quote: "", skills: ryoshuskillData. , voiceline: "IDs/Ryoshu/Voicelines/", rarity: "ØØØ" }, For future use
 ];
 
 export const meursaultIDs: SinnerID[] = [
@@ -218,8 +230,9 @@ export const meursaultIDs: SinnerID[] = [
         quote: "The fact that the name of Tiantui Star's blade must remain hidden is a shame, indeed… but here, that want is fulfilled by another—that I may roar like a winged tiger. This sates me.", 
         skills: meursaultskillData.ThumbMeursault, voiceline: "IDs/Meursault/Voicelines/Thumb.wav", rarity: "ØØØ" },
     { sinner: "Meursault", idName: "W Corp. L3 Cleanup Agent", image: "IDs/Meursault/WCorp_Meursault.webp", portrait: "IDs/Meursault/Portraits/WCorp_Meursault.jpg", 
-        quote: "Promotions... That, I am used to.", skills: meursaultskillData.WCorpMeursault, voiceline: "IDs/Meursault/Voicelines/WCorp.wav", rarity: "ØØØ" }
-    // { sinner: "Meursault", idName: "", image: "IDs/Meursault/_Meursault.webp", portrait: "IDs/Meursault/Portraits/", quote: "",voiceline: "", rarity: "ØØØ" } For future use
+        quote: "Promotions... That, I am used to.", skills: meursaultskillData.WCorpMeursault, voiceline: "IDs/Meursault/Voicelines/WCorp.wav", rarity: "ØØØ" },
+    { sinner: "Meursault", idName: "???", image: "Concept/WIP1.png", portrait: "Concept/WIP2.png", quote: "???", skills: meursaultskillData.WIPMeursault, voiceline: "Concept/placeholder.mp3", rarity: "ØØØ" }, // Heishou Mer
+    // { sinner: "Meursault", idName: "", image: "IDs/Meursault/_Meursault.webp", portrait: "IDs/Meursault/Portraits/_Meursault.jpg", quote: "", skills: meursaultskillData. , voiceline: "IDs/Merusault/Voicelines/", rarity: "ØØØ" }, For future use 
 ];
 
 export const hongLuIDs: SinnerID[] = [
@@ -245,6 +258,9 @@ export const hongLuIDs: SinnerID[] = [
         skills: hongluskillData.YurodivyHongLu, voiceline: "IDs/HongLu/Voicelines/Yurodivy.ogg", rarity: "ØØØ" },
     { sinner: "Hong Lu", idName: "Full-Stop Office Rep", image: "IDs/HongLu/FullStop_HongLu.webp", portrait: "IDs/HongLu/Portraits/FullStop_HongLu.jpg", 
         quote: "Three shots to the chest, and… doesn't look like I'll even need to shoot them in the head for good measure.", skills: hongluskillData.FullStopHongLu, voiceline: "IDs/HongLu/Voicelines/FullStop.wav", rarity: "ØØØ" },
+    { sinner: "Hong Lu", idName: "Haute Couture::Le Noir 3F Public Address Room", image: "IDs/HongLu/Noir_HongLu.webp", portrait: "IDs/HongLu/Portraits/Noir_HongLu.jpg", 
+        quote: "That false Voice has led you astray—I'm afraid I'll have to tuck you under a blanket and give those profaned ears a good cleansing wash.", 
+        skills: hongluskillData.NoirHongLu, voiceline: "IDs/HongLu/Voicelines/Noir.wav", rarity: "ØØØ" },
     { sinner: "Hong Lu", idName: "The House of Spiders: The Ring Nursefather", image: "IDs/HongLu/Ring_HongLu.webp", portrait: "IDs/HongLu/Portraits/Ring_HongLu.jpg", 
         quote: "Allow me to play the curator for our guests—from kitsch to avant-garde, delving deep into each trend of art movement.", 
         skills: hongluskillData.RingHongLu, voiceline: "IDs/HongLu/Voicelines/Ring.wav", rarity: "ØØØ" },
@@ -260,7 +276,7 @@ export const hongLuIDs: SinnerID[] = [
         skills: hongluskillData.SCorpHongLu, voiceline: "IDs/HongLu/Voicelines/SCorp.wav", rarity: "ØØØ" },
     { sinner: "Hong Lu", idName: "Tingtang Gang Gangleader", image: "IDs/HongLu/Tingtang_HongLu.webp", portrait: "IDs/HongLu/Portraits/Tingtang_HongLu.jpg", 
         quote: "Oh, you're flattering me~ I won't say no to it, though~", skills: hongluskillData.TingtangHongLu, voiceline: "IDs/HongLu/Voicelines/Tingtang.wav", rarity: "ØØØ" }
-    // { sinner: "Hong Lu", idName: "", image: "IDs/HongLu/_HongLu.webp", portrait: "IDs/HongLu/Portraits/", quote: "", voiceline: "", rarity: "ØØØ" } For future use
+    // { sinner: "Hong Lu", idName: "", image: "IDs/HongLu/_HongLu.webp", portrait: "IDs/HongLu/Portraits/_HongLu.jpg", quote: "", skills: hongluskillData. , voiceline: "IDs/HongLu/Voicelines/", rarity: "ØØØ" }, For future use
 ];
 
 export const heathcliffIDs: SinnerID[] = [
@@ -277,6 +293,8 @@ export const heathcliffIDs: SinnerID[] = [
         quote: "I can keep on butchering 'em 'til you tell me to stop!", skills: heathcliffskillData.ShiHeathcliff, voiceline: "IDs/Heathcliff/Voicelines/Shi.wav", rarity: "ØØ" },
     { sinner: "Heathcliff", idName: "Full-Stop Office Fixer", image: "IDs/Heathcliff/FullStop_Heathcliff.webp", portrait: "IDs/Heathcliff/Portraits/FullStop_Heathcliff.jpg", 
         quote: "Oh bugger, they saw us! Fall back! I'll return fire…!", skills: heathcliffskillData.FullStopHeathcliff, voiceline: "IDs/Heathcliff/Voicelines/FullStop.wav", rarity: "ØØØ" },
+    { sinner: "Heathcliff", idName: "Haute Couture::Le Rouge King of Needleworks", image: "IDs/Heathcliff/Rouge_Heathcliff.webp", portrait: "IDs/Heathcliff/Portraits/Rouge_Heathcliff.jpg", 
+        quote: "Pick stitch too obvious, you say?! I'll pick-stitch your bum!!!", skills: heathcliffskillData.RougeHeathcliff , voiceline: "IDs/Heathcliff/Voicelines/Rouge.wav", rarity: "ØØØ" },
     { sinner: "Heathcliff", idName: "Heishou Pack - You Branch Adept", image: "IDs/Heathcliff/Heishou_Heathcliff.webp", portrait: "IDs/Heathcliff/Portraits/Heishou_Heathcliff.jpg", 
         quote: "Learn to appreciate our silence in the morning, yeah? Roosters crow only when the lord holding our leash commands us to.", 
         skills: heathcliffskillData.HeishouHeathcliff, voiceline: "IDs/Heathcliff/Voicelines/Heishou.wav", rarity: "ØØØ" },
@@ -301,7 +319,7 @@ export const heathcliffIDs: SinnerID[] = [
     { sinner: "Heathcliff", idName: "Öufi Assoc. South Section 3", image: "IDs/Heathcliff/Oufi_Heathcliff.webp", portrait: "IDs/Heathcliff/Portraits/Oufi_Heathcliff.jpg", 
         quote: "That was your final warning. Now, as obstruction of contract execution has been observed, I am compelled to… beat the shite out of you all!", 
         skills: heathcliffskillData.OufiHeathcliff, voiceline: "IDs/Heathcliff/Voicelines/Oufi.ogg", rarity: "ØØØ" }  
-    // { sinner: "Heathcliff", idName: "", image: "IDs/Heathcliff/_Heathcliff.webp", portrait: "IDs/Heathcliff/Portraits/", quote: "", voiceline: "", rarity: "ØØØ" } For future use
+    // { sinner: "Heathcliff", idName: "", image: "IDs/Heathcliff/_Heathcliff.webp", portrait: "IDs/Heathcliff/Portraits/_Heathcliff.jpg", quote: "", skills: heathcliffskillData. , voiceline: "IDs/Heathcliff/Voicelines/", rarity: "ØØØ" }, For future use
 ];
 
 export const ishmaelIDs: SinnerID[] = [
@@ -319,6 +337,8 @@ export const ishmaelIDs: SinnerID[] = [
     { sinner: "Ishmael", idName: "Family Heirarch Candidate", image: "IDs/Ishmael/Family_Ishmael.webp", portrait: "IDs/Ishmael/Portraits/Family_Ishmael.jpg", 
         quote: "Didn't even have the courtesy of showing up to my banquet, but now you're here… at my Nuanxiangwu. Itching for a chance to cut off my head, huh?", 
         skills: ishmaelskillData.FamilyIshmael, voiceline: "IDs/Ishmael/Voicelines/Family.wav", rarity: "ØØØ" },
+    { sinner: "Ishmael", idName: "Haute Couture::Boutique du Rouge", image: "IDs/Ishmael/Rouge_Ishmael.webp", portrait: "IDs/Ishmael/Portraits/Rougue_Ishmael.jpg", quote: "Don... Desire... The Voice may have faded, but I can't seem to forget it.", 
+        skills: ishmaelskillData.RougeIshmael, voiceline: "IDs/Ishmael/Voicelines/Rougue.wav", rarity: "ØØØ" },
     { sinner: "Ishmael", idName: "The House of Spiders: The Middle Apprentice", image: "IDs/Ishmael/Middle_Ishmael.webp", portrait: "IDs/Ishmael/Portraits/Middle_Ishmael.jpg", 
         quote: "Nahh, he folded way too quick. Was tryna see every single move he'd flexed about in interviews and video streams—dude looked exactly like that protagonist from City Fighter 3 and all… Ugh, I really should've gotten an autograph before I kicked his ass into the afterlife.", 
         skills: ishmaelskillData.MiddleIshmael, voiceline: "IDs/Ishmael/Voicelines/Middle.wav", rarity: "ØØØ" },
@@ -340,7 +360,7 @@ export const ishmaelIDs: SinnerID[] = [
         quote: "Hngh... Haah, I feel my power has grown more potent... But my headache's gotten worse, too...", skills: ishmaelskillData.RcorpIshmael, voiceline: "IDs/Ishmael/Voicelines/RCorp.wav", rarity: "ØØØ" },
     { sinner: "Ishmael", idName: "Zwei Assoc. West Section 3", image: "IDs/Ishmael/Zwei_Ishmael.webp", portrait: "IDs/Ishmael/Portraits/Zwei_Ishmael.jpg", 
         quote: "Don't worry. Not even a single arrow will get through as long as I stand between you and your enemies.", skills: ishmaelskillData.ZweiIshmael, voiceline: "IDs/Ishmael/Voicelines/Zwei.ogg", rarity: "ØØØ" }
-    // { sinner: "Ishmael", idName: "", image: "IDs/Ishmael/_Ishmael.webp", portrait: "IDs/Ishmael/Portraits/", quote: "", voiceline: "", rarity: "ØØØ" } For future use
+    // { sinner: "Ishmael", idName: "", image: "IDs/Ishmael/_Ishmael.webp", portrait: "IDs/Ishmael/Portraits/_Ishmael.jpg", quote: "", skills: ishmaelskillData. , voiceline: "IDs/Ishmael/Voicelines/", rarity: "ØØØ" }, For future use
 ];
 
 export const rodionIDs: SinnerID[] = [
@@ -358,6 +378,9 @@ export const rodionIDs: SinnerID[] = [
         quote: "Courier Trunk activation level 1… Alright, let's take care of this before it gets to 3!", skills: rodionskillData.DevyatRodion, voiceline: "IDs/Rodion/Voicelines/Devyat.ogg", rarity: "ØØØ" },
     { sinner: "Rodion", idName: "Dieci Assoc. South Section 4", image: "IDs/Rodion/Dieci_Rodion.webp", portrait: "IDs/Rodion/Portraits/Dieci_Rodion.jpg", 
         quote: "How'd it go again? With knowledge as my key... I shall continue to devote myself to the opening of the door.", skills: rodionskillData.DieciRodion, voiceline: "IDs/Rodion/Voicelines/Dieci.wav", rarity: "ØØØ" },
+    { sinner: "Rodion", idName: "Haute Couture::Alteration Shop", image: "IDs/Rodion/Haute_Rodion.webp", portrait: "IDs/Rodion/Portraits/Haute_Rodion.jpg", 
+        quote: "Torn or burnt—bring the imperfect to me, and by my fingers they will be made whole. Even the unborn... and those drifting into sleep.", 
+        skills: rodionskillData.HauteRodion, voiceline: "IDs/Rodion/Voicelines/Haute.wav", rarity: "ØØØ" },    
     { sinner: "Rodion", idName: "Heishou Pack - Si Branch", image: "IDs/Rodion/Heishou_Rodion.webp", portrait: "IDs/Rodion/Portraits/Heishou_Rodion.jpg", 
         quote: "Didya see that? Doubt ya did… A crooked snake whips faster than the speed of sound, you know.", skills: rodionskillData.HeishouRodion, voiceline: "IDs/Rodion/Voicelines/Heishou.wav", rarity: "ØØØ" },
     { sinner: "Rodion", idName: "The House of Spiders: The Thumb Nursefather", image: "IDs/Rodion/Thumb_Rodion.webp", portrait: "IDs/Rodion/Portraits/Thumb_Rodion.jpg", 
@@ -381,7 +404,7 @@ export const rodionIDs: SinnerID[] = [
         skills: rodionskillData.RingRodion, voiceline: "IDs/Rodion/Voicelines/Ring.wav", rarity: "ØØØ" },
     { sinner: "Rodion", idName: "Rosespanner Workshop Rep", image: "IDs/Rodion/Rosespanner_Rodion.webp", portrait: "IDs/Rodion/Portraits/Rosespanner_Rodion.jpg", 
         quote: "Hm~? I'm already the rep, I don't see how I can get to a higher position~ Just get us more work instead!", skills: rodionskillData.RosespannerRodion, voiceline: "IDs/Rodion/Voicelines/Rosespanner.wav", rarity: "ØØØ" } 
-    // { sinner: "Rodion", idName: "", image: "IDs/Rodion/_Rodion.webp", portrait: "IDs/Rodion/Portraits/", quote: "", voiceline: "", rarity: "ØØØ" } For future use
+    // { sinner: "Rodion", idName: "", image: "IDs/Rodion/_Rodion.webp", portrait: "IDs/Rodion/Portraits/_Rodion.jpg", quote: "", skills: rodionskillData. , voiceline: "IDs/Rodion/Voicelines/", rarity: "ØØØ" }, For future use
 ];
 
 export const sinclairIDs: SinnerID[] = [
@@ -417,9 +440,16 @@ export const sinclairIDs: SinnerID[] = [
         quote: "Aha… Yeah, yeah. Pipe down, one at a time. Where's Big Brother headed to again?", skills: sinclairskillData.MiddleSinclair, voiceline: "IDs/Sinclair/Voicelines/Middle.ogg", rarity: "ØØØ" },
     { sinner: "Sinclair", idName: "The One Who Shall Grip", image: "IDs/Sinclair/Grip_Sinclair.webp", portrait: "IDs/Sinclair/Portraits/Grip_Sinclair.jpg", 
         quote: "This doesn't really feel special. I have... always had talent... as the chosen one.", skills: sinclairskillData.NCorpSinclair, voiceline: "IDs/Sinclair/Voicelines/NCorp.wav", rarity: "ØØØ" },
+    { sinner: "Sinclair", idName: "Haute Couture::The Crimson God of Le Rouge", image: "IDs/Sinclair/Rouge_Sinclair.webp", portrait: "IDs/Sinclair/Portraits/Rouge_Sinclair.jpg", 
+        quote: "At long last, the Buffet is served. We—I—shall devour this department store from foundation to apex, so that none among you shall ever scrape an empty plate again.", 
+        skills: sinclairskillData.RougeSinclair , voiceline: "IDs/Sinclair/Voicelines/Rouge.wav", rarity: "ØØØ" },
     { sinner: "Sinclair", idName: "The Thumb East Soldato II", image: "IDs/Sinclair/Thumb_Sinclair.webp", portrait: "IDs/Sinclair/Portraits/Thumb_Sinclair.jpg", 
-        quote: "Daring to breathe when you haven't even followed the underboss's command? Now that's quite discourteous.", skills: sinclairskillData.ThumbSinclair, voiceline: "IDs/Sinclair/Voicelines/Thumb.wav", rarity: "ØØØ" }
-    // { sinner: "Sinclair", idName: "", image: "IDs/Sinclair/.webp", portrait: "IDs/Sinclair/Portraits/", quote: "", voiceline: "", rarity: "ØØØ" } For future use
+        quote: "Daring to breathe when you haven't even followed the underboss's command? Now that's quite discourteous.", skills: sinclairskillData.ThumbSinclair, voiceline: "IDs/Sinclair/Voicelines/Thumb.wav", rarity: "ØØØ" },
+    { sinner: "Sinclair", idName: "Wedge Office Fixer", image: "IDs/Sinclair/Wedge_Sinclair.webp", portrait: "IDs/Sinclair/Portraits/Wedge_Sinclair.jpg", 
+        quote: `Hey, don't glare at us now. We just poked you to make sure. Heh heh, I had heard that thou wert supposed to be "nice"—I expect naught else but the maximum generosity from thee!`, 
+        skills: sinclairskillData.WedgeSinclair, voiceline: "IDs/Sinclair/Voicelines/Wedge.wav", rarity: "ØØØ" },
+    { sinner: "Sinclair", idName: "???", image: "Concept/WIP1.png", portrait: "Concept/WIP2.png", quote: "???", skills: sinclairskillData.WIPSinclair, voiceline: "Concept/placeholder.mp3", rarity: "ØØØ" }, // Night drifter Sinc
+    // { sinner: "Sinclair", idName: "", image: "IDs/Sinclair/_Sinclair.webp", portrait: "IDs/Sinclair/Portraits/_Sinclair.jpg", quote: "", skills: sinclairskillData. , voiceline: "IDs/Sinclair/Voicelines/", rarity: "ØØØ" }, For future use
 ];
 
 export const outisIDs: SinnerID[] = [
@@ -454,9 +484,12 @@ export const outisIDs: SinnerID[] = [
         quote: "You made me drop my hat… impressive. T-3 Repossessor Model - Mace, engage max activation.", skills: outisskillData.TCorpOutis, voiceline: "IDs/Outis/Voicelines/TCorp.wav", rarity: "ØØØ" },
     { sinner: "Outis", idName: "W Corp. L3 Cleanup Captain", image: "IDs/Outis/WCorp_Outis.webp", portrait: "IDs/Outis/Portraits/WCorp_Outis.jpg", 
         quote: "The homeward journey is…! Agh… it's still tumultuous.", skills: outisskillData.WCorpOutis, voiceline: "IDs/Outis/Voicelines/WCorp.ogg", rarity: "ØØØ" },
+    { sinner: "Outis", idName: "Wedge Office Rep", image: "IDs/Outis/Wedge_Outis.webp", portrait: "IDs/Outis/Portraits/Wedge_Outis.jpg", 
+        quote: "Rather generous with your intel, aren't you? An unwise habit when facing a hunter of the City. There are no more possible scenarios left to calculate—just a swift, sure thrust to stab you through.", 
+        skills: outisskillData.WedgeOutis, voiceline: "IDs/Outis/Voicelines/Wedge.wav", rarity: "ØØØ" },
     { sinner: "Outis", idName: "Wuthering Heights Chief Butler", image: "IDs/Outis/Butler_Outis.webp", portrait: "IDs/Outis/Portraits/Butler_Outis.jpg", 
         quote: "Ah, a gift from the Mistress of the manor. I most graciously accept her offering.", skills: outisskillData.ButlerOutis, voiceline: "IDs/Outis/Voicelines/Butler.wav", rarity: "ØØØ" }
-    // { sinner: "Outis", idName: "", image: "IDs/Outis/_Outis.webp", portrait: "IDs/Outis/Portraits/", quote: "", voiceline: "", rarity: "ØØØ" } For future use
+    // { sinner: "Outis", idName: "", image: "IDs/Outis/_Outis.webp", portrait: "IDs/Outis/Portraits/_Outis.jpg", quote: "", skills: outisskillData., voiceline: "IDs/Outis/Voicelines/", rarity: "ØØØ" }, For future use
 ];
 
 export const gregorIDs: SinnerID[] = [
@@ -481,6 +514,9 @@ export const gregorIDs: SinnerID[] = [
         skills: gregorskillData.FirefistGregor, voiceline: "IDs/Gregor/Voicelines/Firefist.wav", rarity: "ØØØ" },
     { sinner: "Gregor", idName: "G Corp. Manager Corporal", image: "IDs/Gregor/GCorp_Gregor.webp", portrait: "IDs/Gregor/Portraits/GCorp_Gregor.jpg", 
         quote: "Salutations! I'll continue to aid you to the best of my ability, Manager!", skills: gregorskillData.GCorpGregor, voiceline: "IDs/Gregor/Voicelines/GCorp.wav", rarity: "ØØØ" },
+    { sinner: "Gregor", idName: "Haute Couture::Le Riyge B2F Skein Nest", image: "IDs/Gregor/Rouge_Gregor.webp", portrait: "IDs/Gregor/Portraits/Rouge_Gregor.jpg", 
+        quote: "Right, our wants have crossed threads, eh? And there's only one way... to align them. One desire must be swallowed to make room for the other.", 
+        skills: gregorskillData.RougeGregor, voiceline: "IDs/Gregor/Voicelines/Rouge.wav", rarity: "ØØØ" },
     { sinner: "Gregor", idName: "Heishou Pack - Si Branch", image: "IDs/Gregor/Heishou_Gregor.webp", portrait: "IDs/Gregor/Portraits/Heishou_Gregor.jpg", 
         quote: "Hey, no point in looking around for a way out. I'm all coiled up now, ready to strike. You're not getting out of this.", 
         skills: gregorskillData.HeishouGregor, voiceline: "IDs/Gregor/Voicelines/Heishou.wav", rarity: "ØØØ" },
@@ -499,5 +535,5 @@ export const gregorIDs: SinnerID[] = [
         quote: "You wanna work together? Hmm~ Well, sure, I think you'll do. Well, then... let's make this work.", skills: gregorskillData.TwinhookGregor, voiceline: "IDs/Gregor/Voicelines/Twinhook.ogg", rarity: "ØØØ" },
     { sinner: "Gregor", idName: "Zwei Assoc. South Section 4", image: "IDs/Gregor/Zwei_Gregor.webp", portrait: "IDs/Gregor/Portraits/Zwei_Gregor.jpg", 
         quote: "My time to shine, huh? Let me be your shield!", skills: gregorskillData.ZweiGregor, voiceline: "IDs/Gregor/Voicelines/Zwei.wav", rarity: "ØØØ" }
-    // { sinner: "Gregor", idName: "", image: "IDs/Gregor/_Gregor.webp", portrait: "IDs/Gregor/Portraits/", quote: "", voiceline: "", rarity: "ØØØ" } For future use
+    // { sinner: "Gregor", idName: "", image: "IDs/Gregor/_Gregor.webp", portrait: "IDs/Gregor/Portraits/_Gregor.jpg", quote: "", skills: gregorskillData., voiceline: "IDs/Gregor/Voicelines/", rarity: "ØØØ" }, For future use
 ];

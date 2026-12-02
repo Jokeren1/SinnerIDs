@@ -36,6 +36,13 @@ export const ishmaelskillData = {
         { skillName: "Crimson Spring", icon: "IDs/Ishmael/Icons/Family/Skill3.webp", skillNum: "Skill 3" },
         { skillName: "Adept Evasion", icon: "IDs/Ishmael/Icons/Family/Defense.webp", skillNum: "Defense" }
     ],
+    RougeIshmael: [
+        { skillName: "Ahh... You Can't Hear It, Can You?", icon: "IDs/Ishmael/Icons/Rouge/Skill1.webp", skillNum: "Skill 1" },
+        { skillName: "Indeed, the Silence of the Voice Did Not Signify Its Absence!", icon: "IDs/Ishmael/Icons/Rouge/Skill2.webp", skillNum: "Skill 2" },
+        { skillName: "Scrape It Out, Rip It Off, and Nail It Down!", icon: "IDs/Ishmael/Icons/Rouge/Skill3.webp", skillNum: "Skill 3" },
+        { skillName: "Of Course… There was Meaning to this World After All", icon: "IDs/Ishmael/Icons/Rouge/Defense.webp", skillNum: "Defense" },
+        { skillName: "As the Voice Says, I Gladly Withdraw into Myself", icon: "IDs/Ishmael/Icons/Rouge/Defense2.webp", skillNum: "Defense 2" },
+    ],
     MiddleIshmael: [
         { skillName: "Totally Badass Ass-kicking", icon: "IDs/Ishmael/Icons/Middle/Skill1.webp", skillNum: "Skill 1" },
         { skillName: "Crossing Dervish", icon: "IDs/Ishmael/Icons/Middle/Skill2.webp", skillNum: "Skill 2" },
@@ -95,3 +102,4 @@ export const ishmaelskillData = {
         { skillName: "Your Shield", icon: "IDs/Ishmael/Icons/Zwei/Defense.webp", skillNum: "Defense" }
     ]
 };
+//# sourceMappingURL=Ishmael.js.map

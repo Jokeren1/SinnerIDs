@@ -44,10 +44,17 @@ export const yiSangskillData = {
         { skillName: "Counter", icon: "IDs/YiSang/Icons/Blade/Counter.webp", skillNum: "Defense" }
     ] satisfies Skill[],
     EfflorescedYiSang: [
-        { skillName: "Sprouting Bud", icon: "IDs/YiSang/Icons/Effloresced/Sprouting.webp", skillNum: "Skill 1" },
+        { skillName: "Sprouting Bud", icon: "IDs/YiSang/Icons/Effloresced/Skill1 .webp", skillNum: "Skill 1" },
         { skillName: "Moment's Floral Breeze", icon: "IDs/YiSang/Icons/Effloresced/Skill2.webp", skillNum: "Skill 2" },
         { skillName: "Bloodsteeped Scent", icon: "IDs/YiSang/Icons/Effloresced/Skill3.webp", skillNum: "Skill 3" },
         { skillName: "Scattering Aroma", icon: "IDs/YiSang/Icons/Effloresced/Defense.webp", skillNum: "Defense" }
+    ] satisfies Skill[],
+    NoirYiSang: [
+        { skillName: "Flaying", icon: "IDs/YiSang/Icons/Noir/Skill1.webp", skillNum: "Skill 1" },
+        { skillName: "Splitting", icon: "IDs/YiSang/Icons/Noir/Skill2.webp", skillNum: "Skill 2" },
+        { skillName: "Leather Tumbling in Brain Fat: Original Sin Style", icon: "IDs/YiSang/Icons/Noir/Skill3.webp", skillNum: "Skill 3" },
+        { skillName: "Punishing Burnishing Finishing", icon: "IDs/YiSang/Icons/Noir/Skill3_2.webp", skillNum: "Skill 3-2" },
+        { skillName: "ControllingOversightForControl", icon: "IDs/YiSang/Icons/Noir/Defense.webp", skillNum: "Defense" },
     ] satisfies Skill[],
     HeishouYiSang: [
         { skillName: "Cut Down and Trample", icon: "IDs/YiSang/Icons/Heishou/Skill1.webp", skillNum: "Skill 1" },
