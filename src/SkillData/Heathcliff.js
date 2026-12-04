@@ -75,7 +75,7 @@ export const heathcliffskillData = {
         { skillName: "Kicking", icon: "IDs/Heathcliff/Icons/Middle/Skill1.png", skillNum: "Skill 1" },
         { skillName: "Watch Your Back!", icon: "IDs/Heathcliff/Icons/Middle/Skill2.png", skillNum: "Skill 2" },
         { skillName: "MY HAIR COUPOOOOOOOOOOONS!!!!", icon: "IDs/Heathcliff/Icons/Middle/Skill3.png", skillNum: "Skill 3" },
-        { skillName: "COMPLETE AND TOTAL EXTERMINATION!!", icon: "IDs/Heathcliff/Icons/Middle/3_2.png", skillNum: "Skill 3-2" },
+        { skillName: "COMPLETE AND TOTAL EXTERMINATION!!", icon: "IDs/Heathcliff/Icons/Middle/Skill3_2.png", skillNum: "Skill 3-2" },
         { skillName: "Payback", icon: "IDs/Heathcliff/Icons/Middle/Defense.png", skillNum: "Defense" }
     ],
     PequodHeathcliff: [

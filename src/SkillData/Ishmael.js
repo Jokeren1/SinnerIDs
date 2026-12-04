@@ -90,10 +90,10 @@ export const ishmaelskillData = {
         { skillName: "Do Not Fear", icon: "IDs/Ishmael/Icons/Pequod/Defense.webp", skillNum: "Defense" }
     ],
     RcorpIshmael: [
-        { skillName: "Mind Strike", icon: "IDs/Ishmael/Icons/Rcorp/Skill1.webp", skillNum: "Skill 1" },
-        { skillName: "Flaying Surge", icon: "IDs/Ishmael/Icons/Rcorp/Skill2.webp", skillNum: "Skill 2" },
-        { skillName: "Mind Whip", icon: "IDs/Ishmael/Icons/Rcorp/Skill3.webp", skillNum: "Skill 3" },
-        { skillName: "Evade", icon: "IDs/Ishmael/Icons/Rcorp/Defense.webp", skillNum: "Defense" }
+        { skillName: "Mind Strike", icon: "IDs/Ishmael/Icons/RCorp/Skill1.webp", skillNum: "Skill 1" },
+        { skillName: "Flaying Surge", icon: "IDs/Ishmael/Icons/RCorp/Skill2.webp", skillNum: "Skill 2" },
+        { skillName: "Mind Whip", icon: "IDs/Ishmael/Icons/RCorp/Skill3.webp", skillNum: "Skill 3" },
+        { skillName: "Evade", icon: "IDs/Ishmael/Icons/RCorp/Defense.webp", skillNum: "Defense" }
     ],
     ZweiIshmael: [
         { skillName: "Zwei Knight's Greatsword Form", icon: "IDs/Ishmael/Icons/Zwei/Skill1.webp", skillNum: "Skill 1" },

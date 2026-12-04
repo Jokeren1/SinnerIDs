@@ -8,73 +8,95 @@
 </head>
 
 <body>
-    <div id="mainMenu">
-        Main Menu
+    <div id="mainMenu" class="screen">
+        <header class="screen-header">
+            <span class="header-spacer" aria-hidden="true"></span>
+            <div class="screen-heading">
+                <h1 class="screen-title">SELECT SINNER</h1>
+            </div>
+            <span class="header-spacer" aria-hidden="true"></span>
+        </header>
 
-        <div class = "grid-container">
-            <div id = "sinnerGrid" class = "grid-container"></div>
-        </div>
+        <div id="sinnerGrid" class="sinner-grid"></div>
     </div>
 
-    <div id="idMenu" hidden>
+    <div id="idMenu" class="screen" hidden>
+        <header class="screen-header">
+            <button id="backButton" class="back-button">&lsaquo; Back</button>
+            <div class="screen-heading">
+                <h1 class="screen-title">SELECT IDENTITY</h1>
+                <p id="selectedSinnerName" class="screen-subtitle"></p>
+            </div>
+            <span class="header-spacer" aria-hidden="true"></span>
+        </header>
+
         <div class="id-menu-layout">
-            <div class="selected-id-panel">
-                <h1 id="selectedSinnerName">
-                    Yi Sang
-                </h1>
+            <aside class="selected-id-panel">
+                <div class="equipped-portrait-frame">
+                    <img id="equippedIDPortrait" src="" alt="">
+                </div>
+                <p class="equipped-label">Equipped ID</p>
+                <p id="equippedIDName" class="equipped-name"></p>
+                <span id="equippedRarity" class="rarity-badge"></span>
+            </aside>
 
-                <img
-                    id="equippedIDPortrait"
-                    src=""
-                    alt=""
-                >
+            <div class="id-list-panel">
+                <div class="id-toolbar">
+                    <div class="filter-group" role="group" aria-label="Filter by rarity">
+                        <span class="filter-label">Filter</span>
+                        <button class="filter-chip active" data-rarity="all" aria-pressed="true">All</button>
+                        <button class="filter-chip rarity-1" data-rarity="1" aria-pressed="false">&Oslash;</button>
+                        <button class="filter-chip rarity-2" data-rarity="2" aria-pressed="false">&Oslash;&Oslash;</button>
+                        <button class="filter-chip rarity-3" data-rarity="3" aria-pressed="false">&Oslash;&Oslash;&Oslash;</button>
+                    </div>
 
-                <p id="equippedIDName">
-                    LCB Sinner
-                </p>
+                    <div class="sort-group">
+                        <span id="idCount" class="id-count"></span>
+                        <select id="sortSelect" class="sort-select" aria-label="Sort identities">
+                            <option value="default">Default order</option>
+                            <option value="name">Name (A&ndash;Z)</option>
+                            <option value="rarity-desc">Rarity (high &rarr; low)</option>
+                            <option value="rarity-asc">Rarity (low &rarr; high)</option>
+                        </select>
+                    </div>
+                </div>
 
-                <button id="backButton">
-                    Back
-                </button>
-
-            </div>
-
-            <div
-                id="idGrid"
-                class="id-grid"
-            >
+                <div id="idGrid" class="id-grid"></div>
             </div>
         </div>
-
     </div>
-    
-    <div id="idViewer" hidden>
-        ID Viewer
-        <img
-            id="FullArt"
-            src=""
-            alt=""
-        >
 
-        <button id="playVoiceline">
-            Play Voiceline
-        </button>
+    <div id="idViewer" class="screen" hidden>
+        <header class="screen-header">
+            <button id="backButton2" class="back-button">&lsaquo; Back</button>
+        </header>
 
-        <button id="stopVoiceline">
-            Stop Voiceline
-        </button>
+        <div class="id-viewer-layout">
+            <figure class="full-art-panel">
+                <img id="FullArt" src="" alt="">
+            </figure>
 
-        <button id="equipID">
-            Select ID
-        </button>
+            <section class="id-info-panel">
+                <div class="id-meta">
+                    <span id="idSinnerName" class="id-sinner"></span>
+                    <span id="idRarity" class="rarity-badge"></span>
+                </div>
+                <h1 id="idNameText" class="id-name"></h1>
 
-        <button id="backButton2">
-            Back
-        </button>
+                <!-- Only this middle section scrolls; the name above and the buttons below stay put. -->
+                <div class="id-scroll-area">
+                    <p id="quoteText" class="id-quote"></p>
+                    <div id="skillGrid" class="skill-groups"></div>
+                </div>
 
-        <h1 id="idNameText"></h1>
-        <p id="quoteText"></p>
-        <div id="skillGrid"></div>
+                <div class="viewer-actions">
+                    <button id="playVoiceline" class="icon-button" aria-label="Play voiceline" data-tip="Play voiceline">&#9654;</button>
+                    <button id="stopVoiceline" class="icon-button" aria-label="Stop voiceline" data-tip="Stop voiceline">&#9632;</button>
+                    <button id="equipID" class="equip-button">Equip ID</button>
+                </div>
+            </section>
+        </div>
+
         <audio id="voiceline"></audio>
     </div>
 
