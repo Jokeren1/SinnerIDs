@@ -1,0 +1,200 @@
+[
+  {
+    "slug": "lcb",
+    "name": "LCB Sinner",
+    "rarity": 1,
+    "max": { "quote": "Call me Ishmael, if you please.", "voiceExt": "wav" },
+    "skills": [
+      { "slot": "skill1", "name": "Loggerhead" },
+      { "slot": "skill2", "name": "Slide" },
+      { "slot": "skill3", "name": "Shield Bash" },
+      { "slot": "defense", "name": "Guard" }
+    ]
+  },
+  {
+    "slug": "edgar",
+    "name": "Edgar Family Butler",
+    "rarity": 2,
+    "max": { "quote": "I am a Butler in the employment of your household. What else could I possibly provide other than the utmost competence? I will clean up every fool who seeks to take advantage of your sickness." },
+    "skills": [
+      { "slot": "skill1", "name": "Sweeping Redirection" },
+      { "slot": "skill2", "name": "Housekeeping" },
+      { "slot": "skill3", "name": "Restraining Technique" },
+      { "slot": "defense", "name": "Evade" }
+    ]
+  },
+  {
+    "slug": "lccb",
+    "name": "LCCB Assistant Manager",
+    "rarity": 2,
+    "max": { "quote": "Ishmael speaking. Is there anything I can help you with?", "voiceExt": "wav" },
+    "skills": [
+      { "slot": "skill1", "name": "Shove" },
+      { "slot": "skill2", "name": "Quake Rounds" },
+      { "slot": "skill3", "name": "Suppress" },
+      { "slot": "defense", "name": "Guard" }
+    ]
+  },
+  {
+    "slug": "sloshing",
+    "name": "Lobotomy E.G.O::Sloshing",
+    "rarity": 2,
+    "max": { "quote": "Oh, joy... I get recognition for this nonsense... Not sure how I should feel about it.", "voiceExt": "wav" },
+    "skills": [
+      { "slot": "skill1", "name": "It's Heavy...!" },
+      { "slot": "skill2", "name": "It's Churning...!" },
+      { "slot": "skill3", "name": "Corrosive Splash" },
+      { "slot": "defense", "name": "Guard" }
+    ]
+  },
+  {
+    "slug": "shi",
+    "name": "Shi Assoc. South Section 5",
+    "rarity": 2,
+    "max": { "quote": "I'll repay the favor with my performance, now that it's more reliable and efficient.", "voiceExt": "wav" },
+    "skills": [
+      { "slot": "skill1", "name": "Flying Sword" },
+      { "slot": "skill2", "name": "Flashing Strike" },
+      { "slot": "skill3", "name": "Catch Breath" },
+      { "slot": "defense", "name": "Counter" }
+    ]
+  },
+  {
+    "slug": "family",
+    "name": "Family Heirarch Candidate",
+    "rarity": 3,
+    "max": { "quote": "Didn't even have the courtesy of showing up to my banquet, but now you're here… at my Nuanxiangwu. Itching for a chance to cut off my head, huh?", "voiceExt": "wav" },
+    "skills": [
+      { "slot": "skill1", "name": "Crimson Strike" },
+      { "slot": "skill1-2", "name": "Crimson Strike - Launcher [始]" },
+      { "slot": "skill2", "name": "Crimson Phoenix" },
+      { "slot": "skill3", "name": "Crimson Spring" },
+      { "slot": "defense", "name": "Adept Evasion" }
+    ]
+  },
+  {
+    "slug": "rouge",
+    "name": "Haute Couture::Boutique du Rouge",
+    "rarity": 3,
+    "max": { "quote": "Don... Desire... The Voice may have faded, but I can't seem to forget it.", "voiceExt": "wav" },
+    "skills": [
+      { "slot": "skill1", "name": "Ahh... You Can't Hear It, Can You?" },
+      { "slot": "skill2", "name": "Indeed, the Silence of the Voice Did Not Signify Its Absence!" },
+      { "slot": "skill3", "name": "Scrape It Out, Rip It Off, and Nail It Down!" },
+      { "slot": "defense", "name": "Of Course… There was Meaning to this World After All" },
+      { "slot": "defense2", "name": "As the Voice Says, I Gladly Withdraw into Myself" }
+    ]
+  },
+  {
+    "slug": "middle",
+    "name": "The House of Spiders: The Middle Apprentice",
+    "rarity": 3,
+    "max": { "quote": "Nahh, he folded way too quick. Was tryna see every single move he'd flexed about in interviews and video streams—dude looked exactly like that protagonist from City Fighter 3 and all… Ugh, I really should've gotten an autograph before I kicked his ass into the afterlife.", "voiceExt": "wav" },
+    "skills": [
+      { "slot": "skill1", "name": "Totally Badass Ass-kicking" },
+      { "slot": "skill2", "name": "Crossing Dervish" },
+      { "slot": "skill3", "name": "Violet~ Breaking Slam" },
+      { "slot": "defense", "name": "I'll Get You Back for This, Man" }
+    ]
+  },
+  {
+    "slug": "jeong",
+    "name": "Jeong's Office Rep",
+    "rarity": 3,
+    "max": { "quote": "Nope. The card's out in the open... there's no forfeiting once the die is cast. No matter how screwed you are.", "voiceExt": "wav" },
+    "skills": [
+      { "slot": "skill1", "name": "Tsuru-giri [鶴斬り]" },
+      { "slot": "skill2", "name": "Susuki Misdirection" },
+      { "slot": "skill3", "name": "Sakura-sen [桜閃]" },
+      { "slot": "skill3-2", "name": "Kōzan [光斬]" },
+      { "slot": "defense", "name": "Shuffle Hands - Floral Deck" }
+    ]
+  },
+  {
+    "slug": "kurokumo",
+    "name": "Kurokumo Clan Captain",
+    "rarity": 3,
+    "max": { "quote": "My name is Ishmael, thirty-fourth Captain of the Kurokumo Clan… And I accept your Showdown challenge." },
+    "skills": [
+      { "slot": "skill1", "name": "Clean Up" },
+      { "slot": "skill2", "name": "Sharpened Blade" },
+      { "slot": "skill3", "name": "Ink Over" },
+      { "slot": "defense", "name": "Scattering Slash" }
+    ]
+  },
+  {
+    "slug": "lcd",
+    "name": "LCD OSIR Team",
+    "rarity": 3,
+    "max": { "quote": "The winds may wear me down, and the rains may weather me hollow, but the edge of my blade shall never dull. Therefore, I will take up my burden as I am bidden to carry myself. *exhale* LCD On-site Investigative Reasoning Team Ishmael—now commencing Distortion capture as directed.", "voiceExt": "wav" },
+    "skills": [
+      { "slot": "skill1", "name": "Rending Arts" },
+      { "slot": "skill2", "name": "Acupuncture" },
+      { "slot": "skill2-2", "name": "To Claim Their Bones" },
+      { "slot": "skill3", "name": "Lucent Rippling Flame" },
+      { "slot": "skill3-2", "name": "Even the Balance - Lucent Rippling Flame" },
+      { "slot": "defense", "name": "I'll Light the Path Forward" },
+      { "slot": "defense2", "name": "Observing the Stones on the Board" }
+    ]
+  },
+  {
+    "slug": "liu",
+    "name": "Liu Assoc. South Section 4",
+    "rarity": 3,
+    "max": { "quote": "...I see. I'll get busier, won't I. Well, I'll be training myself to prepare for it.", "voiceExt": "wav" },
+    "skills": [
+      { "slot": "skill1", "name": "Red Kick" },
+      { "slot": "skill2", "name": "Frontal Assault" },
+      { "slot": "skill3", "name": "Inner Gate Elbow Strike" },
+      { "slot": "defense", "name": "Counter" }
+    ]
+  },
+  {
+    "slug": "molar",
+    "name": "Molar Boatworks Fixer",
+    "rarity": 3,
+    "max": { "quote": "Hup... I made a few modifications to the crab driver. I might try using this one to get the big guy.", "voiceExt": "wav" },
+    "skills": [
+      { "slot": "skill1", "name": "Ready to Crush" },
+      { "slot": "skill2", "name": "Explosive Blast" },
+      { "slot": "skill3", "name": "Risky Judgement" },
+      { "slot": "defense", "name": "Nimble Steps" }
+    ]
+  },
+  {
+    "slug": "pequod",
+    "name": "The Pequod Captain",
+    "rarity": 3,
+    "max": { "quote": "Thunder and lightning… Yes, the battle of our lifetimes will soon be upon us! We will hunt the Whale of all evils! Hahahahahaha!" },
+    "skills": [
+      { "slot": "skill1", "name": "To Me!" },
+      { "slot": "skill2", "name": "Purse Them to the End!" },
+      { "slot": "skill3", "name": "Harpoon of Obsession" },
+      { "slot": "defense", "name": "Do Not Fear" }
+    ]
+  },
+  {
+    "slug": "rcorp",
+    "name": "R Corp. 4th Pack Reindeer",
+    "rarity": 3,
+    "max": { "quote": "Hngh... Haah, I feel my power has grown more potent... But my headache's gotten worse, too...", "voiceExt": "wav" },
+    "skills": [
+      { "slot": "skill1", "name": "Mind Strike" },
+      { "slot": "skill2", "name": "Flaying Surge" },
+      { "slot": "skill3", "name": "Mind Whip" },
+      { "slot": "defense", "name": "Evade" }
+    ]
+  },
+  {
+    "slug": "zwei",
+    "name": "Zwei Assoc. West Section 3",
+    "rarity": 3,
+    "max": { "quote": "Don't worry. Not even a single arrow will get through as long as I stand between you and your enemies." },
+    "skills": [
+      { "slot": "skill1", "name": "Zwei Knight's Greatsword Form" },
+      { "slot": "skill2", "name": "Can't Let You Through." },
+      { "slot": "skill3", "name": "Ward" },
+      { "slot": "defense", "name": "Your Shield" }
+    ]
+  }
+]

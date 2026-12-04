@@ -1,0 +1,7487 @@
+[
+ {
+  "op": "move",
+  "from": "Concept/placeholder.mp3",
+  "to": "IDs/_placeholders/voice.mp3"
+ },
+ {
+  "op": "move",
+  "from": "Concept/WIP.png",
+  "to": "IDs/_placeholders/skill.png"
+ },
+ {
+  "op": "move",
+  "from": "Concept/WIP1.png",
+  "to": "IDs/_placeholders/art.png"
+ },
+ {
+  "op": "move",
+  "from": "Concept/WIP2.png",
+  "to": "IDs/_placeholders/portrait.png"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Don/BL_Don.webp",
+  "to": "IDs/Don/bl/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Don/CE3_Don.webp",
+  "to": "IDs/Don/ce3/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Don/CS5_Don.webp",
+  "to": "IDs/Don/cs5/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Don/Heishou_Don.webp",
+  "to": "IDs/Don/heishou/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Don/Icons/Blade/Defense.webp",
+  "to": "IDs/Don/bl/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Don/Icons/Blade/Skill1.webp",
+  "to": "IDs/Don/bl/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Don/Icons/Blade/Skill2.webp",
+  "to": "IDs/Don/bl/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Don/Icons/Blade/Skill3.webp",
+  "to": "IDs/Don/bl/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Don/Icons/CinqE/Defense.webp",
+  "to": "IDs/Don/ce3/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Don/Icons/CinqE/Skill1.webp",
+  "to": "IDs/Don/ce3/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Don/Icons/CinqE/Skill2.webp",
+  "to": "IDs/Don/ce3/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Don/Icons/CinqE/Skill3.webp",
+  "to": "IDs/Don/ce3/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Don/Icons/CinqS/Defense.webp",
+  "to": "IDs/Don/cs5/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Don/Icons/CinqS/Skill1.webp",
+  "to": "IDs/Don/cs5/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Don/Icons/CinqS/Skill2.webp",
+  "to": "IDs/Don/cs5/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Don/Icons/CinqS/Skill3.webp",
+  "to": "IDs/Don/cs5/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Don/Icons/Heishou/Defense.webp",
+  "to": "IDs/Don/heishou/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Don/Icons/Heishou/Skill1.webp",
+  "to": "IDs/Don/heishou/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Don/Icons/Heishou/Skill2.webp",
+  "to": "IDs/Don/heishou/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Don/Icons/Heishou/Skill3.webp",
+  "to": "IDs/Don/heishou/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Don/Icons/Index/Defense.webp",
+  "to": "IDs/Don/index/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Don/Icons/Index/Defense2.webp",
+  "to": "IDs/Don/index/skills/defense2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Don/Icons/Index/Skill1_2.webp",
+  "to": "IDs/Don/index/skills/skill1-2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Don/Icons/Index/Skill1.webp",
+  "to": "IDs/Don/index/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Don/Icons/Index/Skill2_2.webp",
+  "to": "IDs/Don/index/skills/skill2-2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Don/Icons/Index/Skill2.webp",
+  "to": "IDs/Don/index/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Don/Icons/Index/Skill3_2.webp",
+  "to": "IDs/Don/index/skills/skill3-2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Don/Icons/Index/Skill3.webp",
+  "to": "IDs/Don/index/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Don/Icons/Lantern/Defense.webp",
+  "to": "IDs/Don/lantern/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Don/Icons/Lantern/Skill1.webp",
+  "to": "IDs/Don/lantern/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Don/Icons/Lantern/Skill2.webp",
+  "to": "IDs/Don/lantern/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Don/Icons/Lantern/Skill3.webp",
+  "to": "IDs/Don/lantern/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Don/Icons/LCB/Defense.webp",
+  "to": "IDs/Don/lcb/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Don/Icons/LCB/Skill1.webp",
+  "to": "IDs/Don/lcb/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Don/Icons/LCB/Skill2.webp",
+  "to": "IDs/Don/lcb/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Don/Icons/LCB/Skill3.webp",
+  "to": "IDs/Don/lcb/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Don/Icons/Manager/Defense.webp",
+  "to": "IDs/Don/manager/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Don/Icons/Manager/Defense2.webp",
+  "to": "IDs/Don/manager/skills/defense2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Don/Icons/Manager/Skill1_2.webp",
+  "to": "IDs/Don/manager/skills/skill1-2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Don/Icons/Manager/Skill1.webp",
+  "to": "IDs/Don/manager/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Don/Icons/Manager/Skill2_2.webp",
+  "to": "IDs/Don/manager/skills/skill2-2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Don/Icons/Manager/Skill2.webp",
+  "to": "IDs/Don/manager/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Don/Icons/Manager/Skill3_2.webp",
+  "to": "IDs/Don/manager/skills/skill3-2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Don/Icons/Manager/Skill3.webp",
+  "to": "IDs/Don/manager/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Don/Icons/Middle/Defense.webp",
+  "to": "IDs/Don/middle/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Don/Icons/Middle/Skill1.webp",
+  "to": "IDs/Don/middle/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Don/Icons/Middle/Skill2.webp",
+  "to": "IDs/Don/middle/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Don/Icons/Middle/Skill3.webp",
+  "to": "IDs/Don/middle/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Don/Icons/NCorp/Defense.webp",
+  "to": "IDs/Don/ncorp/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Don/Icons/NCorp/Skill1.webp",
+  "to": "IDs/Don/ncorp/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Don/Icons/NCorp/Skill2.webp",
+  "to": "IDs/Don/ncorp/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Don/Icons/NCorp/Skill3.webp",
+  "to": "IDs/Don/ncorp/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Don/Icons/Noir/Defense.webp",
+  "to": "IDs/Don/noir/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Don/Icons/Noir/Skill1_2.webp",
+  "to": "IDs/Don/noir/skills/skill1-2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Don/Icons/Noir/Skill1.webp",
+  "to": "IDs/Don/noir/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Don/Icons/Noir/Skill2.webp",
+  "to": "IDs/Don/noir/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Don/Icons/Noir/Skill3_2.webp",
+  "to": "IDs/Don/noir/skills/skill3-2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Don/Icons/Noir/Skill3.webp",
+  "to": "IDs/Don/noir/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Don/Icons/QoH/Defense.webp",
+  "to": "IDs/Don/love/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Don/Icons/QoH/Skill1_2.webp",
+  "to": "IDs/Don/love/skills/skill1-2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Don/Icons/QoH/Skill1.webp",
+  "to": "IDs/Don/love/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Don/Icons/QoH/Skill2_2.webp",
+  "to": "IDs/Don/love/skills/skill2-2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Don/Icons/QoH/Skill2.webp",
+  "to": "IDs/Don/love/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Don/Icons/QoH/Skill3_2.webp",
+  "to": "IDs/Don/love/skills/skill3-2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Don/Icons/QoH/Skill3.webp",
+  "to": "IDs/Don/love/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Don/Icons/Shi/Defense.webp",
+  "to": "IDs/Don/sa5/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Don/Icons/Shi/Skill1.webp",
+  "to": "IDs/Don/sa5/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Don/Icons/Shi/Skill2.webp",
+  "to": "IDs/Don/sa5/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Don/Icons/Shi/Skill3.webp",
+  "to": "IDs/Don/sa5/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Don/Icons/TCorp/Defense.webp",
+  "to": "IDs/Don/tcorp/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Don/Icons/TCorp/Skill1.webp",
+  "to": "IDs/Don/tcorp/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Don/Icons/TCorp/Skill2.webp",
+  "to": "IDs/Don/tcorp/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Don/Icons/TCorp/Skill3.webp",
+  "to": "IDs/Don/tcorp/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Don/Icons/WCorp/Defense.webp",
+  "to": "IDs/Don/wcorp/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Don/Icons/WCorp/Skill1.webp",
+  "to": "IDs/Don/wcorp/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Don/Icons/WCorp/Skill2.webp",
+  "to": "IDs/Don/wcorp/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Don/Icons/WCorp/Skill3.webp",
+  "to": "IDs/Don/wcorp/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Don/Icons/Wedge/Defense.webp",
+  "to": "IDs/Don/wedge/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Don/Icons/Wedge/Skill1.webp",
+  "to": "IDs/Don/wedge/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Don/Icons/Wedge/Skill2.webp",
+  "to": "IDs/Don/wedge/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Don/Icons/Wedge/Skill3_2.webp",
+  "to": "IDs/Don/wedge/skills/skill3-2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Don/Icons/Wedge/Skill3.webp",
+  "to": "IDs/Don/wedge/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Don/Index_Don.webp",
+  "to": "IDs/Don/index/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Don/Lantern_Don.webp",
+  "to": "IDs/Don/lantern/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Don/LCB_Don.webp",
+  "to": "IDs/Don/lcb/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Don/Love_Don.webp",
+  "to": "IDs/Don/love/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Don/Manager_Don.webp",
+  "to": "IDs/Don/manager/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Don/Middle_Don.webp",
+  "to": "IDs/Don/middle/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Don/NCorp_Don.webp",
+  "to": "IDs/Don/ncorp/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Don/Noir_Don.webp",
+  "to": "IDs/Don/noir/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Don/Portraits/BL_Don.jpg",
+  "to": "IDs/Don/bl/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Don/Portraits/CE3_Don.jpg",
+  "to": "IDs/Don/ce3/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Don/Portraits/CS5_Don.jpg",
+  "to": "IDs/Don/cs5/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Don/Portraits/Heishou_Don.jpg",
+  "to": "IDs/Don/heishou/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Don/Portraits/Index_Don.jpg",
+  "to": "IDs/Don/index/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Don/Portraits/Lantern_Don.jpg",
+  "to": "IDs/Don/lantern/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Don/Portraits/LCB_Don.jpg",
+  "to": "IDs/Don/lcb/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Don/Portraits/Love_Don.jpg",
+  "to": "IDs/Don/love/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Don/Portraits/Manager_Don.jpg",
+  "to": "IDs/Don/manager/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Don/Portraits/Middle_Don.jpg",
+  "to": "IDs/Don/middle/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Don/Portraits/NCorp_Don.jpg",
+  "to": "IDs/Don/ncorp/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Don/Portraits/Noir_Don.jpg",
+  "to": "IDs/Don/noir/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Don/Portraits/SA5_Don.jpg",
+  "to": "IDs/Don/sa5/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Don/Portraits/TCorp_Don.jpg",
+  "to": "IDs/Don/tcorp/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Don/Portraits/WCorp_Don.jpg",
+  "to": "IDs/Don/wcorp/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Don/Portraits/Wedge_Don.jpg",
+  "to": "IDs/Don/wedge/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Don/SA5_Don.webp",
+  "to": "IDs/Don/sa5/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Don/TCorp_Don.webp",
+  "to": "IDs/Don/tcorp/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Don/Voicelines/Blade.ogg",
+  "to": "IDs/Don/bl/voice-max.ogg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Don/Voicelines/CinqE.wav",
+  "to": "IDs/Don/ce3/voice-max.wav"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Don/Voicelines/CinqS.wav",
+  "to": "IDs/Don/cs5/voice-max.wav"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Don/Voicelines/Heishou.wav",
+  "to": "IDs/Don/heishou/voice-max.wav"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Don/Voicelines/Index.wav",
+  "to": "IDs/Don/index/voice-max.wav"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Don/Voicelines/Lantern.ogg",
+  "to": "IDs/Don/lantern/voice-max.ogg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Don/Voicelines/LCB.wav",
+  "to": "IDs/Don/lcb/voice-max.wav"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Don/Voicelines/Manager.ogg",
+  "to": "IDs/Don/manager/voice-max.ogg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Don/Voicelines/Middle.ogg",
+  "to": "IDs/Don/middle/voice-max.ogg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Don/Voicelines/NCorp.wav",
+  "to": "IDs/Don/ncorp/voice-max.wav"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Don/Voicelines/Noir.wav",
+  "to": "IDs/Don/noir/voice-max.wav"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Don/Voicelines/QoH.wav",
+  "to": "IDs/Don/love/voice-max.wav"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Don/Voicelines/Shi.wav",
+  "to": "IDs/Don/sa5/voice-max.wav"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Don/Voicelines/TCorp.ogg",
+  "to": "IDs/Don/tcorp/voice-max.ogg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Don/Voicelines/WCorp.wav",
+  "to": "IDs/Don/wcorp/voice-max.wav"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Don/Voicelines/Wedge.wav",
+  "to": "IDs/Don/wedge/voice-max.wav"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Don/WCorp_Don.webp",
+  "to": "IDs/Don/wcorp/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Don/Wedge_Don.webp",
+  "to": "IDs/Don/wedge/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Faust/Ardor_Faust.webp",
+  "to": "IDs/Faust/ardor/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Faust/BL_Faust.webp",
+  "to": "IDs/Faust/bl/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Faust/Dawn.png",
+  "to": "IDs/Faust/dawn/art-max.png"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Faust/Grips_Faust.webp",
+  "to": "IDs/Faust/grips/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Faust/Heishou_Faust.webp",
+  "to": "IDs/Faust/heishou/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Faust/Icons/Blade/Defense.webp",
+  "to": "IDs/Faust/bl/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Faust/Icons/Blade/Skill1.webp",
+  "to": "IDs/Faust/bl/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Faust/Icons/Blade/Skill2.webp",
+  "to": "IDs/Faust/bl/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Faust/Icons/Blade/Skill3.webp",
+  "to": "IDs/Faust/bl/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Faust/Icons/Butler/Defense.webp",
+  "to": "IDs/Faust/wh/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Faust/Icons/Butler/Skill1.webp",
+  "to": "IDs/Faust/wh/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Faust/Icons/Butler/Skill2.webp",
+  "to": "IDs/Faust/wh/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Faust/Icons/Butler/Skill3.webp",
+  "to": "IDs/Faust/wh/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Faust/Icons/Heishou/Defense.webp",
+  "to": "IDs/Faust/heishou/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Faust/Icons/Heishou/Defense2.webp",
+  "to": "IDs/Faust/heishou/skills/defense2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Faust/Icons/Heishou/Skill1.webp",
+  "to": "IDs/Faust/heishou/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Faust/Icons/Heishou/Skill2.webp",
+  "to": "IDs/Faust/heishou/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Faust/Icons/Heishou/Skill3_2.webp",
+  "to": "IDs/Faust/heishou/skills/skill3-2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Faust/Icons/Heishou/Skill3.webp",
+  "to": "IDs/Faust/heishou/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Faust/Icons/Index/Defense.webp",
+  "to": "IDs/Faust/index/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Faust/Icons/Index/Skill1.webp",
+  "to": "IDs/Faust/index/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Faust/Icons/Index/Skill2.webp",
+  "to": "IDs/Faust/index/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Faust/Icons/Index/Skill3.webp",
+  "to": "IDs/Faust/index/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Faust/Icons/LCB/Defense.webp",
+  "to": "IDs/Faust/lcb/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Faust/Icons/LCB/Skill1.webp",
+  "to": "IDs/Faust/lcb/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Faust/Icons/LCB/Skill2.webp",
+  "to": "IDs/Faust/lcb/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Faust/Icons/LCB/Skill3.webp",
+  "to": "IDs/Faust/lcb/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Faust/Icons/LCE/Defense.webp",
+  "to": "IDs/Faust/ardor/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Faust/Icons/LCE/Skill1.webp",
+  "to": "IDs/Faust/ardor/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Faust/Icons/LCE/Skill2.webp",
+  "to": "IDs/Faust/ardor/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Faust/Icons/LCE/Skill3_2.webp",
+  "to": "IDs/Faust/ardor/skills/skill3-2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Faust/Icons/LCE/Skill3.webp",
+  "to": "IDs/Faust/ardor/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Faust/Icons/Lobotomy/Defense.webp",
+  "to": "IDs/Faust/lcr/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Faust/Icons/Lobotomy/Skill1.webp",
+  "to": "IDs/Faust/lcr/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Faust/Icons/Lobotomy/Skill2.webp",
+  "to": "IDs/Faust/lcr/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Faust/Icons/Lobotomy/Skill3.webp",
+  "to": "IDs/Faust/lcr/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Faust/Icons/MultiCrack/Defense.webp",
+  "to": "IDs/Faust/mcr/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Faust/Icons/MultiCrack/Skill1.webp",
+  "to": "IDs/Faust/mcr/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Faust/Icons/MultiCrack/Skill2.webp",
+  "to": "IDs/Faust/mcr/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Faust/Icons/MultiCrack/Skill3.webp",
+  "to": "IDs/Faust/mcr/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Faust/Icons/NCorp/Defense.webp",
+  "to": "IDs/Faust/grips/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Faust/Icons/NCorp/Skill1.webp",
+  "to": "IDs/Faust/grips/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Faust/Icons/NCorp/Skill2.webp",
+  "to": "IDs/Faust/grips/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Faust/Icons/NCorp/Skill3.webp",
+  "to": "IDs/Faust/grips/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Faust/Icons/Regret/Defense.webp",
+  "to": "IDs/Faust/regret/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Faust/Icons/Regret/Skill1.webp",
+  "to": "IDs/Faust/regret/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Faust/Icons/Regret/Skill2.webp",
+  "to": "IDs/Faust/regret/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Faust/Icons/Regret/Skill3.webp",
+  "to": "IDs/Faust/regret/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Faust/Icons/Ring/Defense.webp",
+  "to": "IDs/Faust/ring/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Faust/Icons/Ring/Defense2.webp",
+  "to": "IDs/Faust/ring/skills/defense2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Faust/Icons/Ring/Defense3.webp",
+  "to": "IDs/Faust/ring/skills/defense3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Faust/Icons/Ring/Skill1_2.webp",
+  "to": "IDs/Faust/ring/skills/skill1-2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Faust/Icons/Ring/Skill1.webp",
+  "to": "IDs/Faust/ring/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Faust/Icons/Ring/Skill2_2.webp",
+  "to": "IDs/Faust/ring/skills/skill2-2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Faust/Icons/Ring/Skill2.webp",
+  "to": "IDs/Faust/ring/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Faust/Icons/Ring/Skill3_2.webp",
+  "to": "IDs/Faust/ring/skills/skill3-2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Faust/Icons/Ring/Skill3.webp",
+  "to": "IDs/Faust/ring/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Faust/Icons/Seven/Defense.webp",
+  "to": "IDs/Faust/sa4/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Faust/Icons/Seven/Skill1.webp",
+  "to": "IDs/Faust/sa4/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Faust/Icons/Seven/Skill2.webp",
+  "to": "IDs/Faust/sa4/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Faust/Icons/Seven/Skill3.webp",
+  "to": "IDs/Faust/sa4/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Faust/Icons/Shi/Defense.webp",
+  "to": "IDs/Faust/se3/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Faust/Icons/Shi/Defense2.webp",
+  "to": "IDs/Faust/se3/skills/defense2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Faust/Icons/Shi/Skill1.webp",
+  "to": "IDs/Faust/se3/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Faust/Icons/Shi/Skill2.webp",
+  "to": "IDs/Faust/se3/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Faust/Icons/Shi/Skill3_2_2.webp",
+  "to": "IDs/Faust/se3/skills/skill3-2_2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Faust/Icons/Shi/Skill3_2_3.webp",
+  "to": "IDs/Faust/se3/skills/skill3-2_3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Faust/Icons/Shi/Skill3_2_4.webp",
+  "to": "IDs/Faust/se3/skills/skill3-2_4.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Faust/Icons/Shi/Skill3_2.webp",
+  "to": "IDs/Faust/se3/skills/skill3-2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Faust/Icons/Shi/Skill3.webp",
+  "to": "IDs/Faust/se3/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Faust/Icons/WCorp/Defense.webp",
+  "to": "IDs/Faust/wcorp/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Faust/Icons/WCorp/Skill1.webp",
+  "to": "IDs/Faust/wcorp/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Faust/Icons/WCorp/Skill2.webp",
+  "to": "IDs/Faust/wcorp/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Faust/Icons/WCorp/Skill3.webp",
+  "to": "IDs/Faust/wcorp/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Faust/Icons/Zwei/Defense.webp",
+  "to": "IDs/Faust/zs4/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Faust/Icons/Zwei/Skill1.webp",
+  "to": "IDs/Faust/zs4/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Faust/Icons/Zwei/Skill2.webp",
+  "to": "IDs/Faust/zs4/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Faust/Icons/Zwei/Skill3.webp",
+  "to": "IDs/Faust/zs4/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Faust/Index_Faust.webp",
+  "to": "IDs/Faust/index/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Faust/LCB_Faust.webp",
+  "to": "IDs/Faust/lcb/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Faust/LCR_Faust.webp",
+  "to": "IDs/Faust/lcr/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Faust/MCR_Faust.webp",
+  "to": "IDs/Faust/mcr/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Faust/Portraits/Ardor_Faust.jpg",
+  "to": "IDs/Faust/ardor/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Faust/Portraits/BL_Faust.jpg",
+  "to": "IDs/Faust/bl/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Faust/Portraits/Dawn.png",
+  "to": "IDs/Faust/dawn/portrait-max.png"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Faust/Portraits/Grips_Faust.jpg",
+  "to": "IDs/Faust/grips/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Faust/Portraits/Heishou_Faust.jpg",
+  "to": "IDs/Faust/heishou/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Faust/Portraits/Index_Faust.jpg",
+  "to": "IDs/Faust/index/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Faust/Portraits/LCB_Faust.jpg",
+  "to": "IDs/Faust/lcb/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Faust/Portraits/LCR_Faust.jpg",
+  "to": "IDs/Faust/lcr/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Faust/Portraits/MCR_Faust.jpg",
+  "to": "IDs/Faust/mcr/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Faust/Portraits/Regret_Faust.jpg",
+  "to": "IDs/Faust/regret/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Faust/Portraits/Ring_Faust.jpg",
+  "to": "IDs/Faust/ring/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Faust/Portraits/SA4_Faust.jpg",
+  "to": "IDs/Faust/sa4/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Faust/Portraits/SE3_Faust.jpg",
+  "to": "IDs/Faust/se3/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Faust/Portraits/WCorp_Faust.jpg",
+  "to": "IDs/Faust/wcorp/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Faust/Portraits/WH_Faust.jpg",
+  "to": "IDs/Faust/wh/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Faust/Portraits/ZS4_Faust.jpg",
+  "to": "IDs/Faust/zs4/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Faust/Regret_Faust.webp",
+  "to": "IDs/Faust/regret/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Faust/Ring_Faust.webp",
+  "to": "IDs/Faust/ring/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Faust/SA4_Faust.webp",
+  "to": "IDs/Faust/sa4/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Faust/SE3_Faust.webp",
+  "to": "IDs/Faust/se3/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Faust/Voicelines/Blade.wav",
+  "to": "IDs/Faust/bl/voice-max.wav"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Faust/Voicelines/Butler.ogg",
+  "to": "IDs/Faust/wh/voice-max.ogg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Faust/Voicelines/Dawn.wav",
+  "to": "IDs/Faust/dawn/voice-max.wav"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Faust/Voicelines/Heishou.wav",
+  "to": "IDs/Faust/heishou/voice-max.wav"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Faust/Voicelines/Index.wav",
+  "to": "IDs/Faust/index/voice-max.wav"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Faust/Voicelines/LCB.wav",
+  "to": "IDs/Faust/lcb/voice-max.wav"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Faust/Voicelines/LCE.wav",
+  "to": "IDs/Faust/ardor/voice-max.wav"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Faust/Voicelines/Lobotomy.wav",
+  "to": "IDs/Faust/lcr/voice-max.wav"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Faust/Voicelines/MultiCrack.ogg",
+  "to": "IDs/Faust/mcr/voice-max.ogg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Faust/Voicelines/NCorp.wav",
+  "to": "IDs/Faust/grips/voice-max.wav"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Faust/Voicelines/Regret.ogg",
+  "to": "IDs/Faust/regret/voice-max.ogg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Faust/Voicelines/Ring.wav",
+  "to": "IDs/Faust/ring/voice-max.wav"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Faust/Voicelines/Seven.wav",
+  "to": "IDs/Faust/sa4/voice-max.wav"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Faust/Voicelines/Shi.wav",
+  "to": "IDs/Faust/se3/voice-max.wav"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Faust/Voicelines/WCorp.wav",
+  "to": "IDs/Faust/wcorp/voice-max.wav"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Faust/Voicelines/Zwei.ogg",
+  "to": "IDs/Faust/zs4/voice-max.ogg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Faust/WCorp_Faust.webp",
+  "to": "IDs/Faust/wcorp/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Faust/WH_Faust.webp",
+  "to": "IDs/Faust/wh/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Faust/ZS4_Faust.webp",
+  "to": "IDs/Faust/zs4/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Gregor/Dawn_Gregor.png",
+  "to": "IDs/Gregor/dawn/art-max.png"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Gregor/Edgar_Gregor.webp",
+  "to": "IDs/Gregor/edgar/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Gregor/Firefist_Gregor.webp",
+  "to": "IDs/Gregor/firefist/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Gregor/GCorp_Gregor.webp",
+  "to": "IDs/Gregor/gcorp/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Gregor/Heishou_Gregor.webp",
+  "to": "IDs/Gregor/heishou/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Gregor/Icons/Dawn/Defense.webp",
+  "to": "IDs/Gregor/dawn/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Gregor/Icons/Dawn/Defense2.webp",
+  "to": "IDs/Gregor/dawn/skills/defense2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Gregor/Icons/Dawn/Skill1.webp",
+  "to": "IDs/Gregor/dawn/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Gregor/Icons/Dawn/Skill2.webp",
+  "to": "IDs/Gregor/dawn/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Gregor/Icons/Dawn/Skill3_2.webp",
+  "to": "IDs/Gregor/dawn/skills/skill3-2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Gregor/Icons/Dawn/Skill3.webp",
+  "to": "IDs/Gregor/dawn/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Gregor/Icons/Edgar/Defense.webp",
+  "to": "IDs/Gregor/edgar/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Gregor/Icons/Edgar/Skill1.webp",
+  "to": "IDs/Gregor/edgar/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Gregor/Icons/Edgar/Skill2.webp",
+  "to": "IDs/Gregor/edgar/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Gregor/Icons/Edgar/Skill3.webp",
+  "to": "IDs/Gregor/edgar/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Gregor/Icons/Firefist/Defense.webp",
+  "to": "IDs/Gregor/firefist/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Gregor/Icons/Firefist/Skill1.webp",
+  "to": "IDs/Gregor/firefist/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Gregor/Icons/Firefist/Skill2.webp",
+  "to": "IDs/Gregor/firefist/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Gregor/Icons/Firefist/Skill3.webp",
+  "to": "IDs/Gregor/firefist/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Gregor/Icons/GCorp/Defense.webp",
+  "to": "IDs/Gregor/gcorp/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Gregor/Icons/GCorp/Skill1.webp",
+  "to": "IDs/Gregor/gcorp/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Gregor/Icons/GCorp/Skill2.webp",
+  "to": "IDs/Gregor/gcorp/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Gregor/Icons/GCorp/Skill3.webp",
+  "to": "IDs/Gregor/gcorp/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Gregor/Icons/Heishou/Defense.webp",
+  "to": "IDs/Gregor/heishou/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Gregor/Icons/Heishou/Skill1.webp",
+  "to": "IDs/Gregor/heishou/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Gregor/Icons/Heishou/Skill2.webp",
+  "to": "IDs/Gregor/heishou/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Gregor/Icons/Heishou/Skill3.webp",
+  "to": "IDs/Gregor/heishou/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Gregor/Icons/Kurokumo/Defense.webp",
+  "to": "IDs/Gregor/kurokumo/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Gregor/Icons/Kurokumo/Skill1.webp",
+  "to": "IDs/Gregor/kurokumo/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Gregor/Icons/Kurokumo/Skill2.webp",
+  "to": "IDs/Gregor/kurokumo/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Gregor/Icons/Kurokumo/Skill3.webp",
+  "to": "IDs/Gregor/kurokumo/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Gregor/Icons/Lamp/Defense.webp",
+  "to": "IDs/Gregor/lamp/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Gregor/Icons/Lamp/Skill1.webp",
+  "to": "IDs/Gregor/lamp/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Gregor/Icons/Lamp/Skill2.webp",
+  "to": "IDs/Gregor/lamp/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Gregor/Icons/Lamp/Skill3.webp",
+  "to": "IDs/Gregor/lamp/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Gregor/Icons/LCB/Defense.webp",
+  "to": "IDs/Gregor/lcb/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Gregor/Icons/LCB/Skill1.webp",
+  "to": "IDs/Gregor/lcb/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Gregor/Icons/LCB/Skill2.webp",
+  "to": "IDs/Gregor/lcb/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Gregor/Icons/LCB/Skill3.webp",
+  "to": "IDs/Gregor/lcb/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Gregor/Icons/LCE/Defense.webp",
+  "to": "IDs/Gregor/lce/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Gregor/Icons/LCE/Skill1.webp",
+  "to": "IDs/Gregor/lce/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Gregor/Icons/LCE/Skill2.webp",
+  "to": "IDs/Gregor/lce/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Gregor/Icons/LCE/Skill3_2.webp",
+  "to": "IDs/Gregor/lce/skills/skill3-2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Gregor/Icons/LCE/Skill3.webp",
+  "to": "IDs/Gregor/lce/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Gregor/Icons/Liu/Defense.webp",
+  "to": "IDs/Gregor/liu/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Gregor/Icons/Liu/Skill1.webp",
+  "to": "IDs/Gregor/liu/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Gregor/Icons/Liu/Skill2.webp",
+  "to": "IDs/Gregor/liu/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Gregor/Icons/Liu/Skill3.webp",
+  "to": "IDs/Gregor/liu/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Gregor/Icons/Night/Defense.webp",
+  "to": "IDs/Gregor/night/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Gregor/Icons/Night/Skill1_2.webp",
+  "to": "IDs/Gregor/night/skills/skill1-2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Gregor/Icons/Night/Skill1.webp",
+  "to": "IDs/Gregor/night/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Gregor/Icons/Night/Skill2.webp",
+  "to": "IDs/Gregor/night/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Gregor/Icons/Night/Skill3_2.webp",
+  "to": "IDs/Gregor/night/skills/skill3-2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Gregor/Icons/Night/Skill3.webp",
+  "to": "IDs/Gregor/night/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Gregor/Icons/Priest/Defense.webp",
+  "to": "IDs/Gregor/priest/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Gregor/Icons/Priest/Skill1.webp",
+  "to": "IDs/Gregor/priest/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Gregor/Icons/Priest/Skill2.webp",
+  "to": "IDs/Gregor/priest/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Gregor/Icons/Priest/Skill3.webp",
+  "to": "IDs/Gregor/priest/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Gregor/Icons/RB/Defense.webp",
+  "to": "IDs/Gregor/rb/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Gregor/Icons/RB/Skill1.webp",
+  "to": "IDs/Gregor/rb/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Gregor/Icons/RB/Skill2.webp",
+  "to": "IDs/Gregor/rb/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Gregor/Icons/RB/Skill3.webp",
+  "to": "IDs/Gregor/rb/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Gregor/Icons/Rosespanner/Defense.webp",
+  "to": "IDs/Gregor/rosespanner/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Gregor/Icons/Rosespanner/Skill1.webp",
+  "to": "IDs/Gregor/rosespanner/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Gregor/Icons/Rosespanner/Skill2.webp",
+  "to": "IDs/Gregor/rosespanner/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Gregor/Icons/Rosespanner/Skill3.webp",
+  "to": "IDs/Gregor/rosespanner/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Gregor/Icons/Rouge/Defense.webp",
+  "to": "IDs/Gregor/rouge/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Gregor/Icons/Rouge/Skill1_2.webp",
+  "to": "IDs/Gregor/rouge/skills/skill1-2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Gregor/Icons/Rouge/Skill1.webp",
+  "to": "IDs/Gregor/rouge/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Gregor/Icons/Rouge/Skill2_2.webp",
+  "to": "IDs/Gregor/rouge/skills/skill2-2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Gregor/Icons/Rouge/Skill2.webp",
+  "to": "IDs/Gregor/rouge/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Gregor/Icons/Rouge/Skill3.webp",
+  "to": "IDs/Gregor/rouge/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Gregor/Icons/Twinhook/Defense.webp",
+  "to": "IDs/Gregor/twinhook/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Gregor/Icons/Twinhook/Skill1.webp",
+  "to": "IDs/Gregor/twinhook/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Gregor/Icons/Twinhook/Skill2.webp",
+  "to": "IDs/Gregor/twinhook/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Gregor/Icons/Twinhook/Skill3.webp",
+  "to": "IDs/Gregor/twinhook/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Gregor/Icons/Zwei/Defense.webp",
+  "to": "IDs/Gregor/zwei/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Gregor/Icons/Zwei/Skill1.webp",
+  "to": "IDs/Gregor/zwei/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Gregor/Icons/Zwei/Skill2.webp",
+  "to": "IDs/Gregor/zwei/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Gregor/Icons/Zwei/Skill3.webp",
+  "to": "IDs/Gregor/zwei/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Gregor/Kurokumo_Gregor.webp",
+  "to": "IDs/Gregor/kurokumo/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Gregor/Lamp_Gregor.webp",
+  "to": "IDs/Gregor/lamp/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Gregor/LCB_Gregor.webp",
+  "to": "IDs/Gregor/lcb/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Gregor/LCE_Gregor.webp",
+  "to": "IDs/Gregor/lce/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Gregor/Liu_Gregor.webp",
+  "to": "IDs/Gregor/liu/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Gregor/Night_Gregor.webp",
+  "to": "IDs/Gregor/night/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Gregor/Portraits/Dawn_Gregor.png",
+  "to": "IDs/Gregor/dawn/portrait-max.png"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Gregor/Portraits/Edgar_Gregor.jpg",
+  "to": "IDs/Gregor/edgar/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Gregor/Portraits/Firefist_Gregor.jpg",
+  "to": "IDs/Gregor/firefist/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Gregor/Portraits/GCorp_Gregor.jpg",
+  "to": "IDs/Gregor/gcorp/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Gregor/Portraits/Heishou_Gregor.jpg",
+  "to": "IDs/Gregor/heishou/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Gregor/Portraits/Kurokumo_Gregor.jpg",
+  "to": "IDs/Gregor/kurokumo/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Gregor/Portraits/Lamp_Gregor.jpg",
+  "to": "IDs/Gregor/lamp/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Gregor/Portraits/LCB_Gregor.jpg",
+  "to": "IDs/Gregor/lcb/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Gregor/Portraits/LCE_Gregor.jpg",
+  "to": "IDs/Gregor/lce/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Gregor/Portraits/Liu_Gregor.jpg",
+  "to": "IDs/Gregor/liu/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Gregor/Portraits/Night_Gregor.jpg",
+  "to": "IDs/Gregor/night/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Gregor/Portraits/Priest_Gregor.jpg",
+  "to": "IDs/Gregor/priest/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Gregor/Portraits/RB_Gregor.jpg",
+  "to": "IDs/Gregor/rb/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Gregor/Portraits/Rosespanner_Gregor.jpg",
+  "to": "IDs/Gregor/rosespanner/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Gregor/Portraits/Rouge_Gregor.jpg",
+  "to": "IDs/Gregor/rouge/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Gregor/Portraits/Twinhook_Gregor.jpg",
+  "to": "IDs/Gregor/twinhook/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Gregor/Portraits/Zwei_Gregor.jpg",
+  "to": "IDs/Gregor/zwei/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Gregor/Priest_Gregor.webp",
+  "to": "IDs/Gregor/priest/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Gregor/RB_Gregor.webp",
+  "to": "IDs/Gregor/rb/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Gregor/Rosespanner_Gregor.webp",
+  "to": "IDs/Gregor/rosespanner/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Gregor/Rouge_Gregor.webp",
+  "to": "IDs/Gregor/rouge/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Gregor/Twinhook_Gregor.webp",
+  "to": "IDs/Gregor/twinhook/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Gregor/Voicelines/Dawn.wav",
+  "to": "IDs/Gregor/dawn/voice-max.wav"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Gregor/Voicelines/Edgar.mp3",
+  "to": "IDs/Gregor/edgar/voice-max.mp3"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Gregor/Voicelines/Firefist.wav",
+  "to": "IDs/Gregor/firefist/voice-max.wav"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Gregor/Voicelines/GCorp.wav",
+  "to": "IDs/Gregor/gcorp/voice-max.wav"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Gregor/Voicelines/Heishou.wav",
+  "to": "IDs/Gregor/heishou/voice-max.wav"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Gregor/Voicelines/Kurokumo.ogg",
+  "to": "IDs/Gregor/kurokumo/voice-max.ogg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Gregor/Voicelines/Lamp.wav",
+  "to": "IDs/Gregor/lamp/voice-max.wav"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Gregor/Voicelines/LCB.ogg",
+  "to": "IDs/Gregor/lcb/voice-max.ogg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Gregor/Voicelines/LCE.wav",
+  "to": "IDs/Gregor/lce/voice-max.wav"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Gregor/Voicelines/Liu.ogg",
+  "to": "IDs/Gregor/liu/voice-max.ogg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Gregor/Voicelines/Night.wav",
+  "to": "IDs/Gregor/night/voice-max.wav"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Gregor/Voicelines/Priest.ogg",
+  "to": "IDs/Gregor/priest/voice-max.ogg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Gregor/Voicelines/RB.ogg",
+  "to": "IDs/Gregor/rb/voice-max.ogg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Gregor/Voicelines/Rosespanner.wav",
+  "to": "IDs/Gregor/rosespanner/voice-max.wav"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Gregor/Voicelines/Rouge.wav",
+  "to": "IDs/Gregor/rouge/voice-max.wav"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Gregor/Voicelines/Twinhook.ogg",
+  "to": "IDs/Gregor/twinhook/voice-max.ogg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Gregor/Voicelines/Zwei.wav",
+  "to": "IDs/Gregor/zwei/voice-max.wav"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Gregor/Zwei_Gregor.webp",
+  "to": "IDs/Gregor/zwei/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Heathcliff/FullStop_Heathcliff.webp",
+  "to": "IDs/Heathcliff/fullstop/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Heathcliff/Heishou_Heathcliff.webp",
+  "to": "IDs/Heathcliff/heishou/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Heathcliff/Icons/FullStop/Defense.webp",
+  "to": "IDs/Heathcliff/fullstop/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Heathcliff/Icons/FullStop/Defense2.webp",
+  "to": "IDs/Heathcliff/fullstop/skills/defense2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Heathcliff/Icons/FullStop/Skill1.webp",
+  "to": "IDs/Heathcliff/fullstop/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Heathcliff/Icons/FullStop/Skill2.webp",
+  "to": "IDs/Heathcliff/fullstop/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Heathcliff/Icons/FullStop/Skill3_2.webp",
+  "to": "IDs/Heathcliff/fullstop/skills/skill3-2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Heathcliff/Icons/FullStop/Skill3.webp",
+  "to": "IDs/Heathcliff/fullstop/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Heathcliff/Icons/Heishou/Defense.webp",
+  "to": "IDs/Heathcliff/heishou/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Heathcliff/Icons/Heishou/Skill1.webp",
+  "to": "IDs/Heathcliff/heishou/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Heathcliff/Icons/Heishou/Skill2.webp",
+  "to": "IDs/Heathcliff/heishou/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Heathcliff/Icons/Heishou/Skill3_2.webp",
+  "to": "IDs/Heathcliff/heishou/skills/skill3-2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Heathcliff/Icons/Heishou/Skill3.webp",
+  "to": "IDs/Heathcliff/heishou/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Heathcliff/Icons/Kurokumo/Defense.webp",
+  "to": "IDs/Heathcliff/kurokumo/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Heathcliff/Icons/Kurokumo/Skill1.webp",
+  "to": "IDs/Heathcliff/kurokumo/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Heathcliff/Icons/Kurokumo/Skill2.webp",
+  "to": "IDs/Heathcliff/kurokumo/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Heathcliff/Icons/Kurokumo/Skill3.webp",
+  "to": "IDs/Heathcliff/kurokumo/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Heathcliff/Icons/LCB/Defense.webp",
+  "to": "IDs/Heathcliff/lcb/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Heathcliff/Icons/LCB/Skill1.webp",
+  "to": "IDs/Heathcliff/lcb/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Heathcliff/Icons/LCB/Skill2.webp",
+  "to": "IDs/Heathcliff/lcb/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Heathcliff/Icons/LCB/Skill3.webp",
+  "to": "IDs/Heathcliff/lcb/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Heathcliff/Icons/Middle/Defense.png",
+  "to": "IDs/Heathcliff/middle/skills/defense.png"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Heathcliff/Icons/Middle/Skill1.png",
+  "to": "IDs/Heathcliff/middle/skills/skill1.png"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Heathcliff/Icons/Middle/Skill2.png",
+  "to": "IDs/Heathcliff/middle/skills/skill2.png"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Heathcliff/Icons/Middle/Skill3_2.png",
+  "to": "IDs/Heathcliff/middle/skills/skill3-2.png"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Heathcliff/Icons/Middle/Skill3.png",
+  "to": "IDs/Heathcliff/middle/skills/skill3.png"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Heathcliff/Icons/MultiCrack/Defense.webp",
+  "to": "IDs/Heathcliff/multicrack/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Heathcliff/Icons/MultiCrack/Skill1.webp",
+  "to": "IDs/Heathcliff/multicrack/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Heathcliff/Icons/MultiCrack/Skill2.webp",
+  "to": "IDs/Heathcliff/multicrack/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Heathcliff/Icons/MultiCrack/Skill3.webp",
+  "to": "IDs/Heathcliff/multicrack/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Heathcliff/Icons/NCorp/Defense.webp",
+  "to": "IDs/Heathcliff/ncorp/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Heathcliff/Icons/NCorp/Skill1.webp",
+  "to": "IDs/Heathcliff/ncorp/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Heathcliff/Icons/NCorp/Skill2.webp",
+  "to": "IDs/Heathcliff/ncorp/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Heathcliff/Icons/NCorp/Skill3.webp",
+  "to": "IDs/Heathcliff/ncorp/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Heathcliff/Icons/Oufi/Defense.webp",
+  "to": "IDs/Heathcliff/oufi/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Heathcliff/Icons/Oufi/Skill1.webp",
+  "to": "IDs/Heathcliff/oufi/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Heathcliff/Icons/Oufi/Skill2.webp",
+  "to": "IDs/Heathcliff/oufi/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Heathcliff/Icons/Oufi/Skill3.webp",
+  "to": "IDs/Heathcliff/oufi/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Heathcliff/Icons/Pequod/Defense.webp",
+  "to": "IDs/Heathcliff/pequod/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Heathcliff/Icons/Pequod/Skill1.webp",
+  "to": "IDs/Heathcliff/pequod/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Heathcliff/Icons/Pequod/Skill2.webp",
+  "to": "IDs/Heathcliff/pequod/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Heathcliff/Icons/Pequod/Skill3.webp",
+  "to": "IDs/Heathcliff/pequod/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Heathcliff/Icons/RCorp/Defense.webp",
+  "to": "IDs/Heathcliff/rcorp/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Heathcliff/Icons/RCorp/Skill1.webp",
+  "to": "IDs/Heathcliff/rcorp/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Heathcliff/Icons/RCorp/Skill2.webp",
+  "to": "IDs/Heathcliff/rcorp/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Heathcliff/Icons/RCorp/Skill3.webp",
+  "to": "IDs/Heathcliff/rcorp/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Heathcliff/Icons/Rouge/Defense.webp",
+  "to": "IDs/Heathcliff/rouge/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Heathcliff/Icons/Rouge/Skill1.webp",
+  "to": "IDs/Heathcliff/rouge/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Heathcliff/Icons/Rouge/Skill2.webp",
+  "to": "IDs/Heathcliff/rouge/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Heathcliff/Icons/Rouge/Skill3_2.webp",
+  "to": "IDs/Heathcliff/rouge/skills/skill3-2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Heathcliff/Icons/Rouge/Skill3.webp",
+  "to": "IDs/Heathcliff/rouge/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Heathcliff/Icons/Seven/Defense.webp",
+  "to": "IDs/Heathcliff/seven/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Heathcliff/Icons/Seven/Skill1.webp",
+  "to": "IDs/Heathcliff/seven/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Heathcliff/Icons/Seven/Skill2.webp",
+  "to": "IDs/Heathcliff/seven/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Heathcliff/Icons/Seven/Skill3.webp",
+  "to": "IDs/Heathcliff/seven/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Heathcliff/Icons/Shi/Defense.webp",
+  "to": "IDs/Heathcliff/shi/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Heathcliff/Icons/Shi/Skill1.webp",
+  "to": "IDs/Heathcliff/shi/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Heathcliff/Icons/Shi/Skill2.webp",
+  "to": "IDs/Heathcliff/shi/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Heathcliff/Icons/Shi/Skill3.webp",
+  "to": "IDs/Heathcliff/shi/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Heathcliff/Icons/Sunshower/Defense.webp",
+  "to": "IDs/Heathcliff/sunshower/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Heathcliff/Icons/Sunshower/Skill1.webp",
+  "to": "IDs/Heathcliff/sunshower/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Heathcliff/Icons/Sunshower/Skill2.webp",
+  "to": "IDs/Heathcliff/sunshower/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Heathcliff/Icons/Sunshower/Skill3.webp",
+  "to": "IDs/Heathcliff/sunshower/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Heathcliff/Icons/Thumb/Defense.webp",
+  "to": "IDs/Heathcliff/thumb/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Heathcliff/Icons/Thumb/Defense2.webp",
+  "to": "IDs/Heathcliff/thumb/skills/defense2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Heathcliff/Icons/Thumb/Skill1.webp",
+  "to": "IDs/Heathcliff/thumb/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Heathcliff/Icons/Thumb/Skill2.webp",
+  "to": "IDs/Heathcliff/thumb/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Heathcliff/Icons/Thumb/Skill3_2.webp",
+  "to": "IDs/Heathcliff/thumb/skills/skill3-2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Heathcliff/Icons/Thumb/Skill3.webp",
+  "to": "IDs/Heathcliff/thumb/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Heathcliff/Icons/WCorp/Defense.webp",
+  "to": "IDs/Heathcliff/wcorp/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Heathcliff/Icons/WCorp/Skill1.webp",
+  "to": "IDs/Heathcliff/wcorp/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Heathcliff/Icons/WCorp/Skill2.webp",
+  "to": "IDs/Heathcliff/wcorp/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Heathcliff/Icons/WCorp/Skill3.webp",
+  "to": "IDs/Heathcliff/wcorp/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Heathcliff/Icons/Wild/Defense.webp",
+  "to": "IDs/Heathcliff/wild/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Heathcliff/Icons/Wild/Skill1.webp",
+  "to": "IDs/Heathcliff/wild/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Heathcliff/Icons/Wild/Skill2.webp",
+  "to": "IDs/Heathcliff/wild/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Heathcliff/Icons/Wild/Skill3_2.webp",
+  "to": "IDs/Heathcliff/wild/skills/skill3-2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Heathcliff/Icons/Wild/Skill3.webp",
+  "to": "IDs/Heathcliff/wild/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Heathcliff/Kurokumo_Heathcliff.webp",
+  "to": "IDs/Heathcliff/kurokumo/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Heathcliff/LCB_Heathcliff.webp",
+  "to": "IDs/Heathcliff/lcb/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Heathcliff/Middle_Heathcliff.webp",
+  "to": "IDs/Heathcliff/middle/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Heathcliff/MultiCrack_Heathcliff.webp",
+  "to": "IDs/Heathcliff/multicrack/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Heathcliff/NCorp_Heathcliff.webp",
+  "to": "IDs/Heathcliff/ncorp/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Heathcliff/Oufi_Heathcliff.webp",
+  "to": "IDs/Heathcliff/oufi/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Heathcliff/Pequod_Heathcliff.webp",
+  "to": "IDs/Heathcliff/pequod/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Heathcliff/Portraits/FullStop_Heathcliff.jpg",
+  "to": "IDs/Heathcliff/fullstop/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Heathcliff/Portraits/Heishou_Heathcliff.jpg",
+  "to": "IDs/Heathcliff/heishou/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Heathcliff/Portraits/Kurokumo_Heathcliff.jpg",
+  "to": "IDs/Heathcliff/kurokumo/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Heathcliff/Portraits/LCB_Heathcliff.jpg",
+  "to": "IDs/Heathcliff/lcb/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Heathcliff/Portraits/Middle_Heathcliff.jpg",
+  "to": "IDs/Heathcliff/middle/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Heathcliff/Portraits/MultiCrack_Heathcliff.jpg",
+  "to": "IDs/Heathcliff/multicrack/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Heathcliff/Portraits/NCorp_Heathcliff.jpg",
+  "to": "IDs/Heathcliff/ncorp/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Heathcliff/Portraits/Oufi_Heathcliff.jpg",
+  "to": "IDs/Heathcliff/oufi/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Heathcliff/Portraits/Pequod_Heathcliff.jpg",
+  "to": "IDs/Heathcliff/pequod/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Heathcliff/Portraits/RCorp_Heathcliff.jpg",
+  "to": "IDs/Heathcliff/rcorp/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Heathcliff/Portraits/Rouge_Heathcliff.jpg",
+  "to": "IDs/Heathcliff/rouge/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Heathcliff/Portraits/Seven_Heathcliff.jpg",
+  "to": "IDs/Heathcliff/seven/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Heathcliff/Portraits/Shi_Heathcliff.jpg",
+  "to": "IDs/Heathcliff/shi/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Heathcliff/Portraits/Sunshower_Heathcliff.jpg",
+  "to": "IDs/Heathcliff/sunshower/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Heathcliff/Portraits/Thumb_Heathcliff.jpg",
+  "to": "IDs/Heathcliff/thumb/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Heathcliff/Portraits/WCorp_Heathcliff.jpg",
+  "to": "IDs/Heathcliff/wcorp/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Heathcliff/Portraits/Wild_Heathcliff.jpg",
+  "to": "IDs/Heathcliff/wild/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Heathcliff/RCorp_Heathcliff.webp",
+  "to": "IDs/Heathcliff/rcorp/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Heathcliff/Rouge_Heathcliff.webp",
+  "to": "IDs/Heathcliff/rouge/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Heathcliff/Seven_Heathcliff.webp",
+  "to": "IDs/Heathcliff/seven/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Heathcliff/Shi_Heathcliff.webp",
+  "to": "IDs/Heathcliff/shi/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Heathcliff/Sunshower_Heathcliff.webp",
+  "to": "IDs/Heathcliff/sunshower/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Heathcliff/Thumb_Heathcliff.webp",
+  "to": "IDs/Heathcliff/thumb/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Heathcliff/Voicelines/FullStop.wav",
+  "to": "IDs/Heathcliff/fullstop/voice-max.wav"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Heathcliff/Voicelines/Heishou.wav",
+  "to": "IDs/Heathcliff/heishou/voice-max.wav"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Heathcliff/Voicelines/Kurokumo.ogg",
+  "to": "IDs/Heathcliff/kurokumo/voice-max.ogg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Heathcliff/Voicelines/LCB.wav",
+  "to": "IDs/Heathcliff/lcb/voice-max.wav"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Heathcliff/Voicelines/Middle.wav",
+  "to": "IDs/Heathcliff/middle/voice-max.wav"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Heathcliff/Voicelines/MultiCrack.ogg",
+  "to": "IDs/Heathcliff/multicrack/voice-max.ogg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Heathcliff/Voicelines/NCorp.wav",
+  "to": "IDs/Heathcliff/ncorp/voice-max.wav"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Heathcliff/Voicelines/Oufi.ogg",
+  "to": "IDs/Heathcliff/oufi/voice-max.ogg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Heathcliff/Voicelines/Pequod.ogg",
+  "to": "IDs/Heathcliff/pequod/voice-max.ogg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Heathcliff/Voicelines/RCorp.wav",
+  "to": "IDs/Heathcliff/rcorp/voice-max.wav"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Heathcliff/Voicelines/Rouge.wav",
+  "to": "IDs/Heathcliff/rouge/voice-max.wav"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Heathcliff/Voicelines/Seven.wav",
+  "to": "IDs/Heathcliff/seven/voice-max.wav"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Heathcliff/Voicelines/Shi.wav",
+  "to": "IDs/Heathcliff/shi/voice-max.wav"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Heathcliff/Voicelines/Sunshower.wav",
+  "to": "IDs/Heathcliff/sunshower/voice-max.wav"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Heathcliff/Voicelines/Thumb.wav",
+  "to": "IDs/Heathcliff/thumb/voice-max.wav"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Heathcliff/Voicelines/WCorp.wav",
+  "to": "IDs/Heathcliff/wcorp/voice-max.wav"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Heathcliff/Voicelines/Wild.ogg",
+  "to": "IDs/Heathcliff/wild/voice-max.ogg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Heathcliff/WCorp_Heathcliff.webp",
+  "to": "IDs/Heathcliff/wcorp/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Heathcliff/Wild_Heathcliff.webp",
+  "to": "IDs/Heathcliff/wild/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/HongLu/Cinq_HongLu.webp",
+  "to": "IDs/HongLu/cinq/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/HongLu/Dieci_HongLu.webp",
+  "to": "IDs/HongLu/dieci/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/HongLu/Fanghunt_HongLu.webp",
+  "to": "IDs/HongLu/fanghunt/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/HongLu/FullStop_HongLu.webp",
+  "to": "IDs/HongLu/fullstop/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/HongLu/Hook_HongLu.webp",
+  "to": "IDs/HongLu/hook/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/HongLu/Icons/Cinq/Defense.webp",
+  "to": "IDs/HongLu/cinq/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/HongLu/Icons/Cinq/Skill1.webp",
+  "to": "IDs/HongLu/cinq/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/HongLu/Icons/Cinq/Skill2.webp",
+  "to": "IDs/HongLu/cinq/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/HongLu/Icons/Cinq/Skill3.webp",
+  "to": "IDs/HongLu/cinq/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/HongLu/Icons/Dieci/Defense.webp",
+  "to": "IDs/HongLu/dieci/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/HongLu/Icons/Dieci/Skill1.webp",
+  "to": "IDs/HongLu/dieci/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/HongLu/Icons/Dieci/Skill2.webp",
+  "to": "IDs/HongLu/dieci/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/HongLu/Icons/Dieci/Skill3.webp",
+  "to": "IDs/HongLu/dieci/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/HongLu/Icons/Fanghunt/Defense.webp",
+  "to": "IDs/HongLu/fanghunt/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/HongLu/Icons/Fanghunt/Skill1.webp",
+  "to": "IDs/HongLu/fanghunt/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/HongLu/Icons/Fanghunt/Skill2.webp",
+  "to": "IDs/HongLu/fanghunt/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/HongLu/Icons/Fanghunt/Skill3.webp",
+  "to": "IDs/HongLu/fanghunt/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/HongLu/Icons/FullStop/Defense.webp",
+  "to": "IDs/HongLu/fullstop/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/HongLu/Icons/FullStop/Defense2.webp",
+  "to": "IDs/HongLu/fullstop/skills/defense2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/HongLu/Icons/FullStop/Skill1_2.webp",
+  "to": "IDs/HongLu/fullstop/skills/skill1-2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/HongLu/Icons/FullStop/Skill1.webp",
+  "to": "IDs/HongLu/fullstop/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/HongLu/Icons/FullStop/Skill2_2.webp",
+  "to": "IDs/HongLu/fullstop/skills/skill2-2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/HongLu/Icons/FullStop/Skill2.webp",
+  "to": "IDs/HongLu/fullstop/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/HongLu/Icons/FullStop/Skill3_2.webp",
+  "to": "IDs/HongLu/fullstop/skills/skill3-2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/HongLu/Icons/FullStop/Skill3.webp",
+  "to": "IDs/HongLu/fullstop/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/HongLu/Icons/Hook/Defense.webp",
+  "to": "IDs/HongLu/hook/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/HongLu/Icons/Hook/Skill1.webp",
+  "to": "IDs/HongLu/hook/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/HongLu/Icons/Hook/Skill2.webp",
+  "to": "IDs/HongLu/hook/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/HongLu/Icons/Hook/Skill3.webp",
+  "to": "IDs/HongLu/hook/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/HongLu/Icons/KCorp/Defense.webp",
+  "to": "IDs/HongLu/kcorp/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/HongLu/Icons/KCorp/Skill1.webp",
+  "to": "IDs/HongLu/kcorp/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/HongLu/Icons/KCorp/Skill2.webp",
+  "to": "IDs/HongLu/kcorp/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/HongLu/Icons/KCorp/Skill3.webp",
+  "to": "IDs/HongLu/kcorp/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/HongLu/Icons/Kurokumo/Defense.webp",
+  "to": "IDs/HongLu/kurokumo/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/HongLu/Icons/Kurokumo/Skill1.webp",
+  "to": "IDs/HongLu/kurokumo/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/HongLu/Icons/Kurokumo/Skill2.webp",
+  "to": "IDs/HongLu/kurokumo/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/HongLu/Icons/Kurokumo/Skill3.webp",
+  "to": "IDs/HongLu/kurokumo/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/HongLu/Icons/LCB/Defense.webp",
+  "to": "IDs/HongLu/lcb/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/HongLu/Icons/LCB/Skill1.webp",
+  "to": "IDs/HongLu/lcb/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/HongLu/Icons/LCB/Skill2.webp",
+  "to": "IDs/HongLu/lcb/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/HongLu/Icons/LCB/Skill3.webp",
+  "to": "IDs/HongLu/lcb/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/HongLu/Icons/Liu/Defense.webp",
+  "to": "IDs/HongLu/liu/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/HongLu/Icons/Liu/Skill1.webp",
+  "to": "IDs/HongLu/liu/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/HongLu/Icons/Liu/Skill2.webp",
+  "to": "IDs/HongLu/liu/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/HongLu/Icons/Liu/Skill3.webp",
+  "to": "IDs/HongLu/liu/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/HongLu/Icons/Lord/Defense.webp",
+  "to": "IDs/HongLu/lord/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/HongLu/Icons/Lord/Defense2.webp",
+  "to": "IDs/HongLu/lord/skills/defense2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/HongLu/Icons/Lord/Skill1.webp",
+  "to": "IDs/HongLu/lord/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/HongLu/Icons/Lord/Skill2.webp",
+  "to": "IDs/HongLu/lord/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/HongLu/Icons/Lord/Skill3_2.webp",
+  "to": "IDs/HongLu/lord/skills/skill3-2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/HongLu/Icons/Lord/Skill3_3.webp",
+  "to": "IDs/HongLu/lord/skills/skill3-3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/HongLu/Icons/Lord/Skill3.webp",
+  "to": "IDs/HongLu/lord/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/HongLu/Icons/Noir/Defense.webp",
+  "to": "IDs/HongLu/noir/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/HongLu/Icons/Noir/Defense2.webp",
+  "to": "IDs/HongLu/noir/skills/defense2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/HongLu/Icons/Noir/Skill1.webp",
+  "to": "IDs/HongLu/noir/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/HongLu/Icons/Noir/Skill2.webp",
+  "to": "IDs/HongLu/noir/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/HongLu/Icons/Noir/Skill3.webp",
+  "to": "IDs/HongLu/noir/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/HongLu/Icons/RCorp/Defense.webp",
+  "to": "IDs/HongLu/rcorp/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/HongLu/Icons/RCorp/Skill1.webp",
+  "to": "IDs/HongLu/rcorp/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/HongLu/Icons/RCorp/Skill2.webp",
+  "to": "IDs/HongLu/rcorp/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/HongLu/Icons/RCorp/Skill3.webp",
+  "to": "IDs/HongLu/rcorp/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/HongLu/Icons/Ring/Defense.webp",
+  "to": "IDs/HongLu/ring/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/HongLu/Icons/Ring/Defense2.webp",
+  "to": "IDs/HongLu/ring/skills/defense2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/HongLu/Icons/Ring/Skill1_2.webp",
+  "to": "IDs/HongLu/ring/skills/skill1-2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/HongLu/Icons/Ring/Skill1.webp",
+  "to": "IDs/HongLu/ring/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/HongLu/Icons/Ring/Skill2_2.webp",
+  "to": "IDs/HongLu/ring/skills/skill2-2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/HongLu/Icons/Ring/Skill2.webp",
+  "to": "IDs/HongLu/ring/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/HongLu/Icons/Ring/Skill3_2.webp",
+  "to": "IDs/HongLu/ring/skills/skill3-2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/HongLu/Icons/Ring/Skill3.webp",
+  "to": "IDs/HongLu/ring/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/HongLu/Icons/SCorp/Defense.webp",
+  "to": "IDs/HongLu/scorp/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/HongLu/Icons/SCorp/Skill1.webp",
+  "to": "IDs/HongLu/scorp/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/HongLu/Icons/SCorp/Skill2.webp",
+  "to": "IDs/HongLu/scorp/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/HongLu/Icons/SCorp/Skill3.webp",
+  "to": "IDs/HongLu/scorp/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/HongLu/Icons/Tingtang/Defense.webp",
+  "to": "IDs/HongLu/tingtang/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/HongLu/Icons/Tingtang/Skill1.webp",
+  "to": "IDs/HongLu/tingtang/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/HongLu/Icons/Tingtang/Skill2.webp",
+  "to": "IDs/HongLu/tingtang/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/HongLu/Icons/Tingtang/Skill3.webp",
+  "to": "IDs/HongLu/tingtang/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/HongLu/Icons/WCorp/Defense.webp",
+  "to": "IDs/HongLu/wcorp/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/HongLu/Icons/WCorp/Skill1.webp",
+  "to": "IDs/HongLu/wcorp/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/HongLu/Icons/WCorp/Skill2.webp",
+  "to": "IDs/HongLu/wcorp/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/HongLu/Icons/WCorp/Skill3.webp",
+  "to": "IDs/HongLu/wcorp/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/HongLu/Icons/Yurodivy/Defense.webp",
+  "to": "IDs/HongLu/yurodivy/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/HongLu/Icons/Yurodivy/Skill1.webp",
+  "to": "IDs/HongLu/yurodivy/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/HongLu/Icons/Yurodivy/Skill2.webp",
+  "to": "IDs/HongLu/yurodivy/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/HongLu/Icons/Yurodivy/Skill3.webp",
+  "to": "IDs/HongLu/yurodivy/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/HongLu/KCorp_HongLu.webp",
+  "to": "IDs/HongLu/kcorp/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/HongLu/Kurokumo_HongLu.webp",
+  "to": "IDs/HongLu/kurokumo/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/HongLu/LCB_HongLu.webp",
+  "to": "IDs/HongLu/lcb/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/HongLu/Liu_HongLu.webp",
+  "to": "IDs/HongLu/liu/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/HongLu/Lord_HongLu.webp",
+  "to": "IDs/HongLu/lord/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/HongLu/Noir_HongLu.webp",
+  "to": "IDs/HongLu/noir/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/HongLu/Portraits/Cinq_HongLu.jpg",
+  "to": "IDs/HongLu/cinq/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/HongLu/Portraits/Dieci_HongLu.jpg",
+  "to": "IDs/HongLu/dieci/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/HongLu/Portraits/Fanghunt_HongLu.jpg",
+  "to": "IDs/HongLu/fanghunt/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/HongLu/Portraits/FullStop_HongLu.jpg",
+  "to": "IDs/HongLu/fullstop/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/HongLu/Portraits/Hook_HongLu.jpg",
+  "to": "IDs/HongLu/hook/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/HongLu/Portraits/KCorp_HongLu.jpg",
+  "to": "IDs/HongLu/kcorp/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/HongLu/Portraits/Kurokumo_HongLu.jpg",
+  "to": "IDs/HongLu/kurokumo/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/HongLu/Portraits/LCB_HongLu.jpg",
+  "to": "IDs/HongLu/lcb/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/HongLu/Portraits/Liu_HongLu.jpg",
+  "to": "IDs/HongLu/liu/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/HongLu/Portraits/Lord_HongLu.jpg",
+  "to": "IDs/HongLu/lord/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/HongLu/Portraits/Noir_HongLu.jpg",
+  "to": "IDs/HongLu/noir/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/HongLu/Portraits/RCorp_HongLu.jpg",
+  "to": "IDs/HongLu/rcorp/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/HongLu/Portraits/Ring_HongLu.jpg",
+  "to": "IDs/HongLu/ring/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/HongLu/Portraits/SCorp_HongLu.jpg",
+  "to": "IDs/HongLu/scorp/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/HongLu/Portraits/Tingtang_HongLu.jpg",
+  "to": "IDs/HongLu/tingtang/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/HongLu/Portraits/WCorp_HongLu.jpg",
+  "to": "IDs/HongLu/wcorp/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/HongLu/Portraits/Yurodivy_HongLu.jpg",
+  "to": "IDs/HongLu/yurodivy/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/HongLu/RCorp_HongLu.webp",
+  "to": "IDs/HongLu/rcorp/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/HongLu/Ring_HongLu.webp",
+  "to": "IDs/HongLu/ring/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/HongLu/SCorp_HongLu.webp",
+  "to": "IDs/HongLu/scorp/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/HongLu/Tingtang_HongLu.webp",
+  "to": "IDs/HongLu/tingtang/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/HongLu/Voicelines/Cinq.wav",
+  "to": "IDs/HongLu/cinq/voice-max.wav"
+ },
+ {
+  "op": "move",
+  "from": "IDs/HongLu/Voicelines/Dieci.ogg",
+  "to": "IDs/HongLu/dieci/voice-max.ogg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/HongLu/Voicelines/Fanghunt.ogg",
+  "to": "IDs/HongLu/fanghunt/voice-max.ogg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/HongLu/Voicelines/FullStop.wav",
+  "to": "IDs/HongLu/fullstop/voice-max.wav"
+ },
+ {
+  "op": "move",
+  "from": "IDs/HongLu/Voicelines/Hook.ogg",
+  "to": "IDs/HongLu/hook/voice-max.ogg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/HongLu/Voicelines/KCorp.wav",
+  "to": "IDs/HongLu/kcorp/voice-max.wav"
+ },
+ {
+  "op": "move",
+  "from": "IDs/HongLu/Voicelines/Kurokumo.wav",
+  "to": "IDs/HongLu/kurokumo/voice-max.wav"
+ },
+ {
+  "op": "move",
+  "from": "IDs/HongLu/Voicelines/LCB.wav",
+  "to": "IDs/HongLu/lcb/voice-max.wav"
+ },
+ {
+  "op": "move",
+  "from": "IDs/HongLu/Voicelines/Liu.wav",
+  "to": "IDs/HongLu/liu/voice-max.wav"
+ },
+ {
+  "op": "move",
+  "from": "IDs/HongLu/Voicelines/Lord.wav",
+  "to": "IDs/HongLu/lord/voice-max.wav"
+ },
+ {
+  "op": "move",
+  "from": "IDs/HongLu/Voicelines/Noir.wav",
+  "to": "IDs/HongLu/noir/voice-max.wav"
+ },
+ {
+  "op": "move",
+  "from": "IDs/HongLu/Voicelines/RCorp.wav",
+  "to": "IDs/HongLu/rcorp/voice-max.wav"
+ },
+ {
+  "op": "move",
+  "from": "IDs/HongLu/Voicelines/Ring.wav",
+  "to": "IDs/HongLu/ring/voice-max.wav"
+ },
+ {
+  "op": "move",
+  "from": "IDs/HongLu/Voicelines/SCorp.wav",
+  "to": "IDs/HongLu/scorp/voice-max.wav"
+ },
+ {
+  "op": "move",
+  "from": "IDs/HongLu/Voicelines/Tingtang.wav",
+  "to": "IDs/HongLu/tingtang/voice-max.wav"
+ },
+ {
+  "op": "move",
+  "from": "IDs/HongLu/Voicelines/WCorp.wav",
+  "to": "IDs/HongLu/wcorp/voice-max.wav"
+ },
+ {
+  "op": "move",
+  "from": "IDs/HongLu/Voicelines/Yurodivy.ogg",
+  "to": "IDs/HongLu/yurodivy/voice-max.ogg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/HongLu/WCorp_HongLu.webp",
+  "to": "IDs/HongLu/wcorp/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/HongLu/Yurodivy_HongLu.webp",
+  "to": "IDs/HongLu/yurodivy/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ishmael/Edgar_Ishmael.webp",
+  "to": "IDs/Ishmael/edgar/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ishmael/Family_Ishmael.webp",
+  "to": "IDs/Ishmael/family/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ishmael/Icons/Butler/Defense.webp",
+  "to": "IDs/Ishmael/edgar/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ishmael/Icons/Butler/Skill1.webp",
+  "to": "IDs/Ishmael/edgar/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ishmael/Icons/Butler/Skill2.webp",
+  "to": "IDs/Ishmael/edgar/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ishmael/Icons/Butler/Skill3.webp",
+  "to": "IDs/Ishmael/edgar/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ishmael/Icons/Family/Defense.webp",
+  "to": "IDs/Ishmael/family/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ishmael/Icons/Family/Skill1_2.webp",
+  "to": "IDs/Ishmael/family/skills/skill1-2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ishmael/Icons/Family/Skill1.webp",
+  "to": "IDs/Ishmael/family/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ishmael/Icons/Family/Skill2.webp",
+  "to": "IDs/Ishmael/family/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ishmael/Icons/Family/Skill3.webp",
+  "to": "IDs/Ishmael/family/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ishmael/Icons/Jeong/Defense.webp",
+  "to": "IDs/Ishmael/jeong/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ishmael/Icons/Jeong/Skill1.webp",
+  "to": "IDs/Ishmael/jeong/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ishmael/Icons/Jeong/Skill2.webp",
+  "to": "IDs/Ishmael/jeong/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ishmael/Icons/Jeong/Skill3_2.webp",
+  "to": "IDs/Ishmael/jeong/skills/skill3-2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ishmael/Icons/Jeong/Skill3.webp",
+  "to": "IDs/Ishmael/jeong/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ishmael/Icons/Kurokumo/Defense.webp",
+  "to": "IDs/Ishmael/kurokumo/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ishmael/Icons/Kurokumo/Skill1.webp",
+  "to": "IDs/Ishmael/kurokumo/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ishmael/Icons/Kurokumo/Skill2.webp",
+  "to": "IDs/Ishmael/kurokumo/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ishmael/Icons/Kurokumo/Skill3.webp",
+  "to": "IDs/Ishmael/kurokumo/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ishmael/Icons/LCB/Defense.webp",
+  "to": "IDs/Ishmael/lcb/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ishmael/Icons/LCB/Skill1.webp",
+  "to": "IDs/Ishmael/lcb/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ishmael/Icons/LCB/Skill2.webp",
+  "to": "IDs/Ishmael/lcb/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ishmael/Icons/LCB/Skill3.webp",
+  "to": "IDs/Ishmael/lcb/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ishmael/Icons/LCCB/Defense.webp",
+  "to": "IDs/Ishmael/lccb/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ishmael/Icons/LCCB/Skill1.webp",
+  "to": "IDs/Ishmael/lccb/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ishmael/Icons/LCCB/Skill2.webp",
+  "to": "IDs/Ishmael/lccb/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ishmael/Icons/LCCB/Skill3.webp",
+  "to": "IDs/Ishmael/lccb/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ishmael/Icons/LCD/Defense.webp",
+  "to": "IDs/Ishmael/lcd/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ishmael/Icons/LCD/Defense2.webp",
+  "to": "IDs/Ishmael/lcd/skills/defense2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ishmael/Icons/LCD/Skill1.webp",
+  "to": "IDs/Ishmael/lcd/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ishmael/Icons/LCD/Skill2_2.webp",
+  "to": "IDs/Ishmael/lcd/skills/skill2-2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ishmael/Icons/LCD/Skill2.webp",
+  "to": "IDs/Ishmael/lcd/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ishmael/Icons/LCD/Skill3_2.webp",
+  "to": "IDs/Ishmael/lcd/skills/skill3-2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ishmael/Icons/LCD/Skill3.webp",
+  "to": "IDs/Ishmael/lcd/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ishmael/Icons/Liu/Defense.webp",
+  "to": "IDs/Ishmael/liu/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ishmael/Icons/Liu/Skill1.webp",
+  "to": "IDs/Ishmael/liu/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ishmael/Icons/Liu/Skill2.webp",
+  "to": "IDs/Ishmael/liu/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ishmael/Icons/Liu/Skill3.webp",
+  "to": "IDs/Ishmael/liu/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ishmael/Icons/Middle/Defense.webp",
+  "to": "IDs/Ishmael/middle/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ishmael/Icons/Middle/Skill1.webp",
+  "to": "IDs/Ishmael/middle/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ishmael/Icons/Middle/Skill2.webp",
+  "to": "IDs/Ishmael/middle/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ishmael/Icons/Middle/Skill3.webp",
+  "to": "IDs/Ishmael/middle/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ishmael/Icons/Molar/Defense.webp",
+  "to": "IDs/Ishmael/molar/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ishmael/Icons/Molar/Skill1.webp",
+  "to": "IDs/Ishmael/molar/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ishmael/Icons/Molar/Skill2.webp",
+  "to": "IDs/Ishmael/molar/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ishmael/Icons/Molar/Skill3.webp",
+  "to": "IDs/Ishmael/molar/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ishmael/Icons/Pequod/Defense.webp",
+  "to": "IDs/Ishmael/pequod/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ishmael/Icons/Pequod/Skill1.webp",
+  "to": "IDs/Ishmael/pequod/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ishmael/Icons/Pequod/Skill2.webp",
+  "to": "IDs/Ishmael/pequod/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ishmael/Icons/Pequod/Skill3.webp",
+  "to": "IDs/Ishmael/pequod/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ishmael/Icons/RCorp/Defense.webp",
+  "to": "IDs/Ishmael/rcorp/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ishmael/Icons/RCorp/Skill1.webp",
+  "to": "IDs/Ishmael/rcorp/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ishmael/Icons/RCorp/Skill2.webp",
+  "to": "IDs/Ishmael/rcorp/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ishmael/Icons/RCorp/Skill3.webp",
+  "to": "IDs/Ishmael/rcorp/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ishmael/Icons/Rouge/Defense.webp",
+  "to": "IDs/Ishmael/rouge/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ishmael/Icons/Rouge/Defense2.webp",
+  "to": "IDs/Ishmael/rouge/skills/defense2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ishmael/Icons/Rouge/Skill1.webp",
+  "to": "IDs/Ishmael/rouge/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ishmael/Icons/Rouge/Skill2.webp",
+  "to": "IDs/Ishmael/rouge/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ishmael/Icons/Rouge/Skill3.webp",
+  "to": "IDs/Ishmael/rouge/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ishmael/Icons/Shi/Defense.webp",
+  "to": "IDs/Ishmael/shi/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ishmael/Icons/Shi/Skill1.webp",
+  "to": "IDs/Ishmael/shi/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ishmael/Icons/Shi/Skill2.webp",
+  "to": "IDs/Ishmael/shi/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ishmael/Icons/Shi/Skill3.webp",
+  "to": "IDs/Ishmael/shi/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ishmael/Icons/Sloshing/Defense.webp",
+  "to": "IDs/Ishmael/sloshing/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ishmael/Icons/Sloshing/Skill1.webp",
+  "to": "IDs/Ishmael/sloshing/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ishmael/Icons/Sloshing/Skill2.webp",
+  "to": "IDs/Ishmael/sloshing/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ishmael/Icons/Sloshing/Skill3.webp",
+  "to": "IDs/Ishmael/sloshing/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ishmael/Icons/Zwei/Defense.webp",
+  "to": "IDs/Ishmael/zwei/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ishmael/Icons/Zwei/Skill1.webp",
+  "to": "IDs/Ishmael/zwei/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ishmael/Icons/Zwei/Skill2.webp",
+  "to": "IDs/Ishmael/zwei/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ishmael/Icons/Zwei/Skill3.webp",
+  "to": "IDs/Ishmael/zwei/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ishmael/Jeong_Ishmael.webp",
+  "to": "IDs/Ishmael/jeong/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ishmael/Kurokumo_Ishmael.webp",
+  "to": "IDs/Ishmael/kurokumo/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ishmael/LCB_Ishmael.webp",
+  "to": "IDs/Ishmael/lcb/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ishmael/LCCB_Ishmael.webp",
+  "to": "IDs/Ishmael/lccb/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ishmael/LCD_Ishmael.webp",
+  "to": "IDs/Ishmael/lcd/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ishmael/Liu_Ishmael.webp",
+  "to": "IDs/Ishmael/liu/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ishmael/Middle_Ishmael.webp",
+  "to": "IDs/Ishmael/middle/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ishmael/Molar_Ishmael.webp",
+  "to": "IDs/Ishmael/molar/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ishmael/Pequod_Ishmael.webp",
+  "to": "IDs/Ishmael/pequod/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ishmael/Portraits/Edgar_Ishmael.jpg",
+  "to": "IDs/Ishmael/edgar/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ishmael/Portraits/Family_Ishmael.jpg",
+  "to": "IDs/Ishmael/family/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ishmael/Portraits/Jeong_Ishmael.jpg",
+  "to": "IDs/Ishmael/jeong/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ishmael/Portraits/Kurokumo_Ishmael.jpg",
+  "to": "IDs/Ishmael/kurokumo/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ishmael/Portraits/LCB_Ishmael.jpg",
+  "to": "IDs/Ishmael/lcb/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ishmael/Portraits/LCCB_Ishmael.jpg",
+  "to": "IDs/Ishmael/lccb/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ishmael/Portraits/LCD_Ishmael.jpg",
+  "to": "IDs/Ishmael/lcd/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ishmael/Portraits/Liu_Ishmael.jpg",
+  "to": "IDs/Ishmael/liu/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ishmael/Portraits/Middle_Ishmael.jpg",
+  "to": "IDs/Ishmael/middle/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ishmael/Portraits/Molar_Ishmael.jpg",
+  "to": "IDs/Ishmael/molar/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ishmael/Portraits/Pequod_Ishmael.jpg",
+  "to": "IDs/Ishmael/pequod/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ishmael/Portraits/RCorp_Ishmael.jpg",
+  "to": "IDs/Ishmael/rcorp/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ishmael/Portraits/Rouge_Ishmael.jpg",
+  "to": "IDs/Ishmael/rouge/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ishmael/Portraits/Shi_Ishmael.jpg",
+  "to": "IDs/Ishmael/shi/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ishmael/Portraits/Sloshing_Ishmael.jpg",
+  "to": "IDs/Ishmael/sloshing/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ishmael/Portraits/Zwei_Ishmael.jpg",
+  "to": "IDs/Ishmael/zwei/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ishmael/RCorp_Ishmael.webp",
+  "to": "IDs/Ishmael/rcorp/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ishmael/Rouge_Ishmael.webp",
+  "to": "IDs/Ishmael/rouge/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ishmael/Shi_Ishmael.webp",
+  "to": "IDs/Ishmael/shi/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ishmael/Sloshing_Ishmael.webp",
+  "to": "IDs/Ishmael/sloshing/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ishmael/Voicelines/Butler.ogg",
+  "to": "IDs/Ishmael/edgar/voice-max.ogg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ishmael/Voicelines/Family.wav",
+  "to": "IDs/Ishmael/family/voice-max.wav"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ishmael/Voicelines/Jeong.wav",
+  "to": "IDs/Ishmael/jeong/voice-max.wav"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ishmael/Voicelines/Kurokumo.ogg",
+  "to": "IDs/Ishmael/kurokumo/voice-max.ogg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ishmael/Voicelines/LCB.wav",
+  "to": "IDs/Ishmael/lcb/voice-max.wav"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ishmael/Voicelines/LCCB.wav",
+  "to": "IDs/Ishmael/lccb/voice-max.wav"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ishmael/Voicelines/LCD.wav",
+  "to": "IDs/Ishmael/lcd/voice-max.wav"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ishmael/Voicelines/Liu.wav",
+  "to": "IDs/Ishmael/liu/voice-max.wav"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ishmael/Voicelines/Middle.wav",
+  "to": "IDs/Ishmael/middle/voice-max.wav"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ishmael/Voicelines/Molar.wav",
+  "to": "IDs/Ishmael/molar/voice-max.wav"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ishmael/Voicelines/Pequod.ogg",
+  "to": "IDs/Ishmael/pequod/voice-max.ogg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ishmael/Voicelines/RCorp.wav",
+  "to": "IDs/Ishmael/rcorp/voice-max.wav"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ishmael/Voicelines/Rouge.wav",
+  "to": "IDs/Ishmael/rouge/voice-max.wav"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ishmael/Voicelines/Shi.wav",
+  "to": "IDs/Ishmael/shi/voice-max.wav"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ishmael/Voicelines/Sloshing.wav",
+  "to": "IDs/Ishmael/sloshing/voice-max.wav"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ishmael/Voicelines/Zwei.ogg",
+  "to": "IDs/Ishmael/zwei/voice-max.ogg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ishmael/Zwei_Ishmael.webp",
+  "to": "IDs/Ishmael/zwei/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Meursault/BL_Meursault.webp",
+  "to": "IDs/Meursault/bl/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Meursault/Cinq_Meursault.webp",
+  "to": "IDs/Meursault/cinq/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Meursault/Dead_Meursault.webp",
+  "to": "IDs/Meursault/dead/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Meursault/Dieci_Meursault.webp",
+  "to": "IDs/Meursault/dieci/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Meursault/Hornet_Meursault.webp",
+  "to": "IDs/Meursault/hornet/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Meursault/Icons/Blade/Defense.webp",
+  "to": "IDs/Meursault/bl/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Meursault/Icons/Blade/Defense2.webp",
+  "to": "IDs/Meursault/bl/skills/defense2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Meursault/Icons/Blade/Skill1.webp",
+  "to": "IDs/Meursault/bl/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Meursault/Icons/Blade/Skill2.webp",
+  "to": "IDs/Meursault/bl/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Meursault/Icons/Blade/Skill3.webp",
+  "to": "IDs/Meursault/bl/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Meursault/Icons/Cinq/Defense.webp",
+  "to": "IDs/Meursault/cinq/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Meursault/Icons/Cinq/Skill1.webp",
+  "to": "IDs/Meursault/cinq/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Meursault/Icons/Cinq/Skill2.webp",
+  "to": "IDs/Meursault/cinq/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Meursault/Icons/Cinq/Skill3.webp",
+  "to": "IDs/Meursault/cinq/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Meursault/Icons/Dead/Defense.webp",
+  "to": "IDs/Meursault/dead/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Meursault/Icons/Dead/Skill1.webp",
+  "to": "IDs/Meursault/dead/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Meursault/Icons/Dead/Skill2.webp",
+  "to": "IDs/Meursault/dead/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Meursault/Icons/Dead/Skill3.webp",
+  "to": "IDs/Meursault/dead/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Meursault/Icons/Dieci/Defense.webp",
+  "to": "IDs/Meursault/dieci/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Meursault/Icons/Dieci/Skill1.webp",
+  "to": "IDs/Meursault/dieci/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Meursault/Icons/Dieci/Skill2.webp",
+  "to": "IDs/Meursault/dieci/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Meursault/Icons/Dieci/Skill3.webp",
+  "to": "IDs/Meursault/dieci/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Meursault/Icons/Hornet/Defense.webp",
+  "to": "IDs/Meursault/hornet/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Meursault/Icons/Hornet/Skill1.webp",
+  "to": "IDs/Meursault/hornet/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Meursault/Icons/Hornet/Skill2.webp",
+  "to": "IDs/Meursault/hornet/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Meursault/Icons/Hornet/Skill3.webp",
+  "to": "IDs/Meursault/hornet/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Meursault/Icons/LCB/Defense.webp",
+  "to": "IDs/Meursault/lcb/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Meursault/Icons/LCB/Skill1.webp",
+  "to": "IDs/Meursault/lcb/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Meursault/Icons/LCB/Skill2.webp",
+  "to": "IDs/Meursault/lcb/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Meursault/Icons/LCB/Skill3.webp",
+  "to": "IDs/Meursault/lcb/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Meursault/Icons/Liu/Defense.webp",
+  "to": "IDs/Meursault/liu/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Meursault/Icons/Liu/Skill1.webp",
+  "to": "IDs/Meursault/liu/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Meursault/Icons/Liu/Skill2.webp",
+  "to": "IDs/Meursault/liu/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Meursault/Icons/Liu/Skill3.webp",
+  "to": "IDs/Meursault/liu/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Meursault/Icons/Middle/Defense.webp",
+  "to": "IDs/Meursault/middle/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Meursault/Icons/Middle/Skill1.webp",
+  "to": "IDs/Meursault/middle/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Meursault/Icons/Middle/Skill2.webp",
+  "to": "IDs/Meursault/middle/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Meursault/Icons/Middle/Skill3.webp",
+  "to": "IDs/Meursault/middle/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Meursault/Icons/NCorp/Defense.webp",
+  "to": "IDs/Meursault/ncorp/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Meursault/Icons/NCorp/Skill1.webp",
+  "to": "IDs/Meursault/ncorp/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Meursault/Icons/NCorp/Skill2.webp",
+  "to": "IDs/Meursault/ncorp/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Meursault/Icons/NCorp/Skill3.webp",
+  "to": "IDs/Meursault/ncorp/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Meursault/Icons/Prince/Defense.webp",
+  "to": "IDs/Meursault/prince/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Meursault/Icons/Prince/Skill1.webp",
+  "to": "IDs/Meursault/prince/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Meursault/Icons/Prince/Skill2.webp",
+  "to": "IDs/Meursault/prince/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Meursault/Icons/Prince/Skill3_2.webp",
+  "to": "IDs/Meursault/prince/skills/skill3-2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Meursault/Icons/Prince/Skill3.webp",
+  "to": "IDs/Meursault/prince/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Meursault/Icons/RCorp/Defense.webp",
+  "to": "IDs/Meursault/rcorp/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Meursault/Icons/RCorp/Skill1.webp",
+  "to": "IDs/Meursault/rcorp/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Meursault/Icons/RCorp/Skill2.webp",
+  "to": "IDs/Meursault/rcorp/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Meursault/Icons/RCorp/Skill3.webp",
+  "to": "IDs/Meursault/rcorp/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Meursault/Icons/Ring/Defense.webp",
+  "to": "IDs/Meursault/ring/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Meursault/Icons/Ring/Skill1.webp",
+  "to": "IDs/Meursault/ring/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Meursault/Icons/Ring/Skill2.webp",
+  "to": "IDs/Meursault/ring/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Meursault/Icons/Ring/Skill3.webp",
+  "to": "IDs/Meursault/ring/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Meursault/Icons/Rosespanner/Defense.webp",
+  "to": "IDs/Meursault/rosespanner/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Meursault/Icons/Rosespanner/Skill1.webp",
+  "to": "IDs/Meursault/rosespanner/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Meursault/Icons/Rosespanner/Skill2.webp",
+  "to": "IDs/Meursault/rosespanner/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Meursault/Icons/Rosespanner/Skill3.webp",
+  "to": "IDs/Meursault/rosespanner/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Meursault/Icons/Thumb/Defense.webp",
+  "to": "IDs/Meursault/thumb/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Meursault/Icons/Thumb/Skill1.webp",
+  "to": "IDs/Meursault/thumb/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Meursault/Icons/Thumb/Skill2.webp",
+  "to": "IDs/Meursault/thumb/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Meursault/Icons/Thumb/Skill3_2.webp",
+  "to": "IDs/Meursault/thumb/skills/skill3-2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Meursault/Icons/Thumb/Skill3.webp",
+  "to": "IDs/Meursault/thumb/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Meursault/Icons/WCorp/Defense.webp",
+  "to": "IDs/Meursault/wcorp/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Meursault/Icons/WCorp/Skill1.webp",
+  "to": "IDs/Meursault/wcorp/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Meursault/Icons/WCorp/Skill2.webp",
+  "to": "IDs/Meursault/wcorp/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Meursault/Icons/WCorp/Skill3.webp",
+  "to": "IDs/Meursault/wcorp/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Meursault/LCB_Meursault.webp",
+  "to": "IDs/Meursault/lcb/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Meursault/Liu_Meursault.webp",
+  "to": "IDs/Meursault/liu/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Meursault/Middle_Meursault.webp",
+  "to": "IDs/Meursault/middle/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Meursault/NCorp_Meursault.webp",
+  "to": "IDs/Meursault/ncorp/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Meursault/Portraits/BL_Meursault.jpg",
+  "to": "IDs/Meursault/bl/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Meursault/Portraits/Cinq_Meursault.jpg",
+  "to": "IDs/Meursault/cinq/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Meursault/Portraits/Dead_Meursault.jpg",
+  "to": "IDs/Meursault/dead/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Meursault/Portraits/Dieci_Meursault.jpg",
+  "to": "IDs/Meursault/dieci/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Meursault/Portraits/Hornet_Meursault.jpg",
+  "to": "IDs/Meursault/hornet/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Meursault/Portraits/LCB_Meursault.jpg",
+  "to": "IDs/Meursault/lcb/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Meursault/Portraits/Liu_Meursault.jpg",
+  "to": "IDs/Meursault/liu/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Meursault/Portraits/Middle_Meursault.jpg",
+  "to": "IDs/Meursault/middle/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Meursault/Portraits/NCorp_Meursault.jpg",
+  "to": "IDs/Meursault/ncorp/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Meursault/Portraits/Prince_Meursault.jpg",
+  "to": "IDs/Meursault/prince/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Meursault/Portraits/RCorp_Meursault.jpg",
+  "to": "IDs/Meursault/rcorp/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Meursault/Portraits/Ring_Meursault.jpg",
+  "to": "IDs/Meursault/ring/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Meursault/Portraits/Rosespanner_Meursault.jpg",
+  "to": "IDs/Meursault/rosespanner/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Meursault/Portraits/Thumb_Meursault.jpg",
+  "to": "IDs/Meursault/thumb/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Meursault/Portraits/WCorp_Meursault.jpg",
+  "to": "IDs/Meursault/wcorp/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Meursault/Prince_Meursault.webp",
+  "to": "IDs/Meursault/prince/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Meursault/RCorp_Meursault.webp",
+  "to": "IDs/Meursault/rcorp/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Meursault/Ring_Meursault.webp",
+  "to": "IDs/Meursault/ring/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Meursault/Rosespanner_Meursault.webp",
+  "to": "IDs/Meursault/rosespanner/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Meursault/Thumb_Meursault.webp",
+  "to": "IDs/Meursault/thumb/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Meursault/Voicelines/BL.ogg",
+  "to": "IDs/Meursault/bl/voice-max.ogg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Meursault/Voicelines/Cinq.ogg",
+  "to": "IDs/Meursault/cinq/voice-max.ogg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Meursault/Voicelines/Dead.ogg",
+  "to": "IDs/Meursault/dead/voice-max.ogg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Meursault/Voicelines/Dieci.ogg",
+  "to": "IDs/Meursault/dieci/voice-max.ogg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Meursault/Voicelines/Hornet.wav",
+  "to": "IDs/Meursault/hornet/voice-max.wav"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Meursault/Voicelines/LCB.wav",
+  "to": "IDs/Meursault/lcb/voice-max.wav"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Meursault/Voicelines/Liu.wav",
+  "to": "IDs/Meursault/liu/voice-max.wav"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Meursault/Voicelines/Middle.ogg",
+  "to": "IDs/Meursault/middle/voice-max.ogg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Meursault/Voicelines/NCorp.wav",
+  "to": "IDs/Meursault/ncorp/voice-max.wav"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Meursault/Voicelines/Prince.wav",
+  "to": "IDs/Meursault/prince/voice-max.wav"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Meursault/Voicelines/RCorp.wav",
+  "to": "IDs/Meursault/rcorp/voice-max.wav"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Meursault/Voicelines/Ring.wav",
+  "to": "IDs/Meursault/ring/voice-max.wav"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Meursault/Voicelines/Rosespanner.wav",
+  "to": "IDs/Meursault/rosespanner/voice-max.wav"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Meursault/Voicelines/Thumb.wav",
+  "to": "IDs/Meursault/thumb/voice-max.wav"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Meursault/Voicelines/WCorp.wav",
+  "to": "IDs/Meursault/wcorp/voice-max.wav"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Meursault/WCorp_Meursault.webp",
+  "to": "IDs/Meursault/wcorp/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Outis/Barber_Outis.webp",
+  "to": "IDs/Outis/barber/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Outis/BL_Outis.webp",
+  "to": "IDs/Outis/bl/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Outis/Butler_Outis.webp",
+  "to": "IDs/Outis/butler/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Outis/Cinq_Outis.webp",
+  "to": "IDs/Outis/cinq/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Outis/GCorp_Outis.webp",
+  "to": "IDs/Outis/gcorp/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Outis/Heishou_Outis.webp",
+  "to": "IDs/Outis/heishou/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Outis/Icons/Barber/Defense.webp",
+  "to": "IDs/Outis/barber/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Outis/Icons/Barber/Skill1.webp",
+  "to": "IDs/Outis/barber/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Outis/Icons/Barber/Skill2.webp",
+  "to": "IDs/Outis/barber/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Outis/Icons/Barber/Skill3.webp",
+  "to": "IDs/Outis/barber/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Outis/Icons/Blade/Defense.webp",
+  "to": "IDs/Outis/bl/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Outis/Icons/Blade/Skill1.webp",
+  "to": "IDs/Outis/bl/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Outis/Icons/Blade/Skill2.webp",
+  "to": "IDs/Outis/bl/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Outis/Icons/Blade/Skill3.webp",
+  "to": "IDs/Outis/bl/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Outis/Icons/Butler/Defense.webp",
+  "to": "IDs/Outis/butler/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Outis/Icons/Butler/Skill1.webp",
+  "to": "IDs/Outis/butler/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Outis/Icons/Butler/Skill2.webp",
+  "to": "IDs/Outis/butler/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Outis/Icons/Butler/Skill3.webp",
+  "to": "IDs/Outis/butler/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Outis/Icons/Cinq/Defense.webp",
+  "to": "IDs/Outis/cinq/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Outis/Icons/Cinq/Skill1.webp",
+  "to": "IDs/Outis/cinq/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Outis/Icons/Cinq/Skill2.webp",
+  "to": "IDs/Outis/cinq/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Outis/Icons/Cinq/Skill3.webp",
+  "to": "IDs/Outis/cinq/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Outis/Icons/GCorp/Defense.webp",
+  "to": "IDs/Outis/gcorp/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Outis/Icons/GCorp/Skill1.webp",
+  "to": "IDs/Outis/gcorp/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Outis/Icons/GCorp/Skill2.webp",
+  "to": "IDs/Outis/gcorp/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Outis/Icons/GCorp/Skill3.webp",
+  "to": "IDs/Outis/gcorp/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Outis/Icons/Heishou/Defense.webp",
+  "to": "IDs/Outis/heishou/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Outis/Icons/Heishou/Skill1.webp",
+  "to": "IDs/Outis/heishou/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Outis/Icons/Heishou/Skill2.webp",
+  "to": "IDs/Outis/heishou/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Outis/Icons/Heishou/Skill3.webp",
+  "to": "IDs/Outis/heishou/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Outis/Icons/LCA/Defense.webp",
+  "to": "IDs/Outis/lca/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Outis/Icons/LCA/Skill1.webp",
+  "to": "IDs/Outis/lca/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Outis/Icons/LCA/Skill2.webp",
+  "to": "IDs/Outis/lca/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Outis/Icons/LCA/Skill3.webp",
+  "to": "IDs/Outis/lca/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Outis/Icons/LCB/Defense.webp",
+  "to": "IDs/Outis/lcb/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Outis/Icons/LCB/Skill1.webp",
+  "to": "IDs/Outis/lcb/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Outis/Icons/LCB/Skill2.webp",
+  "to": "IDs/Outis/lcb/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Outis/Icons/LCB/Skill3.webp",
+  "to": "IDs/Outis/lcb/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Outis/Icons/Magic/Defense.webp",
+  "to": "IDs/Outis/magic/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Outis/Icons/Magic/Skill1.webp",
+  "to": "IDs/Outis/magic/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Outis/Icons/Magic/Skill2.webp",
+  "to": "IDs/Outis/magic/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Outis/Icons/Magic/Skill3.webp",
+  "to": "IDs/Outis/magic/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Outis/Icons/Middle/Defense.2.webp",
+  "to": "IDs/Outis/middle/skills/defense_2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Outis/Icons/Middle/Defense.3.webp",
+  "to": "IDs/Outis/middle/skills/defense_3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Outis/Icons/Middle/Defense.4.webp",
+  "to": "IDs/Outis/middle/skills/defense_4.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Outis/Icons/Middle/Defense.webp",
+  "to": "IDs/Outis/middle/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Outis/Icons/Middle/Skill1_2.webp",
+  "to": "IDs/Outis/middle/skills/skill1-2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Outis/Icons/Middle/Skill1.2.webp",
+  "to": "IDs/Outis/middle/skills/skill1_2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Outis/Icons/Middle/Skill1.3.webp",
+  "to": "IDs/Outis/middle/skills/skill1_3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Outis/Icons/Middle/Skill1.webp",
+  "to": "IDs/Outis/middle/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Outis/Icons/Middle/Skill2_2.webp",
+  "to": "IDs/Outis/middle/skills/skill2-2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Outis/Icons/Middle/Skill2.2.webp",
+  "to": "IDs/Outis/middle/skills/skill2_2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Outis/Icons/Middle/Skill2.3.webp",
+  "to": "IDs/Outis/middle/skills/skill2_3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Outis/Icons/Middle/Skill2.webp",
+  "to": "IDs/Outis/middle/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Outis/Icons/Middle/Skill3_2.webp",
+  "to": "IDs/Outis/middle/skills/skill3-2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Outis/Icons/Middle/Skill3_3.2.webp",
+  "to": "IDs/Outis/middle/skills/skill3-3_2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Outis/Icons/Middle/Skill3_3.3.webp",
+  "to": "IDs/Outis/middle/skills/skill3-3_3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Outis/Icons/Middle/Skill3_3.webp",
+  "to": "IDs/Outis/middle/skills/skill3-3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Outis/Icons/Middle/Skill3_4.webp",
+  "to": "IDs/Outis/middle/skills/skill3-4.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Outis/Icons/Middle/Skill3.2.webp",
+  "to": "IDs/Outis/middle/skills/skill3_2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Outis/Icons/Middle/Skill3.3.webp",
+  "to": "IDs/Outis/middle/skills/skill3_3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Outis/Icons/Middle/Skill3.webp",
+  "to": "IDs/Outis/middle/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Outis/Icons/Molar/Defense.webp",
+  "to": "IDs/Outis/molar/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Outis/Icons/Molar/Skill1.webp",
+  "to": "IDs/Outis/molar/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Outis/Icons/Molar/Skill2.webp",
+  "to": "IDs/Outis/molar/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Outis/Icons/Molar/Skill3.webp",
+  "to": "IDs/Outis/molar/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Outis/Icons/Ring/Defense.webp",
+  "to": "IDs/Outis/ring/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Outis/Icons/Ring/Skill1.webp",
+  "to": "IDs/Outis/ring/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Outis/Icons/Ring/Skill2.webp",
+  "to": "IDs/Outis/ring/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Outis/Icons/Ring/Skill3.webp",
+  "to": "IDs/Outis/ring/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Outis/Icons/Seven/Defense.webp",
+  "to": "IDs/Outis/seven/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Outis/Icons/Seven/Skill1.webp",
+  "to": "IDs/Outis/seven/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Outis/Icons/Seven/Skill2.webp",
+  "to": "IDs/Outis/seven/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Outis/Icons/Seven/Skill3.webp",
+  "to": "IDs/Outis/seven/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Outis/Icons/TCorp/Defense.webp",
+  "to": "IDs/Outis/tcorp/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Outis/Icons/TCorp/Skill1.webp",
+  "to": "IDs/Outis/tcorp/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Outis/Icons/TCorp/Skill2.webp",
+  "to": "IDs/Outis/tcorp/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Outis/Icons/TCorp/Skill3.webp",
+  "to": "IDs/Outis/tcorp/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Outis/Icons/WCorp/Defense.webp",
+  "to": "IDs/Outis/wcorp/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Outis/Icons/WCorp/Skill1.webp",
+  "to": "IDs/Outis/wcorp/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Outis/Icons/WCorp/Skill2.webp",
+  "to": "IDs/Outis/wcorp/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Outis/Icons/WCorp/Skill3.webp",
+  "to": "IDs/Outis/wcorp/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Outis/Icons/Wedge/Defense.webp",
+  "to": "IDs/Outis/wedge/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Outis/Icons/Wedge/Defense2.webp",
+  "to": "IDs/Outis/wedge/skills/defense2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Outis/Icons/Wedge/Skill1.webp",
+  "to": "IDs/Outis/wedge/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Outis/Icons/Wedge/Skill2.webp",
+  "to": "IDs/Outis/wedge/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Outis/Icons/Wedge/Skill3_2.webp",
+  "to": "IDs/Outis/wedge/skills/skill3-2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Outis/Icons/Wedge/Skill3_3.webp",
+  "to": "IDs/Outis/wedge/skills/skill3-3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Outis/Icons/Wedge/Skill3_4.webp",
+  "to": "IDs/Outis/wedge/skills/skill3-4.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Outis/Icons/Wedge/Skill3.webp",
+  "to": "IDs/Outis/wedge/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Outis/LCA_Outis.webp",
+  "to": "IDs/Outis/lca/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Outis/LCB_Outis.webp",
+  "to": "IDs/Outis/lcb/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Outis/Magic_Outis.webp",
+  "to": "IDs/Outis/magic/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Outis/Middle_Outis.webp",
+  "to": "IDs/Outis/middle/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Outis/Molar_Outis.webp",
+  "to": "IDs/Outis/molar/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Outis/Portraits/Barber_Outis.jpg",
+  "to": "IDs/Outis/barber/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Outis/Portraits/BL_Outis.jpg",
+  "to": "IDs/Outis/bl/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Outis/Portraits/Butler_Outis.jpg",
+  "to": "IDs/Outis/butler/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Outis/Portraits/Cinq_Outis.jpg",
+  "to": "IDs/Outis/cinq/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Outis/Portraits/GCorp_Outis.jpg",
+  "to": "IDs/Outis/gcorp/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Outis/Portraits/Heishou_Outis.jpg",
+  "to": "IDs/Outis/heishou/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Outis/Portraits/LCA_Outis.jpg",
+  "to": "IDs/Outis/lca/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Outis/Portraits/LCB_Outis.jpg",
+  "to": "IDs/Outis/lcb/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Outis/Portraits/Magic_Outis.jpg",
+  "to": "IDs/Outis/magic/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Outis/Portraits/Middle_Outis.jpg",
+  "to": "IDs/Outis/middle/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Outis/Portraits/Molar_Outis.jpg",
+  "to": "IDs/Outis/molar/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Outis/Portraits/Ring_Outis.jpg",
+  "to": "IDs/Outis/ring/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Outis/Portraits/Seven_Outis.jpg",
+  "to": "IDs/Outis/seven/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Outis/Portraits/TCorp_Outis.jpg",
+  "to": "IDs/Outis/tcorp/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Outis/Portraits/WCorp_Outis.jpg",
+  "to": "IDs/Outis/wcorp/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Outis/Portraits/Wedge_Outis.jpg",
+  "to": "IDs/Outis/wedge/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Outis/Ring_Outis.webp",
+  "to": "IDs/Outis/ring/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Outis/Seven_Outis.webp",
+  "to": "IDs/Outis/seven/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Outis/TCorp_Outis.webp",
+  "to": "IDs/Outis/tcorp/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Outis/Voicelines/Barber.ogg",
+  "to": "IDs/Outis/barber/voice-max.ogg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Outis/Voicelines/Blade.wav",
+  "to": "IDs/Outis/bl/voice-max.wav"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Outis/Voicelines/Butler.wav",
+  "to": "IDs/Outis/butler/voice-max.wav"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Outis/Voicelines/Cinq.ogg",
+  "to": "IDs/Outis/cinq/voice-max.ogg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Outis/Voicelines/GCorp.wav",
+  "to": "IDs/Outis/gcorp/voice-max.wav"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Outis/Voicelines/Heishou.wav",
+  "to": "IDs/Outis/heishou/voice-max.wav"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Outis/Voicelines/LCA.wav",
+  "to": "IDs/Outis/lca/voice-max.wav"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Outis/Voicelines/LCB.wav",
+  "to": "IDs/Outis/lcb/voice-max.wav"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Outis/Voicelines/Magic.wav",
+  "to": "IDs/Outis/magic/voice-max.wav"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Outis/Voicelines/Middle.wav",
+  "to": "IDs/Outis/middle/voice-max.wav"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Outis/Voicelines/Molar.wav",
+  "to": "IDs/Outis/molar/voice-max.wav"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Outis/Voicelines/Ring.ogg",
+  "to": "IDs/Outis/ring/voice-max.ogg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Outis/Voicelines/Seven.wav",
+  "to": "IDs/Outis/seven/voice-max.wav"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Outis/Voicelines/TCorp.wav",
+  "to": "IDs/Outis/tcorp/voice-max.wav"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Outis/Voicelines/WCorp.ogg",
+  "to": "IDs/Outis/wcorp/voice-max.ogg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Outis/Voicelines/Wedge.wav",
+  "to": "IDs/Outis/wedge/voice-max.wav"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Outis/WCorp_Outis.webp",
+  "to": "IDs/Outis/wcorp/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Outis/Wedge_Outis.webp",
+  "to": "IDs/Outis/wedge/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Rodion/Devyat_Rodion.webp",
+  "to": "IDs/Rodion/devyat/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Rodion/Dieci_Rodion.webp",
+  "to": "IDs/Rodion/dieci/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Rodion/Haute_Rodion.webp",
+  "to": "IDs/Rodion/haute/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Rodion/Heishou_Rodion.webp",
+  "to": "IDs/Rodion/heishou/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Rodion/Icons/Devyat/Defense.webp",
+  "to": "IDs/Rodion/devyat/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Rodion/Icons/Devyat/Defense2.webp",
+  "to": "IDs/Rodion/devyat/skills/defense2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Rodion/Icons/Devyat/Skill1.webp",
+  "to": "IDs/Rodion/devyat/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Rodion/Icons/Devyat/Skill2.webp",
+  "to": "IDs/Rodion/devyat/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Rodion/Icons/Devyat/Skill3.webp",
+  "to": "IDs/Rodion/devyat/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Rodion/Icons/Dieci/Defense.webp",
+  "to": "IDs/Rodion/dieci/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Rodion/Icons/Dieci/Skill1.webp",
+  "to": "IDs/Rodion/dieci/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Rodion/Icons/Dieci/Skill2.webp",
+  "to": "IDs/Rodion/dieci/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Rodion/Icons/Dieci/Skill3.webp",
+  "to": "IDs/Rodion/dieci/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Rodion/Icons/Haute/Defense.webp",
+  "to": "IDs/Rodion/haute/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Rodion/Icons/Haute/Skill1_2.webp",
+  "to": "IDs/Rodion/haute/skills/skill1-2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Rodion/Icons/Haute/Skill1.webp",
+  "to": "IDs/Rodion/haute/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Rodion/Icons/Haute/Skill2_2.webp",
+  "to": "IDs/Rodion/haute/skills/skill2-2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Rodion/Icons/Haute/Skill2.webp",
+  "to": "IDs/Rodion/haute/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Rodion/Icons/Haute/Skill3.webp",
+  "to": "IDs/Rodion/haute/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Rodion/Icons/Heishou/Defense.webp",
+  "to": "IDs/Rodion/heishou/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Rodion/Icons/Heishou/Skill1.webp",
+  "to": "IDs/Rodion/heishou/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Rodion/Icons/Heishou/Skill2.webp",
+  "to": "IDs/Rodion/heishou/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Rodion/Icons/Heishou/Skill3.webp",
+  "to": "IDs/Rodion/heishou/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Rodion/Icons/KoD/Defense.webp",
+  "to": "IDs/Rodion/kod/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Rodion/Icons/KoD/Defense2.webp",
+  "to": "IDs/Rodion/kod/skills/defense2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Rodion/Icons/KoD/Skill1_2.webp",
+  "to": "IDs/Rodion/kod/skills/skill1-2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Rodion/Icons/KoD/Skill1.webp",
+  "to": "IDs/Rodion/kod/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Rodion/Icons/KoD/Skill2_2.webp",
+  "to": "IDs/Rodion/kod/skills/skill2-2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Rodion/Icons/KoD/Skill2.webp",
+  "to": "IDs/Rodion/kod/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Rodion/Icons/KoD/Skill3_2.webp",
+  "to": "IDs/Rodion/kod/skills/skill3-2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Rodion/Icons/KoD/Skill3.webp",
+  "to": "IDs/Rodion/kod/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Rodion/Icons/Kurokumo/Defense.webp",
+  "to": "IDs/Rodion/kurokumo/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Rodion/Icons/Kurokumo/Skill1.webp",
+  "to": "IDs/Rodion/kurokumo/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Rodion/Icons/Kurokumo/Skill2.webp",
+  "to": "IDs/Rodion/kurokumo/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Rodion/Icons/Kurokumo/Skill3.webp",
+  "to": "IDs/Rodion/kurokumo/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Rodion/Icons/LCB/Defense.webp",
+  "to": "IDs/Rodion/lcb/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Rodion/Icons/LCB/Skill1.webp",
+  "to": "IDs/Rodion/lcb/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Rodion/Icons/LCB/Skill2.webp",
+  "to": "IDs/Rodion/lcb/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Rodion/Icons/LCB/Skill3.webp",
+  "to": "IDs/Rodion/lcb/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Rodion/Icons/LCCB/Defense.webp",
+  "to": "IDs/Rodion/lccb/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Rodion/Icons/LCCB/Skill1.webp",
+  "to": "IDs/Rodion/lccb/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Rodion/Icons/LCCB/Skill2.webp",
+  "to": "IDs/Rodion/lccb/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Rodion/Icons/LCCB/Skill3.webp",
+  "to": "IDs/Rodion/lccb/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Rodion/Icons/Liu/Defense.png",
+  "to": "IDs/Rodion/liu/skills/defense.png"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Rodion/Icons/Liu/Skill1.png",
+  "to": "IDs/Rodion/liu/skills/skill1.png"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Rodion/Icons/Liu/Skill2.png",
+  "to": "IDs/Rodion/liu/skills/skill2.png"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Rodion/Icons/Liu/Skill3.png",
+  "to": "IDs/Rodion/liu/skills/skill3.png"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Rodion/Icons/NCorp/Defense.webp",
+  "to": "IDs/Rodion/ncorp/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Rodion/Icons/NCorp/Skill1.webp",
+  "to": "IDs/Rodion/ncorp/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Rodion/Icons/NCorp/Skill2.webp",
+  "to": "IDs/Rodion/ncorp/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Rodion/Icons/NCorp/Skill3.webp",
+  "to": "IDs/Rodion/ncorp/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Rodion/Icons/Princess/Defense.webp",
+  "to": "IDs/Rodion/princess/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Rodion/Icons/Princess/Skill1.webp",
+  "to": "IDs/Rodion/princess/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Rodion/Icons/Princess/Skill2.webp",
+  "to": "IDs/Rodion/princess/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Rodion/Icons/Princess/Skill3_2.webp",
+  "to": "IDs/Rodion/princess/skills/skill3-2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Rodion/Icons/Princess/Skill3.webp",
+  "to": "IDs/Rodion/princess/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Rodion/Icons/RCorp/Defense.webp",
+  "to": "IDs/Rodion/rcorp/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Rodion/Icons/RCorp/Skill1.webp",
+  "to": "IDs/Rodion/rcorp/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Rodion/Icons/RCorp/Skill2.webp",
+  "to": "IDs/Rodion/rcorp/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Rodion/Icons/RCorp/Skill3.webp",
+  "to": "IDs/Rodion/rcorp/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Rodion/Icons/Ring/Defense.webp",
+  "to": "IDs/Rodion/ring/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Rodion/Icons/Ring/Defense2.webp",
+  "to": "IDs/Rodion/ring/skills/defense2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Rodion/Icons/Ring/Skill1.webp",
+  "to": "IDs/Rodion/ring/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Rodion/Icons/Ring/Skill2.webp",
+  "to": "IDs/Rodion/ring/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Rodion/Icons/Ring/Skill3_2.webp",
+  "to": "IDs/Rodion/ring/skills/skill3-2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Rodion/Icons/Ring/Skill3.webp",
+  "to": "IDs/Rodion/ring/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Rodion/Icons/Rosespanner/Defense.webp",
+  "to": "IDs/Rodion/rosespanner/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Rodion/Icons/Rosespanner/Skill1.webp",
+  "to": "IDs/Rodion/rosespanner/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Rodion/Icons/Rosespanner/Skill2.webp",
+  "to": "IDs/Rodion/rosespanner/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Rodion/Icons/Rosespanner/Skill3.webp",
+  "to": "IDs/Rodion/rosespanner/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Rodion/Icons/TCorp/Defense.webp",
+  "to": "IDs/Rodion/tcorp/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Rodion/Icons/TCorp/Skill1.webp",
+  "to": "IDs/Rodion/tcorp/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Rodion/Icons/TCorp/Skill2.webp",
+  "to": "IDs/Rodion/tcorp/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Rodion/Icons/TCorp/Skill3.webp",
+  "to": "IDs/Rodion/tcorp/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Rodion/Icons/Thumb/Defense.webp",
+  "to": "IDs/Rodion/thumb/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Rodion/Icons/Thumb/Defense2.webp",
+  "to": "IDs/Rodion/thumb/skills/defense2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Rodion/Icons/Thumb/Skill1_2.webp",
+  "to": "IDs/Rodion/thumb/skills/skill1-2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Rodion/Icons/Thumb/Skill1.webp",
+  "to": "IDs/Rodion/thumb/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Rodion/Icons/Thumb/Skill2_2.webp",
+  "to": "IDs/Rodion/thumb/skills/skill2-2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Rodion/Icons/Thumb/Skill2.webp",
+  "to": "IDs/Rodion/thumb/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Rodion/Icons/Thumb/Skill3_2.webp",
+  "to": "IDs/Rodion/thumb/skills/skill3-2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Rodion/Icons/Thumb/Skill3.webp",
+  "to": "IDs/Rodion/thumb/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Rodion/Icons/Zwei/Defense.webp",
+  "to": "IDs/Rodion/zwei/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Rodion/Icons/Zwei/Skill1.webp",
+  "to": "IDs/Rodion/zwei/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Rodion/Icons/Zwei/Skill2.webp",
+  "to": "IDs/Rodion/zwei/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Rodion/Icons/Zwei/Skill3.webp",
+  "to": "IDs/Rodion/zwei/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Rodion/KoD_Rodion.webp",
+  "to": "IDs/Rodion/kod/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Rodion/Kurokumo_Rodion.webp",
+  "to": "IDs/Rodion/kurokumo/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Rodion/LCB_Rodion.webp",
+  "to": "IDs/Rodion/lcb/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Rodion/LCCB_Rodion.webp",
+  "to": "IDs/Rodion/lccb/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Rodion/Liu_Rodion.webp",
+  "to": "IDs/Rodion/liu/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Rodion/NCorp_Rodion.webp",
+  "to": "IDs/Rodion/ncorp/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Rodion/Portraits/Devyat_Rodion.jpg",
+  "to": "IDs/Rodion/devyat/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Rodion/Portraits/Dieci_Rodion.jpg",
+  "to": "IDs/Rodion/dieci/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Rodion/Portraits/Haute_Rodion.jpg",
+  "to": "IDs/Rodion/haute/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Rodion/Portraits/Heishou_Rodion.jpg",
+  "to": "IDs/Rodion/heishou/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Rodion/Portraits/KoD_Rodion.jpg",
+  "to": "IDs/Rodion/kod/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Rodion/Portraits/Kurokumo_Rodion.jpg",
+  "to": "IDs/Rodion/kurokumo/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Rodion/Portraits/LCB_Rodion.jpg",
+  "to": "IDs/Rodion/lcb/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Rodion/Portraits/LCCB_Rodion.jpg",
+  "to": "IDs/Rodion/lccb/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Rodion/Portraits/Liu_Rodion.jpg",
+  "to": "IDs/Rodion/liu/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Rodion/Portraits/NCorp_Rodion.jpg",
+  "to": "IDs/Rodion/ncorp/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Rodion/Portraits/Princess_Rodion.jpg",
+  "to": "IDs/Rodion/princess/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Rodion/Portraits/RCorp_Rodion.jpg",
+  "to": "IDs/Rodion/rcorp/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Rodion/Portraits/Ring_Rodion.jpg",
+  "to": "IDs/Rodion/ring/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Rodion/Portraits/Rosespanner_Rodion.jpg",
+  "to": "IDs/Rodion/rosespanner/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Rodion/Portraits/TCorp_Rodion.jpg",
+  "to": "IDs/Rodion/tcorp/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Rodion/Portraits/Thumb_Rodion.jpg",
+  "to": "IDs/Rodion/thumb/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Rodion/Portraits/Zwei_Rodion.jpg",
+  "to": "IDs/Rodion/zwei/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Rodion/Princess_Rodion.webp",
+  "to": "IDs/Rodion/princess/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Rodion/RCorp_Rodion.webp",
+  "to": "IDs/Rodion/rcorp/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Rodion/Ring_Rodion.webp",
+  "to": "IDs/Rodion/ring/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Rodion/Rosespanner_Rodion.webp",
+  "to": "IDs/Rodion/rosespanner/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Rodion/TCorp_Rodion.webp",
+  "to": "IDs/Rodion/tcorp/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Rodion/Thumb_Rodion.webp",
+  "to": "IDs/Rodion/thumb/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Rodion/Voicelines/Devyat.ogg",
+  "to": "IDs/Rodion/devyat/voice-max.ogg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Rodion/Voicelines/Dieci.wav",
+  "to": "IDs/Rodion/dieci/voice-max.wav"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Rodion/Voicelines/Haute.wav",
+  "to": "IDs/Rodion/haute/voice-max.wav"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Rodion/Voicelines/Heishou.wav",
+  "to": "IDs/Rodion/heishou/voice-max.wav"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Rodion/Voicelines/KoD.wav",
+  "to": "IDs/Rodion/kod/voice-max.wav"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Rodion/Voicelines/Kurokumo.wav",
+  "to": "IDs/Rodion/kurokumo/voice-max.wav"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Rodion/Voicelines/LCB.wav",
+  "to": "IDs/Rodion/lcb/voice-max.wav"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Rodion/Voicelines/LCCB.wav",
+  "to": "IDs/Rodion/lccb/voice-max.wav"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Rodion/Voicelines/Liu.ogg",
+  "to": "IDs/Rodion/liu/voice-max.ogg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Rodion/Voicelines/NCorp.wav",
+  "to": "IDs/Rodion/ncorp/voice-max.wav"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Rodion/Voicelines/Princess.ogg",
+  "to": "IDs/Rodion/princess/voice-max.ogg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Rodion/Voicelines/RCorp.wav",
+  "to": "IDs/Rodion/rcorp/voice-max.wav"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Rodion/Voicelines/Ring.wav",
+  "to": "IDs/Rodion/ring/voice-max.wav"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Rodion/Voicelines/Rosespanner.wav",
+  "to": "IDs/Rodion/rosespanner/voice-max.wav"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Rodion/Voicelines/TCorp.ogg",
+  "to": "IDs/Rodion/tcorp/voice-max.ogg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Rodion/Voicelines/Thumb.wav",
+  "to": "IDs/Rodion/thumb/voice-max.wav"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Rodion/Voicelines/Zwei.wav",
+  "to": "IDs/Rodion/zwei/voice-max.wav"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Rodion/Zwei_Rodion.webp",
+  "to": "IDs/Rodion/zwei/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ryoshu/Edgar_Ryoshu.webp",
+  "to": "IDs/Ryoshu/edgar/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ryoshu/Faint_Ryoshu.webp",
+  "to": "IDs/Ryoshu/faint/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ryoshu/Heishou_Ryoshu.webp",
+  "to": "IDs/Ryoshu/heishou/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ryoshu/Hongyuan_Ryoshu.webp",
+  "to": "IDs/Ryoshu/hongyuan/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ryoshu/HoS_Ryoshu.webp",
+  "to": "IDs/Ryoshu/hos/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ryoshu/Icons/Butler/Defense.webp",
+  "to": "IDs/Ryoshu/edgar/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ryoshu/Icons/Butler/Skill1.webp",
+  "to": "IDs/Ryoshu/edgar/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ryoshu/Icons/Butler/Skill2.webp",
+  "to": "IDs/Ryoshu/edgar/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ryoshu/Icons/Butler/Skill3.webp",
+  "to": "IDs/Ryoshu/edgar/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ryoshu/Icons/Chef/Defense.webp",
+  "to": "IDs/Ryoshu/rb/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ryoshu/Icons/Chef/Skill1.webp",
+  "to": "IDs/Ryoshu/rb/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ryoshu/Icons/Chef/Skill2.webp",
+  "to": "IDs/Ryoshu/rb/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ryoshu/Icons/Chef/Skill3.webp",
+  "to": "IDs/Ryoshu/rb/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ryoshu/Icons/FAS/Defense.webp",
+  "to": "IDs/Ryoshu/faint/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ryoshu/Icons/FAS/Skill1_2.webp",
+  "to": "IDs/Ryoshu/faint/skills/skill1-2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ryoshu/Icons/FAS/Skill1.webp",
+  "to": "IDs/Ryoshu/faint/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ryoshu/Icons/FAS/Skill2.webp",
+  "to": "IDs/Ryoshu/faint/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ryoshu/Icons/FAS/Skill3_2.webp",
+  "to": "IDs/Ryoshu/faint/skills/skill3-2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ryoshu/Icons/FAS/Skill3.webp",
+  "to": "IDs/Ryoshu/faint/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ryoshu/Icons/Heishou/Defense.webp",
+  "to": "IDs/Ryoshu/heishou/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ryoshu/Icons/Heishou/Skill1.webp",
+  "to": "IDs/Ryoshu/heishou/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ryoshu/Icons/Heishou/Skill2.webp",
+  "to": "IDs/Ryoshu/heishou/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ryoshu/Icons/Heishou/Skill3.webp",
+  "to": "IDs/Ryoshu/heishou/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ryoshu/Icons/Hongyuan/Defense.webp",
+  "to": "IDs/Ryoshu/hongyuan/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ryoshu/Icons/Hongyuan/Skill1.webp",
+  "to": "IDs/Ryoshu/hongyuan/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ryoshu/Icons/Hongyuan/Skill2.webp",
+  "to": "IDs/Ryoshu/hongyuan/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ryoshu/Icons/Hongyuan/Skill3.webp",
+  "to": "IDs/Ryoshu/hongyuan/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ryoshu/Icons/HoS/Defense.webp",
+  "to": "IDs/Ryoshu/hos/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ryoshu/Icons/HoS/Skill1_2.webp",
+  "to": "IDs/Ryoshu/hos/skills/skill1-2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ryoshu/Icons/HoS/Skill1.webp",
+  "to": "IDs/Ryoshu/hos/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ryoshu/Icons/HoS/Skill2_2.webp",
+  "to": "IDs/Ryoshu/hos/skills/skill2-2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ryoshu/Icons/HoS/Skill2.webp",
+  "to": "IDs/Ryoshu/hos/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ryoshu/Icons/HoS/Skill3_2.webp",
+  "to": "IDs/Ryoshu/hos/skills/skill3-2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ryoshu/Icons/HoS/Skill3_3.webp",
+  "to": "IDs/Ryoshu/hos/skills/skill3-3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ryoshu/Icons/HoS/Skill3.webp",
+  "to": "IDs/Ryoshu/hos/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ryoshu/Icons/Kurokumo/Defense.webp",
+  "to": "IDs/Ryoshu/kurokumo/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ryoshu/Icons/Kurokumo/Skill1.webp",
+  "to": "IDs/Ryoshu/kurokumo/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ryoshu/Icons/Kurokumo/Skill2.webp",
+  "to": "IDs/Ryoshu/kurokumo/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ryoshu/Icons/Kurokumo/Skill3.webp",
+  "to": "IDs/Ryoshu/kurokumo/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ryoshu/Icons/LCB/Defense.webp",
+  "to": "IDs/Ryoshu/lcb/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ryoshu/Icons/LCB/Skill1.webp",
+  "to": "IDs/Ryoshu/lcb/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ryoshu/Icons/LCB/Skill2.webp",
+  "to": "IDs/Ryoshu/lcb/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ryoshu/Icons/LCB/Skill3.webp",
+  "to": "IDs/Ryoshu/lcb/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ryoshu/Icons/LCCB/Defense.webp",
+  "to": "IDs/Ryoshu/lccb/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ryoshu/Icons/LCCB/Skill1.webp",
+  "to": "IDs/Ryoshu/lccb/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ryoshu/Icons/LCCB/Skill2.webp",
+  "to": "IDs/Ryoshu/lccb/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ryoshu/Icons/LCCB/Skill3.webp",
+  "to": "IDs/Ryoshu/lccb/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ryoshu/Icons/Liu/Defense.webp",
+  "to": "IDs/Ryoshu/ls4/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ryoshu/Icons/Liu/Skill1.webp",
+  "to": "IDs/Ryoshu/ls4/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ryoshu/Icons/Liu/Skill2.webp",
+  "to": "IDs/Ryoshu/ls4/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ryoshu/Icons/Liu/Skill3.webp",
+  "to": "IDs/Ryoshu/ls4/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ryoshu/Icons/NCorp/Defense.webp",
+  "to": "IDs/Ryoshu/ncorp/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ryoshu/Icons/NCorp/Skill1.webp",
+  "to": "IDs/Ryoshu/ncorp/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ryoshu/Icons/NCorp/Skill2.webp",
+  "to": "IDs/Ryoshu/ncorp/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ryoshu/Icons/NCorp/Skill3.webp",
+  "to": "IDs/Ryoshu/ncorp/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ryoshu/Icons/Noir/Defense.webp",
+  "to": "IDs/Ryoshu/noir/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ryoshu/Icons/Noir/Skill1.webp",
+  "to": "IDs/Ryoshu/noir/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ryoshu/Icons/Noir/Skill2.webp",
+  "to": "IDs/Ryoshu/noir/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ryoshu/Icons/Noir/Skill3_2.webp",
+  "to": "IDs/Ryoshu/noir/skills/skill3-2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ryoshu/Icons/Noir/Skill3.webp",
+  "to": "IDs/Ryoshu/noir/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ryoshu/Icons/REP/Defense.webp",
+  "to": "IDs/Ryoshu/red/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ryoshu/Icons/REP/Skill1.webp",
+  "to": "IDs/Ryoshu/red/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ryoshu/Icons/REP/Skill2.webp",
+  "to": "IDs/Ryoshu/red/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ryoshu/Icons/REP/Skill3_2.webp",
+  "to": "IDs/Ryoshu/red/skills/skill3-2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ryoshu/Icons/REP/Skill3.webp",
+  "to": "IDs/Ryoshu/red/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ryoshu/Icons/Seven/Defense.webp",
+  "to": "IDs/Ryoshu/sa6/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ryoshu/Icons/Seven/Skill1.webp",
+  "to": "IDs/Ryoshu/sa6/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ryoshu/Icons/Seven/Skill2.webp",
+  "to": "IDs/Ryoshu/sa6/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ryoshu/Icons/Seven/Skill3.webp",
+  "to": "IDs/Ryoshu/sa6/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ryoshu/Icons/WCorp/Defense.webp",
+  "to": "IDs/Ryoshu/wcorp/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ryoshu/Icons/WCorp/Skill1.webp",
+  "to": "IDs/Ryoshu/wcorp/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ryoshu/Icons/WCorp/Skill2.webp",
+  "to": "IDs/Ryoshu/wcorp/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ryoshu/Icons/WCorp/Skill3.webp",
+  "to": "IDs/Ryoshu/wcorp/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ryoshu/Icons/Yurodivy/Defense.webp",
+  "to": "IDs/Ryoshu/yurodivy/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ryoshu/Icons/Yurodivy/Skill1.webp",
+  "to": "IDs/Ryoshu/yurodivy/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ryoshu/Icons/Yurodivy/Skill2.webp",
+  "to": "IDs/Ryoshu/yurodivy/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ryoshu/Icons/Yurodivy/Skill3.webp",
+  "to": "IDs/Ryoshu/yurodivy/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ryoshu/Kurokumo_Ryoshu.webp",
+  "to": "IDs/Ryoshu/kurokumo/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ryoshu/LCB_Ryoshu.webp",
+  "to": "IDs/Ryoshu/lcb/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ryoshu/LCCB_Ryoshu.webp",
+  "to": "IDs/Ryoshu/lccb/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ryoshu/LS4_Ryoshu.webp",
+  "to": "IDs/Ryoshu/ls4/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ryoshu/NCorp_Ryoshu.webp",
+  "to": "IDs/Ryoshu/ncorp/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ryoshu/Noir_Ryoshu.webp",
+  "to": "IDs/Ryoshu/noir/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ryoshu/Portraits/Edgar_Ryoshu.jpg",
+  "to": "IDs/Ryoshu/edgar/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ryoshu/Portraits/Faint_Ryoshu.jpg",
+  "to": "IDs/Ryoshu/faint/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ryoshu/Portraits/Heishou_Ryoshu.jpg",
+  "to": "IDs/Ryoshu/heishou/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ryoshu/Portraits/Hongyuan_Ryoshu.jpg",
+  "to": "IDs/Ryoshu/hongyuan/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ryoshu/Portraits/HoS_Ryoshu.jpg",
+  "to": "IDs/Ryoshu/hos/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ryoshu/Portraits/Kurokumo_Ryoshu.jpg",
+  "to": "IDs/Ryoshu/kurokumo/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ryoshu/Portraits/LCB_Ryoshu.jpg",
+  "to": "IDs/Ryoshu/lcb/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ryoshu/Portraits/LCCB_Ryoshu.jpg",
+  "to": "IDs/Ryoshu/lccb/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ryoshu/Portraits/LS4_Ryoshu.jpg",
+  "to": "IDs/Ryoshu/ls4/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ryoshu/Portraits/NCorp_Ryoshu.jpg",
+  "to": "IDs/Ryoshu/ncorp/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ryoshu/Portraits/Noir_Ryoshu.jpg",
+  "to": "IDs/Ryoshu/noir/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ryoshu/Portraits/RB_Ryoshu.jpg",
+  "to": "IDs/Ryoshu/rb/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ryoshu/Portraits/Red_Ryoshu.jpg",
+  "to": "IDs/Ryoshu/red/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ryoshu/Portraits/SA6_Ryoshu.jpg",
+  "to": "IDs/Ryoshu/sa6/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ryoshu/Portraits/WCorp_Ryoshu.jpg",
+  "to": "IDs/Ryoshu/wcorp/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ryoshu/Portraits/Yurodivy_Ryoshu.jpg",
+  "to": "IDs/Ryoshu/yurodivy/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ryoshu/RB_Ryoshu.webp",
+  "to": "IDs/Ryoshu/rb/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ryoshu/Red_Ryoshu.webp",
+  "to": "IDs/Ryoshu/red/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ryoshu/SA6_Ryoshu.webp",
+  "to": "IDs/Ryoshu/sa6/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ryoshu/Voicelines/Butler.ogg",
+  "to": "IDs/Ryoshu/edgar/voice-max.ogg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ryoshu/Voicelines/Chef.wav",
+  "to": "IDs/Ryoshu/rb/voice-max.wav"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ryoshu/Voicelines/FAS.wav",
+  "to": "IDs/Ryoshu/faint/voice-max.wav"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ryoshu/Voicelines/Heishou.wav",
+  "to": "IDs/Ryoshu/heishou/voice-max.wav"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ryoshu/Voicelines/Hongyuan.wav",
+  "to": "IDs/Ryoshu/hongyuan/voice-max.wav"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ryoshu/Voicelines/HoS.wav",
+  "to": "IDs/Ryoshu/hos/voice-max.wav"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ryoshu/Voicelines/Kurokumo.wav",
+  "to": "IDs/Ryoshu/kurokumo/voice-max.wav"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ryoshu/Voicelines/LCB.wav",
+  "to": "IDs/Ryoshu/lcb/voice-max.wav"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ryoshu/Voicelines/LCCB.ogg",
+  "to": "IDs/Ryoshu/lccb/voice-max.ogg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ryoshu/Voicelines/Liu.ogg",
+  "to": "IDs/Ryoshu/ls4/voice-max.ogg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ryoshu/Voicelines/NCorp.wav",
+  "to": "IDs/Ryoshu/ncorp/voice-max.wav"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ryoshu/Voicelines/Noir.wav",
+  "to": "IDs/Ryoshu/noir/voice-max.wav"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ryoshu/Voicelines/REP.ogg",
+  "to": "IDs/Ryoshu/red/voice-max.ogg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ryoshu/Voicelines/Seven.wav",
+  "to": "IDs/Ryoshu/sa6/voice-max.wav"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ryoshu/Voicelines/WCorp.wav",
+  "to": "IDs/Ryoshu/wcorp/voice-max.wav"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ryoshu/Voicelines/Yurodivy.ogg",
+  "to": "IDs/Ryoshu/yurodivy/voice-max.ogg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ryoshu/WCorp_Ryoshu.webp",
+  "to": "IDs/Ryoshu/wcorp/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Ryoshu/Yurodivy_Ryoshu.webp",
+  "to": "IDs/Ryoshu/yurodivy/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Sinclair/BL_Sinclair.webp",
+  "to": "IDs/Sinclair/bl/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Sinclair/Cinq_Sinclair.webp",
+  "to": "IDs/Sinclair/cinq/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Sinclair/Dawn_Sinclair.webp",
+  "to": "IDs/Sinclair/dawn/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Sinclair/Devyat_Sinclair.webp",
+  "to": "IDs/Sinclair/devyat/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Sinclair/Grip_Sinclair.webp",
+  "to": "IDs/Sinclair/grip/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Sinclair/Heishou_Sinclair.webp",
+  "to": "IDs/Sinclair/heishou/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Sinclair/Icons/Blade/Defense.webp",
+  "to": "IDs/Sinclair/bl/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Sinclair/Icons/Blade/Skill1.webp",
+  "to": "IDs/Sinclair/bl/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Sinclair/Icons/Blade/Skill2.webp",
+  "to": "IDs/Sinclair/bl/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Sinclair/Icons/Blade/Skill3.webp",
+  "to": "IDs/Sinclair/bl/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Sinclair/Icons/Cinq/Defense.webp",
+  "to": "IDs/Sinclair/cinq/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Sinclair/Icons/Cinq/Skill1.webp",
+  "to": "IDs/Sinclair/cinq/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Sinclair/Icons/Cinq/Skill2.webp",
+  "to": "IDs/Sinclair/cinq/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Sinclair/Icons/Cinq/Skill3.webp",
+  "to": "IDs/Sinclair/cinq/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Sinclair/Icons/Dawn/Defense.webp",
+  "to": "IDs/Sinclair/dawn/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Sinclair/Icons/Dawn/Defense2.webp",
+  "to": "IDs/Sinclair/dawn/skills/defense-ego.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Sinclair/Icons/Dawn/Skill1_2.webp",
+  "to": "IDs/Sinclair/dawn/skills/skill1-ego.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Sinclair/Icons/Dawn/Skill1.webp",
+  "to": "IDs/Sinclair/dawn/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Sinclair/Icons/Dawn/Skill2_2.webp",
+  "to": "IDs/Sinclair/dawn/skills/skill2-ego.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Sinclair/Icons/Dawn/Skill2.webp",
+  "to": "IDs/Sinclair/dawn/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Sinclair/Icons/Dawn/Skill3_2.webp",
+  "to": "IDs/Sinclair/dawn/skills/skill3-2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Sinclair/Icons/Dawn/Skill3.webp",
+  "to": "IDs/Sinclair/dawn/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Sinclair/Icons/Devyat/Defense.webp",
+  "to": "IDs/Sinclair/devyat/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Sinclair/Icons/Devyat/Defense2.webp",
+  "to": "IDs/Sinclair/devyat/skills/defense2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Sinclair/Icons/Devyat/Skill1.webp",
+  "to": "IDs/Sinclair/devyat/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Sinclair/Icons/Devyat/Skill2.webp",
+  "to": "IDs/Sinclair/devyat/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Sinclair/Icons/Devyat/Skill3.webp",
+  "to": "IDs/Sinclair/devyat/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Sinclair/Icons/Heishou/Defense.webp",
+  "to": "IDs/Sinclair/heishou/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Sinclair/Icons/Heishou/Skill1.webp",
+  "to": "IDs/Sinclair/heishou/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Sinclair/Icons/Heishou/Skill2.webp",
+  "to": "IDs/Sinclair/heishou/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Sinclair/Icons/Heishou/Skill3.webp",
+  "to": "IDs/Sinclair/heishou/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Sinclair/Icons/Jefe/Defense.webp",
+  "to": "IDs/Sinclair/jefe/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Sinclair/Icons/Jefe/Skill1.webp",
+  "to": "IDs/Sinclair/jefe/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Sinclair/Icons/Jefe/Skill2.webp",
+  "to": "IDs/Sinclair/jefe/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Sinclair/Icons/Jefe/Skill3.webp",
+  "to": "IDs/Sinclair/jefe/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Sinclair/Icons/LCB/Defense.webp",
+  "to": "IDs/Sinclair/lcb/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Sinclair/Icons/LCB/Skill1.webp",
+  "to": "IDs/Sinclair/lcb/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Sinclair/Icons/LCB/Skill2.webp",
+  "to": "IDs/Sinclair/lcb/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Sinclair/Icons/LCB/Skill3.webp",
+  "to": "IDs/Sinclair/lcb/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Sinclair/Icons/Middle/Defense.webp",
+  "to": "IDs/Sinclair/middle/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Sinclair/Icons/Middle/Skill1.webp",
+  "to": "IDs/Sinclair/middle/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Sinclair/Icons/Middle/Skill2.webp",
+  "to": "IDs/Sinclair/middle/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Sinclair/Icons/Middle/Skill3.webp",
+  "to": "IDs/Sinclair/middle/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Sinclair/Icons/Molar/Defense.webp",
+  "to": "IDs/Sinclair/molar/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Sinclair/Icons/Molar/Skill1.webp",
+  "to": "IDs/Sinclair/molar/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Sinclair/Icons/Molar/Skill2.webp",
+  "to": "IDs/Sinclair/molar/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Sinclair/Icons/Molar/Skill3.webp",
+  "to": "IDs/Sinclair/molar/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Sinclair/Icons/NCorp/Defense.webp",
+  "to": "IDs/Sinclair/grip/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Sinclair/Icons/NCorp/Skill1.webp",
+  "to": "IDs/Sinclair/grip/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Sinclair/Icons/NCorp/Skill2.webp",
+  "to": "IDs/Sinclair/grip/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Sinclair/Icons/NCorp/Skill3.webp",
+  "to": "IDs/Sinclair/grip/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Sinclair/Icons/Pinky/Defense.webp",
+  "to": "IDs/Sinclair/pinky/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Sinclair/Icons/Pinky/Defense2.webp",
+  "to": "IDs/Sinclair/pinky/skills/defense2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Sinclair/Icons/Pinky/Skill1.webp",
+  "to": "IDs/Sinclair/pinky/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Sinclair/Icons/Pinky/Skill2.webp",
+  "to": "IDs/Sinclair/pinky/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Sinclair/Icons/Pinky/Skill3.webp",
+  "to": "IDs/Sinclair/pinky/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Sinclair/Icons/Red/Defense.webp",
+  "to": "IDs/Sinclair/red/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Sinclair/Icons/Red/Skill1.webp",
+  "to": "IDs/Sinclair/red/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Sinclair/Icons/Red/Skill2.webp",
+  "to": "IDs/Sinclair/red/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Sinclair/Icons/Red/Skill3.webp",
+  "to": "IDs/Sinclair/red/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Sinclair/Icons/Rouge/Defense.webp",
+  "to": "IDs/Sinclair/rouge/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Sinclair/Icons/Rouge/Defense2.webp",
+  "to": "IDs/Sinclair/rouge/skills/defense2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Sinclair/Icons/Rouge/Defense3.webp",
+  "to": "IDs/Sinclair/rouge/skills/defense3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Sinclair/Icons/Rouge/Skill1_2.webp",
+  "to": "IDs/Sinclair/rouge/skills/skill1-2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Sinclair/Icons/Rouge/Skill1_3.webp",
+  "to": "IDs/Sinclair/rouge/skills/skill1-3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Sinclair/Icons/Rouge/Skill1.webp",
+  "to": "IDs/Sinclair/rouge/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Sinclair/Icons/Rouge/Skill2_2.webp",
+  "to": "IDs/Sinclair/rouge/skills/skill2-2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Sinclair/Icons/Rouge/Skill2_3.webp",
+  "to": "IDs/Sinclair/rouge/skills/skill2-3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Sinclair/Icons/Rouge/Skill2.webp",
+  "to": "IDs/Sinclair/rouge/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Sinclair/Icons/Rouge/Skill3_2.webp",
+  "to": "IDs/Sinclair/rouge/skills/skill3-2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Sinclair/Icons/Rouge/Skill3_3.webp",
+  "to": "IDs/Sinclair/rouge/skills/skill3-3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Sinclair/Icons/Rouge/Skill3_4.webp",
+  "to": "IDs/Sinclair/rouge/skills/skill3-4.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Sinclair/Icons/Rouge/Skill3.webp",
+  "to": "IDs/Sinclair/rouge/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Sinclair/Icons/Thumb/Defense.webp",
+  "to": "IDs/Sinclair/thumb/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Sinclair/Icons/Thumb/Skill1.webp",
+  "to": "IDs/Sinclair/thumb/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Sinclair/Icons/Thumb/Skill2.webp",
+  "to": "IDs/Sinclair/thumb/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Sinclair/Icons/Thumb/Skill3.webp",
+  "to": "IDs/Sinclair/thumb/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Sinclair/Icons/Wedge/Defense.webp",
+  "to": "IDs/Sinclair/wedge/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Sinclair/Icons/Wedge/Skill1.webp",
+  "to": "IDs/Sinclair/wedge/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Sinclair/Icons/Wedge/Skill2.webp",
+  "to": "IDs/Sinclair/wedge/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Sinclair/Icons/Wedge/Skill3_2.webp",
+  "to": "IDs/Sinclair/wedge/skills/skill3-2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Sinclair/Icons/Wedge/Skill3.webp",
+  "to": "IDs/Sinclair/wedge/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Sinclair/Icons/ZweiS/Defense.webp",
+  "to": "IDs/Sinclair/zweis/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Sinclair/Icons/ZweiS/Skill1.webp",
+  "to": "IDs/Sinclair/zweis/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Sinclair/Icons/ZweiS/Skill2.webp",
+  "to": "IDs/Sinclair/zweis/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Sinclair/Icons/ZweiS/Skill3.webp",
+  "to": "IDs/Sinclair/zweis/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Sinclair/Icons/ZweiW/Defense.webp",
+  "to": "IDs/Sinclair/zweiw/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Sinclair/Icons/ZweiW/Skill1.webp",
+  "to": "IDs/Sinclair/zweiw/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Sinclair/Icons/ZweiW/Skill2.webp",
+  "to": "IDs/Sinclair/zweiw/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Sinclair/Icons/ZweiW/Skill3.webp",
+  "to": "IDs/Sinclair/zweiw/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Sinclair/Jefe_Sinclair.webp",
+  "to": "IDs/Sinclair/jefe/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Sinclair/LCB_Sinclair.webp",
+  "to": "IDs/Sinclair/lcb/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Sinclair/Middle_Sinclair.webp",
+  "to": "IDs/Sinclair/middle/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Sinclair/Molar_Sinclair.webp",
+  "to": "IDs/Sinclair/molar/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Sinclair/Pinky_Sinclair.webp",
+  "to": "IDs/Sinclair/pinky/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Sinclair/Portraits/BL_Sinclair.jpg",
+  "to": "IDs/Sinclair/bl/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Sinclair/Portraits/Cinq_Sinclair.jpg",
+  "to": "IDs/Sinclair/cinq/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Sinclair/Portraits/Dawn_Sinclair.jpg",
+  "to": "IDs/Sinclair/dawn/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Sinclair/Portraits/Devyat_Sinclair.jpg",
+  "to": "IDs/Sinclair/devyat/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Sinclair/Portraits/Grip_Sinclair.jpg",
+  "to": "IDs/Sinclair/grip/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Sinclair/Portraits/Heishou_Sinclair.jpg",
+  "to": "IDs/Sinclair/heishou/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Sinclair/Portraits/Jefe_Sinclair.jpg",
+  "to": "IDs/Sinclair/jefe/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Sinclair/Portraits/LCB_Sinclair.jpg",
+  "to": "IDs/Sinclair/lcb/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Sinclair/Portraits/Middle_Sinclair.jpg",
+  "to": "IDs/Sinclair/middle/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Sinclair/Portraits/Molar_Sinclair.jpg",
+  "to": "IDs/Sinclair/molar/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Sinclair/Portraits/Pinky_Sinclair.jpg",
+  "to": "IDs/Sinclair/pinky/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Sinclair/Portraits/Red_Sinclair.jpg",
+  "to": "IDs/Sinclair/red/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Sinclair/Portraits/Rouge_Sinclair.jpg",
+  "to": "IDs/Sinclair/rouge/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Sinclair/Portraits/Thumb_Sinclair.jpg",
+  "to": "IDs/Sinclair/thumb/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Sinclair/Portraits/Wedge_Sinclair.jpg",
+  "to": "IDs/Sinclair/wedge/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Sinclair/Portraits/ZweiS_Sinclair.jpg",
+  "to": "IDs/Sinclair/zweis/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Sinclair/Portraits/ZweiW_Sinclair.jpg",
+  "to": "IDs/Sinclair/zweiw/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Sinclair/Red_Sinclair.webp",
+  "to": "IDs/Sinclair/red/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Sinclair/Rouge_Sinclair.webp",
+  "to": "IDs/Sinclair/rouge/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Sinclair/Thumb_Sinclair.webp",
+  "to": "IDs/Sinclair/thumb/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Sinclair/Voicelines/Blade.wav",
+  "to": "IDs/Sinclair/bl/voice-max.wav"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Sinclair/Voicelines/Cinq.ogg",
+  "to": "IDs/Sinclair/cinq/voice-max.ogg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Sinclair/Voicelines/Dawn.wav",
+  "to": "IDs/Sinclair/dawn/voice-max.wav"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Sinclair/Voicelines/Devyat.ogg",
+  "to": "IDs/Sinclair/devyat/voice-max.ogg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Sinclair/Voicelines/Heishou.wav",
+  "to": "IDs/Sinclair/heishou/voice-max.wav"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Sinclair/Voicelines/Jefe.wav",
+  "to": "IDs/Sinclair/jefe/voice-max.wav"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Sinclair/Voicelines/LCB.wav",
+  "to": "IDs/Sinclair/lcb/voice-max.wav"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Sinclair/Voicelines/Middle.ogg",
+  "to": "IDs/Sinclair/middle/voice-max.ogg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Sinclair/Voicelines/Molar.wav",
+  "to": "IDs/Sinclair/molar/voice-max.wav"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Sinclair/Voicelines/NCorp.wav",
+  "to": "IDs/Sinclair/grip/voice-max.wav"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Sinclair/Voicelines/Pinky.wav",
+  "to": "IDs/Sinclair/pinky/voice-max.wav"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Sinclair/Voicelines/Red.wav",
+  "to": "IDs/Sinclair/red/voice-max.wav"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Sinclair/Voicelines/Rouge.wav",
+  "to": "IDs/Sinclair/rouge/voice-max.wav"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Sinclair/Voicelines/Thumb.wav",
+  "to": "IDs/Sinclair/thumb/voice-max.wav"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Sinclair/Voicelines/Wedge.wav",
+  "to": "IDs/Sinclair/wedge/voice-max.wav"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Sinclair/Voicelines/ZweiS.wav",
+  "to": "IDs/Sinclair/zweis/voice-max.wav"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Sinclair/Voicelines/ZweiW.ogg",
+  "to": "IDs/Sinclair/zweiw/voice-max.ogg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Sinclair/Wedge_Sinclair.webp",
+  "to": "IDs/Sinclair/wedge/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Sinclair/ZweiS_Sinclair.webp",
+  "to": "IDs/Sinclair/zweis/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/Sinclair/ZweiW_Sinclair.webp",
+  "to": "IDs/Sinclair/zweiw/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/YiSang/BL_YiSang.webp",
+  "to": "IDs/YiSang/bl/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/YiSang/DS4_YiSang.webp",
+  "to": "IDs/YiSang/ds4/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/YiSang/Fell_YiSang.webp",
+  "to": "IDs/YiSang/fell/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/YiSang/Heishou_YiSang.webp",
+  "to": "IDs/YiSang/heishou/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/YiSang/Icons/Blade/Counter.webp",
+  "to": "IDs/YiSang/bl/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/YiSang/Icons/Blade/Flank.webp",
+  "to": "IDs/YiSang/bl/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/YiSang/Icons/Blade/Heel.webp",
+  "to": "IDs/YiSang/bl/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/YiSang/Icons/Blade/Striker.webp",
+  "to": "IDs/YiSang/bl/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/YiSang/Icons/Dieci/Expend.webp",
+  "to": "IDs/YiSang/ds4/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/YiSang/Icons/Dieci/Fixated.webp",
+  "to": "IDs/YiSang/ds4/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/YiSang/Icons/Dieci/Grace.webp",
+  "to": "IDs/YiSang/ds4/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/YiSang/Icons/Dieci/Seal.webp",
+  "to": "IDs/YiSang/ds4/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/YiSang/Icons/Effloresced/Defense.webp",
+  "to": "IDs/YiSang/spicebush/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/YiSang/Icons/Effloresced/Skill1.webp",
+  "to": "IDs/YiSang/spicebush/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/YiSang/Icons/Effloresced/Skill2.webp",
+  "to": "IDs/YiSang/spicebush/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/YiSang/Icons/Effloresced/Skill3.webp",
+  "to": "IDs/YiSang/spicebush/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/YiSang/Icons/Heishou/Defense.webp",
+  "to": "IDs/YiSang/heishou/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/YiSang/Icons/Heishou/Skill1.webp",
+  "to": "IDs/YiSang/heishou/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/YiSang/Icons/Heishou/Skill2.webp",
+  "to": "IDs/YiSang/heishou/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/YiSang/Icons/Heishou/Skill3_2.webp",
+  "to": "IDs/YiSang/heishou/skills/skill3-2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/YiSang/Icons/Heishou/Skill3.webp",
+  "to": "IDs/YiSang/heishou/skills/skill3-1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/YiSang/Icons/Index/Defense.webp",
+  "to": "IDs/YiSang/index/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/YiSang/Icons/Index/Skill1.webp",
+  "to": "IDs/YiSang/index/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/YiSang/Icons/Index/Skill2.webp",
+  "to": "IDs/YiSang/index/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/YiSang/Icons/Index/Skill3_2.webp",
+  "to": "IDs/YiSang/index/skills/skill3-2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/YiSang/Icons/Index/Skill3.webp",
+  "to": "IDs/YiSang/index/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/YiSang/Icons/LCB/Deflect.webp",
+  "to": "IDs/YiSang/lcb/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/YiSang/Icons/LCB/Endstop.webp",
+  "to": "IDs/YiSang/lcb/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/YiSang/Icons/LCB/Enjamb.webp",
+  "to": "IDs/YiSang/lcb/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/YiSang/Icons/LCB/Guard.webp",
+  "to": "IDs/YiSang/lcb/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/YiSang/Icons/LCE/The.webp",
+  "to": "IDs/YiSang/lce/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/YiSang/Icons/LCE/Though.webp",
+  "to": "IDs/YiSang/lce/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/YiSang/Icons/LCE/When.webp",
+  "to": "IDs/YiSang/lce/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/YiSang/Icons/LCE/Yet.webp",
+  "to": "IDs/YiSang/lce/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/YiSang/Icons/Liu/Defense.webp",
+  "to": "IDs/YiSang/ls3/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/YiSang/Icons/Liu/Skill1.webp",
+  "to": "IDs/YiSang/ls3/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/YiSang/Icons/Liu/Skill2.webp",
+  "to": "IDs/YiSang/ls3/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/YiSang/Icons/Liu/Skill3.webp",
+  "to": "IDs/YiSang/ls3/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/YiSang/Icons/Lobo/Defense.webp",
+  "to": "IDs/YiSang/solemn/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/YiSang/Icons/Lobo/Skill1.webp",
+  "to": "IDs/YiSang/solemn/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/YiSang/Icons/Lobo/Skill2.webp",
+  "to": "IDs/YiSang/solemn/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/YiSang/Icons/Lobo/Skill3.webp",
+  "to": "IDs/YiSang/solemn/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/YiSang/Icons/Molar/Gamble.webp",
+  "to": "IDs/YiSang/mof/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/YiSang/Icons/Molar/Grinding.webp",
+  "to": "IDs/YiSang/mof/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/YiSang/Icons/Molar/Guard.webp",
+  "to": "IDs/YiSang/mof/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/YiSang/Icons/Molar/StayCalm.webp",
+  "to": "IDs/YiSang/mof/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/YiSang/Icons/NCorp/Defense.webp",
+  "to": "IDs/YiSang/fell/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/YiSang/Icons/NCorp/Skill1.webp",
+  "to": "IDs/YiSang/fell/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/YiSang/Icons/NCorp/Skill2.webp",
+  "to": "IDs/YiSang/fell/skills/skill2.webp"
+ },
+ {
+  "op": "copy",
+  "from": "IDs/YiSang/Icons/NCorp/Skill3.webp",
+  "to": "IDs/YiSang/fell/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/YiSang/Icons/NCorp/Skill3.webp",
+  "to": "IDs/Ryoshu/ncorp/skills/skill4.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/YiSang/Icons/Noir/Defense.webp",
+  "to": "IDs/YiSang/noir/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/YiSang/Icons/Noir/Skill1.webp",
+  "to": "IDs/YiSang/noir/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/YiSang/Icons/Noir/Skill2.webp",
+  "to": "IDs/YiSang/noir/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/YiSang/Icons/Noir/Skill3_2.webp",
+  "to": "IDs/YiSang/noir/skills/skill3-2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/YiSang/Icons/Noir/Skill3.webp",
+  "to": "IDs/YiSang/noir/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/YiSang/Icons/Pequod/Ambush.webp",
+  "to": "IDs/YiSang/tpf/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/YiSang/Icons/Pequod/Evade.webp",
+  "to": "IDs/YiSang/tpf/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/YiSang/Icons/Pequod/Impale.webp",
+  "to": "IDs/YiSang/tpf/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/YiSang/Icons/Pequod/Relentless.webp",
+  "to": "IDs/YiSang/tpf/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/YiSang/Icons/Ring/Defense.webp",
+  "to": "IDs/YiSang/ring/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/YiSang/Icons/Ring/Skill1.webp",
+  "to": "IDs/YiSang/ring/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/YiSang/Icons/Ring/Skill2.webp",
+  "to": "IDs/YiSang/ring/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/YiSang/Icons/Ring/Skill3.webp",
+  "to": "IDs/YiSang/ring/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/YiSang/Icons/Seven/Fleche.webp",
+  "to": "IDs/YiSang/sa6/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/YiSang/Icons/Seven/Guard.webp",
+  "to": "IDs/YiSang/sa6/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/YiSang/Icons/Seven/Moulinet.webp",
+  "to": "IDs/YiSang/sa6/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/YiSang/Icons/Seven/Riposte.webp",
+  "to": "IDs/YiSang/sa6/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/YiSang/Icons/WCorp/Defense.webp",
+  "to": "IDs/YiSang/wcorp/skills/defense.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/YiSang/Icons/WCorp/Skill1.webp",
+  "to": "IDs/YiSang/wcorp/skills/skill1.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/YiSang/Icons/WCorp/Skill2.webp",
+  "to": "IDs/YiSang/wcorp/skills/skill2.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/YiSang/Icons/WCorp/Skill3.webp",
+  "to": "IDs/YiSang/wcorp/skills/skill3.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/YiSang/Index_YiSang.webp",
+  "to": "IDs/YiSang/index/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/YiSang/LCB_Yi_Sang.webp",
+  "to": "IDs/YiSang/lcb/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/YiSang/LCE_YiSang.webp",
+  "to": "IDs/YiSang/lce/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/YiSang/LS3_YiSang.webp",
+  "to": "IDs/YiSang/ls3/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/YiSang/MOF_YiSang.webp",
+  "to": "IDs/YiSang/mof/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/YiSang/Noir_YiSang.webp",
+  "to": "IDs/YiSang/noir/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/YiSang/Portraits/BL_YiSang.jpg",
+  "to": "IDs/YiSang/bl/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/YiSang/Portraits/DS4_YiSang.jpg",
+  "to": "IDs/YiSang/ds4/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/YiSang/Portraits/Fell_YiSang.jpg",
+  "to": "IDs/YiSang/fell/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/YiSang/Portraits/Heishou_YiSang.jpg",
+  "to": "IDs/YiSang/heishou/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/YiSang/Portraits/Index_YiSang.jpg",
+  "to": "IDs/YiSang/index/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/YiSang/Portraits/LCB_Yi_Sang.jpg",
+  "to": "IDs/YiSang/lcb/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/YiSang/Portraits/LCE_YiSang.jpg",
+  "to": "IDs/YiSang/lce/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/YiSang/Portraits/LS3_YiSang.jpg",
+  "to": "IDs/YiSang/ls3/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/YiSang/Portraits/MOF_YiSang.jpg",
+  "to": "IDs/YiSang/mof/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/YiSang/Portraits/Noir_YiSang.jpg",
+  "to": "IDs/YiSang/noir/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/YiSang/Portraits/Ring_YiSang.jpg",
+  "to": "IDs/YiSang/ring/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/YiSang/Portraits/SA6_YiSang.jpg",
+  "to": "IDs/YiSang/sa6/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/YiSang/Portraits/Solemn_YiSang.jpg",
+  "to": "IDs/YiSang/solemn/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/YiSang/Portraits/Spicebush_YiSang.jpg",
+  "to": "IDs/YiSang/spicebush/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/YiSang/Portraits/TPF_YiSang.jpg",
+  "to": "IDs/YiSang/tpf/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/YiSang/Portraits/WCorp_YiSang.jpg",
+  "to": "IDs/YiSang/wcorp/portrait-max.jpg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/YiSang/Ring_YiSang.webp",
+  "to": "IDs/YiSang/ring/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/YiSang/SA6_YiSang.webp",
+  "to": "IDs/YiSang/sa6/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/YiSang/Solemn_YiSang.webp",
+  "to": "IDs/YiSang/solemn/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/YiSang/Spicebush_YiSang.webp",
+  "to": "IDs/YiSang/spicebush/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/YiSang/TPF_YiSang.webp",
+  "to": "IDs/YiSang/tpf/art-max.webp"
+ },
+ {
+  "op": "move",
+  "from": "IDs/YiSang/Voicelines/Blade.wav",
+  "to": "IDs/YiSang/bl/voice-max.wav"
+ },
+ {
+  "op": "move",
+  "from": "IDs/YiSang/Voicelines/Dieci_YiSang.ogg",
+  "to": "IDs/YiSang/ds4/voice-max.ogg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/YiSang/Voicelines/Effloresced.wav",
+  "to": "IDs/YiSang/spicebush/voice-max.wav"
+ },
+ {
+  "op": "move",
+  "from": "IDs/YiSang/Voicelines/Heishou.wav",
+  "to": "IDs/YiSang/heishou/voice-max.wav"
+ },
+ {
+  "op": "move",
+  "from": "IDs/YiSang/Voicelines/Index.wav",
+  "to": "IDs/YiSang/index/voice-max.wav"
+ },
+ {
+  "op": "move",
+  "from": "IDs/YiSang/Voicelines/LCB_YiSang.wav",
+  "to": "IDs/YiSang/lcb/voice-max.wav"
+ },
+ {
+  "op": "move",
+  "from": "IDs/YiSang/Voicelines/LCE_YiSang.wav",
+  "to": "IDs/YiSang/lce/voice-max.wav"
+ },
+ {
+  "op": "move",
+  "from": "IDs/YiSang/Voicelines/Liu.ogg",
+  "to": "IDs/YiSang/ls3/voice-max.ogg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/YiSang/Voicelines/Lobotomy.ogg",
+  "to": "IDs/YiSang/solemn/voice-max.ogg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/YiSang/Voicelines/Molar_YiSang.wav",
+  "to": "IDs/YiSang/mof/voice-max.wav"
+ },
+ {
+  "op": "move",
+  "from": "IDs/YiSang/Voicelines/NCorp.wav",
+  "to": "IDs/YiSang/fell/voice-max.wav"
+ },
+ {
+  "op": "move",
+  "from": "IDs/YiSang/Voicelines/Noir.wav",
+  "to": "IDs/YiSang/noir/voice-max.wav"
+ },
+ {
+  "op": "move",
+  "from": "IDs/YiSang/Voicelines/Pequod.ogg",
+  "to": "IDs/YiSang/tpf/voice-max.ogg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/YiSang/Voicelines/Ring.ogg",
+  "to": "IDs/YiSang/ring/voice-max.ogg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/YiSang/Voicelines/Seven.wav",
+  "to": "IDs/YiSang/sa6/voice-max.wav"
+ },
+ {
+  "op": "move",
+  "from": "IDs/YiSang/Voicelines/WCorp.ogg",
+  "to": "IDs/YiSang/wcorp/voice-max.ogg"
+ },
+ {
+  "op": "move",
+  "from": "IDs/YiSang/WCorp_YiSang.webp",
+  "to": "IDs/YiSang/wcorp/art-max.webp"
+ }
+]

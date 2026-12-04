@@ -1,0 +1,198 @@
+[
+  {
+    "slug": "lcb",
+    "name": "LCB Sinner",
+    "rarity": 1,
+    "max": { "quote": "I am Yi Sang. My name is all I have to say.", "voiceExt": "wav" },
+    "skills": [
+      { "slot": "skill1", "name": "Deflect" },
+      { "slot": "skill2", "name": "End-Stop Stab" },
+      { "slot": "skill3", "name": "Enjamb" },
+      { "slot": "defense", "name": "Guard" }
+    ]
+  },
+  {
+    "slug": "ds4",
+    "name": "Dieci Assoc. South Section 4",
+    "rarity": 2,
+    "base": { "quote": "I am Yi Sang. Please remain silent, as you find yourself at the temple of knowledge." },
+    "max": { "quote": "Is that so... Then I must not grow complacent with my studies. I shall persevere." },
+    "skills": [
+      { "slot": "skill1", "name": "Expend Knowledge" },
+      { "slot": "skill2", "name": "Seal Shut" },
+      { "slot": "skill3", "name": "Grace of Knowledge" },
+      { "slot": "defense", "name": "Fixated Study" }
+    ]
+  },
+  {
+    "slug": "lce",
+    "name": "LCE E.G.O::Lantern",
+    "rarity": 2,
+    "max": { "quote": "Ah, may I ask you to continue this pretense that you are yet to spy myy location? The escpaed Abnormality will soon find interest in me and approach... and I shall smite it with a single swing of this hammer.", "voiceExt": "wav" },
+    "skills": [
+      { "slot": "skill1", "name": "Though it must be prefaced that E.G.O gears are standardized equipment," },
+      { "slot": "skill2", "name": "when juxtaposed with E.G.O gear from L Corp., depending on the degree of the attunement to the Abnormality," },
+      { "slot": "skill3", "name": "the idiosyncrasies of the source may be utilized with greater flexibility" },
+      { "slot": "defense", "name": "Yet, the degree to which that attunement and synchronization are achieved may resultantly allow the user to be devoured" }
+    ]
+  },
+  {
+    "slug": "mof",
+    "name": "Molar Office Fixer",
+    "rarity": 2,
+    "max": { "quote": "Hm. This is quite the responsibility. I shall try my best to live up to your expectations.", "voiceExt": "wav" },
+    "skills": [
+      { "slot": "skill1", "name": "Stay Calm" },
+      { "slot": "skill2", "name": "Gamble" },
+      { "slot": "skill3", "name": "Grinding the Molars" },
+      { "slot": "defense", "name": "Guard" }
+    ]
+  },
+  {
+    "slug": "tpf",
+    "name": "The Pequod First Mate",
+    "rarity": 2,
+    "max": { "quote": "Thus I must step up to the occasion, then...! Very well. Wield the harpoon I shall!" },
+    "skills": [
+      { "slot": "skill1", "name": "Impale" },
+      { "slot": "skill2", "name": "Relentless Stabbing" },
+      { "slot": "skill3", "name": "Ambush" },
+      { "slot": "defense", "name": "Evade" }
+    ]
+  },
+  {
+    "slug": "sa6",
+    "name": "Seven Assoc. South Section 6",
+    "rarity": 2,
+    "max": { "quote": "It was as I expected.", "voiceExt": "wav" },
+    "skills": [
+      { "slot": "skill1", "name": "Flèche" },
+      { "slot": "skill2", "name": "Riposte" },
+      { "slot": "skill3", "name": "Moulinet" },
+      { "slot": "defense", "name": "Guard" }
+    ]
+  },
+  {
+    "slug": "bl",
+    "name": "Blade Lineage Salsu",
+    "rarity": 3,
+    "max": { "quote": "I shall stay by your side until my sword breaks.", "voiceExt": "wav" },
+    "skills": [
+      { "slot": "skill1", "name": "Striker's Stance" },
+      { "slot": "skill2", "name": "Heel Turn" },
+      { "slot": "skill3", "name": "Flank Thrust" },
+      { "slot": "defense", "name": "Counter" }
+    ]
+  },
+  {
+    "slug": "spicebush",
+    "name": "Effloresced E.G.O::SpiceBush",
+    "rarity": 3,
+    "max": { "quote": "Now... Behold. These flowers are in full glory. Once all these flowers have been stained red... that shall be when 'I' bloom as well.", "voiceExt": "wav" },
+    "skills": [
+      { "slot": "skill1", "name": "Sprouting Bud" },
+      { "slot": "skill2", "name": "Moment's Floral Breeze" },
+      { "slot": "skill3", "name": "Bloodsteeped Scent" },
+      { "slot": "defense", "name": "Scattering Aroma" }
+    ]
+  },
+  {
+    "slug": "noir",
+    "name": "Haute Couture::Le Noir B3F Drying Room",
+    "rarity": 3,
+    "max": { "quote": "ThriceDescendedSubterraneanTetragon. We are within a square made from the model of a square made as a model; thus, you are subject to oversight and control mine.", "voiceExt": "wav" },
+    "skills": [
+      { "slot": "skill1", "name": "Flaying" },
+      { "slot": "skill2", "name": "Splitting" },
+      { "slot": "skill3", "name": "Leather Tumbling in Brain Fat: Original Sin Style" },
+      { "slot": "skill3-2", "name": "Punishing Burnishing Finishing" },
+      { "slot": "defense", "name": "ControllingOversightForControl" }
+    ]
+  },
+  {
+    "slug": "heishou",
+    "name": "Heishou Pack - Wu Branch Adept Yi Sang",
+    "rarity": 3,
+    "max": { "quote": "Ride, beating of hooves. Rise, grains of sang. Ring, cries of war. Rest, for your flight shall meet a dead end. Thus I felled the rogue rebel as His Majesty has commanded- then, Hongyuan, march on... without fear.", "voiceExt": "wav" },
+    "skills": [
+      { "slot": "skill1", "name": "Cut Down and Trample" },
+      { "slot": "skill2", "name": "Crescent Blade Strike [月刀擊]" },
+      { "slot": "skill3-1", "name": "Calvary's Vanguard Charge" },
+      { "slot": "skill3-2", "name": "Obsidian Stormrider's Crescent Decapitator [黑風馬脚月斬]" },
+      { "slot": "defense", "name": "Preparation Afore the Charge." }
+    ]
+  },
+  {
+    "slug": "index",
+    "name": "The House of Spiders: The Index Nursefather",
+    "rarity": 3,
+    "max": { "quote": "*beep* \"Lance the heart and hang upside-down.\" *beep* \"Peck away with a sword and gnaw.\" *beep* ... There is no cause for you to harbor resentment. Your death... must itself have been ordainged by the Prescript's pleasure.", "voiceExt": "wav" },
+    "skills": [
+      { "slot": "skill1", "name": "Enwrap 330 Times in Long Swaths of Frozen Blood" },
+      { "slot": "skill2", "name": "Revel with Soundless Applause, Impale in Voiceless Sorrow" },
+      { "slot": "skill3", "name": "Raise and Laugh the Blade, Cry the Waterfall Like the Scent of Fallen Leaves" },
+      { "slot": "skill3-2", "name": "Furioso-Replica" },
+      { "slot": "defense", "name": "By Unpredictable Whim" }
+    ]
+  },
+  {
+    "slug": "ls3",
+    "name": "Liu Assoc. South Section 3",
+    "rarity": 3,
+    "max": { "quote": "It is unpleasant business to have noise compounded with bustle; I shall bring calm and silence to my presence." },
+    "skills": [
+      { "slot": "skill1", "name": "Flame Hew" },
+      { "slot": "skill2", "name": "Frontal Assault" },
+      { "slot": "skill3", "name": "Flow of the Sword" },
+      { "slot": "defense", "name": "Flame Counter" }
+    ]
+  },
+  {
+    "slug": "solemn",
+    "name": "Lobotomy E.G.O::Solemn Lament",
+    "rarity": 3,
+    "max": { "quote": "It is a heavy gift that I shoulder; a twain of wayward souls in each of my palms, fingers held ever-closer. Where lies out destination now?" },
+    "skills": [
+      { "slot": "skill1", "name": "Celebration for the Departed" },
+      { "slot": "skill2", "name": "Solemn Lament for the Living" },
+      { "slot": "skill3", "name": "Goodbye Now, a Sorrow in You" },
+      { "slot": "defense", "name": "FromTheCoffinAButterflyTakesFlight" }
+    ]
+  },
+  {
+    "slug": "fell",
+    "name": "N Corp. E.G.O::Fell Bullet",
+    "rarity": 3,
+    "max": { "quote": "Are we to embark on a mission? How many shall accompany us? Mm. I ask, for I must count my bullets ere it begins.", "voiceExt": "wav" },
+    "skills": [
+      { "slot": "skill1", "name": "See Through Defenses" },
+      { "slot": "skill2", "name": "Punch Through" },
+      { "slot": "skill3", "name": "Target Readjustment Fire" },
+      { "slot": "defense", "name": "Front Line Support" }
+    ]
+  },
+  {
+    "slug": "ring",
+    "name": "The Ring Pointillist Student",
+    "rarity": 3,
+    "max": { "quote": "Aha, you wished to watch as I evaluated them? Come hither; allow me to guide you to those that are worth viewing." },
+    "skills": [
+      { "slot": "skill1", "name": "Paint Over" },
+      { "slot": "skill2", "name": "Sanguine Pointillism" },
+      { "slot": "skill3", "name": "Hematic Coloring" },
+      { "slot": "defense", "name": "Beat the Brush" }
+    ]
+  },
+  {
+    "slug": "wcorp",
+    "name": "W Corp. L3 Cleanup Agent",
+    "rarity": 3,
+    "max": { "quote": "You insinuate that I am rather capable? ... Very well. ...I would appreciate it if you would take note of my teaching abilities also." },
+    "skills": [
+      { "slot": "skill1", "name": "Dimensional Slit" },
+      { "slot": "skill2", "name": "Energy Cycle" },
+      { "slot": "skill3", "name": "Dimensional Rift" },
+      { "slot": "defense", "name": "Hollow Dimension" }
+    ]
+  }
+]

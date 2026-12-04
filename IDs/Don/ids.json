@@ -1,0 +1,208 @@
+[
+  {
+    "slug": "lcb",
+    "name": "LCB Sinner",
+    "rarity": 1,
+    "max": { "quote": "Hath my time come? I am Don Quixote!", "voiceExt": "wav" },
+    "skills": [
+      { "slot": "skill1", "name": "Joust" },
+      { "slot": "skill2", "name": "Galloping Tilt" },
+      { "slot": "skill3", "name": "For Justice!" },
+      { "slot": "defense", "name": "Evade" }
+    ]
+  },
+  {
+    "slug": "bl",
+    "name": "Blade Lineage Salsu",
+    "rarity": 2,
+    "max": { "quote": "Ah, 'twas naught but the noise outside. Wouldst thou mind if I should go on a little stroll to investigate?" },
+    "skills": [
+      { "slot": "skill1", "name": "Draw of the Sword" },
+      { "slot": "skill2", "name": "Blade Arc" },
+      { "slot": "skill3", "name": "Fare Thee Well!" },
+      { "slot": "defense", "name": "Evade" }
+    ]
+  },
+  {
+    "slug": "lantern",
+    "name": "Lobotomy E.G.O::Lantern",
+    "rarity": 2,
+    "max": { "quote": "I cannot contain my joy Manager Esquire!!! Prithee, bring forth more villains for me to thrash!" },
+    "skills": [
+      { "slot": "skill1", "name": "I Shall Nibble Thee!" },
+      { "slot": "skill2", "name": "Flashing Lure" },
+      { "slot": "skill3", "name": "Whirlwind Om-Nom-Nom!" },
+      { "slot": "defense", "name": "Chattering Teeth" }
+    ]
+  },
+  {
+    "slug": "ncorp",
+    "name": "N Corp. Mittelhammer",
+    "rarity": 2,
+    "max": { "quote": "Keehee! Ahahahah! Upstanding...! Purging.", "voiceExt": "wav" },
+    "skills": [
+      { "slot": "skill1", "name": "Rightful Purge" },
+      { "slot": "skill2", "name": "Enactment!" },
+      { "slot": "skill3", "name": "Fanatical Judgement" },
+      { "slot": "defense", "name": "Guard" }
+    ]
+  },
+  {
+    "slug": "sa5",
+    "name": "Shi Assoc. South Section 5 Director",
+    "rarity": 2,
+    "max": { "quote": "I.. shall exert greater efforts! Watch me, Manager Esquire!", "voiceExt": "wav" },
+    "skills": [
+      { "slot": "skill1", "name": "Catch Breath" },
+      { "slot": "skill2", "name": "Dual Strike" },
+      { "slot": "skill3", "name": "Overbreathe" },
+      { "slot": "defense", "name": "Evade" }
+    ]
+  },
+  {
+    "slug": "ce3",
+    "name": "Cinq Assoc. East Section 3",
+    "rarity": 3,
+    "max": { "quote": "Oof, apologies to thee. The gentleman there hath requested an 'emergency duel proxy' contract. I shall return in no time!", "voiceExt": "wav" },
+    "skills": [
+      { "slot": "skill1", "name": "Fa Jin" },
+      { "slot": "skill2", "name": "Virescent Flame Palm" },
+      { "slot": "skill3", "name": "Prithee, let this be an enlightening bout" },
+      { "slot": "defense", "name": "Thou'rt in dire need of a lesson in table manners!" }
+    ]
+  },
+  {
+    "slug": "cs5",
+    "name": "Cinq Assoc. South Section 5 Director",
+    "rarity": 3,
+    "max": { "quote": "Aha! To be recognized is to be bestowed with honor! I thank thee!", "voiceExt": "wav" },
+    "skills": [
+      { "slot": "skill1", "name": "Remise" },
+      { "slot": "skill2", "name": "Flèche" },
+      { "slot": "skill3", "name": "Salut!" },
+      { "slot": "defense", "name": "Défensive" }
+    ]
+  },
+  {
+    "slug": "noir",
+    "name": "Haute Couture::Le Noir Brand Manager",
+    "rarity": 3,
+    "max": { "quote": "The prophecy shall have its due—the dream of the Rouges will be consumed by stains of evil. I angle these nails mine upon thy dream of avarice and gluttony... and bring this hammer down with all my might.", "voiceExt": "wav" },
+    "skills": [
+      { "slot": "skill1", "name": "Cometh the Nail" },
+      { "slot": "skill1-2", "name": "Judgment!" },
+      { "slot": "skill2", "name": "Summoneth the Nail" },
+      { "slot": "skill3", "name": "I Sever Thine Advent!" },
+      { "slot": "skill3-2", "name": "With Each Smite, I Sever Thine Advent!" },
+      { "slot": "defense", "name": "Witness Ye in Silence" }
+    ]
+  },
+  {
+    "slug": "heishou",
+    "name": "Heishou Pack - Wei Branch",
+    "rarity": 3,
+    "max": { "quote": "Turn back not, I say! There, forward ye charge! The pack of sheep shall break and shatter all that standeth before ye!", "voiceExt": "wav" },
+    "skills": [
+      { "slot": "skill1", "name": "Breakthrough" },
+      { "slot": "skill2", "name": "Seize the Momentum, Shatter the Wall" },
+      { "slot": "skill3", "name": "Crushing Horns [破碎角]" },
+      { "slot": "defense", "name": "I shall crush all that standeth in our way!" }
+    ]
+  },
+  {
+    "slug": "index",
+    "name": "The Index Proxy - Effloresced E.G.O::Procuration",
+    "rarity": 3,
+    "max": { "quote": "Th-they who wander hither without a spiral in their hearts… shall risk the dire displeasure of my master. Yea, nor would the Great Magicked Beeper, nor Rocinante, shall take kindly to such souls. Wouldst thou not agree?", "voiceExt": "wav" },
+    "skills": [
+      { "slot": "skill1", "name": "Skull Crushing" },
+      { "slot": "skill1-2", "name": "Let These Hands be the Proxy with Which..." },
+      { "slot": "skill2", "name": "B-be Thee Silent" },
+      { "slot": "skill2-2", "name": "Procuration: Engrave" },
+      { "slot": "skill3", "name": "T-the Prescript Must be Fulfilled Anon..." },
+      { "slot": "skill3-2", "name": "Procuration: Annihilate" },
+      { "slot": "defense", "name": "Prescript-granted, Prescript-woven Fabric" },
+      { "slot": "defense2", "name": "Compulsory Unlock" }
+    ]
+  },
+  {
+    "slug": "love",
+    "name": "Lobotomy E.G.O::In the Name of Love and Hate",
+    "rarity": 3,
+    "max": { "quote": "Hark, one and all! Cease thy panicking, for I am here! Cast upon me any task thou seest fit: Abnormality containment breach suppression, containment unit management, insane employee suppression, anything shall do! Prithee, do summon me, as I shall doubtless be of assistance!", "voiceExt": "wav" },
+    "skills": [
+      { "slot": "skill1", "name": "By Manager Esquire's Orders, I Am Here!" },
+      { "slot": "skill1-2", "name": "Where are... the villains...?" },
+      { "slot": "skill2", "name": "With Love! Hyah!" },
+      { "slot": "skill2-2", "name": "Get out of my head..." },
+      { "slot": "skill3", "name": "Aracana Beats!! / Minor Arcana Slave!!!" },
+      { "slot": "skill3-2", "name": "Reversed Beats / Reversed Arcana Slave" },
+      { "slot": "defense", "name": "Rapid Chant" }
+    ]
+  },
+  {
+    "slug": "manager",
+    "name": "The Manager of La Manchaland",
+    "rarity": 3,
+    "max": { "quote": "Was it sweet, your hollow, juvenile dream? It is about time you awakened from it. Take responsibility for those you had once abandoned in the hands of others. Resent us, O Father. For we shall resent you in return." },
+    "skills": [
+      { "slot": "skill1", "name": "Enough is Enough" },
+      { "slot": "skill1-2", "name": "Variant Sancho Hardblood Arts 6 - Whip" },
+      { "slot": "skill2", "name": "Let All Blossom Free" },
+      { "slot": "skill2-2", "name": "Variant Sancho Hardblood Arts 8 - Split Apart" },
+      { "slot": "skill3", "name": "I Shall Impale" },
+      { "slot": "skill3-2", "name": "Ascendant Sancho Hardblood Arts - La Sangre" },
+      { "slot": "defense", "name": "Laughters Shall Subside" },
+      { "slot": "defense2", "name": "Variant Sancho Hardblood Arts 15 - Buildup to the Finale" }
+    ]
+  },
+  {
+    "slug": "middle",
+    "name": "The Middle Little Sister",
+    "rarity": 3,
+    "max": { "quote": "I have been tasked by the Big Brother himself to carry out this quest for the Book of Vengeance! Haha, heigh-ho! I must live up to his expectations!" },
+    "skills": [
+      { "slot": "skill1", "name": "Checking the Book" },
+      { "slot": "skill2", "name": "Proof of Loyalty" },
+      { "slot": "skill3", "name": "A Just Vengeance" },
+      { "slot": "defense", "name": "Multifold Retribution" }
+    ]
+  },
+  {
+    "slug": "tcorp",
+    "name": "T Corp. Class 3 Collection Staff",
+    "rarity": 3,
+    "max": { "quote": "Commencing Time Collections. Watch thy distance, lest thine own time be siphoned." },
+    "skills": [
+      { "slot": "skill1", "name": "Let Us Prepare to Collect" },
+      { "slot": "skill2", "name": "T Corp. Accelerated Amputator" },
+      { "slot": "skill3", "name": "I Command Thee, Halt!" },
+      { "slot": "defense", "name": "I Shall Summon the Time" }
+    ]
+  },
+  {
+    "slug": "wcorp",
+    "name": "W Corp.L3 Cleanup Agent",
+    "rarity": 3,
+    "max": { "quote": "Will I finally be given an important task?!", "voiceExt": "wav" },
+    "skills": [
+      { "slot": "skill1", "name": "Rip" },
+      { "slot": "skill2", "name": "Leap" },
+      { "slot": "skill3", "name": "Rip Space" },
+      { "slot": "defense", "name": "Evade" }
+    ]
+  },
+  {
+    "slug": "wedge",
+    "name": "Wedge Office Fixer",
+    "rarity": 3,
+    "max": { "quote": "Hey, don't glare at us now. We just poked you to make sure. Heh heh, I had heard that thou wert supposed to be \"nice\"—I expect naught else but the maximum generosity from thee!", "voiceExt": "wav" },
+    "skills": [
+      { "slot": "skill1", "name": "Collision" },
+      { "slot": "skill2", "name": "Gap Strike" },
+      { "slot": "skill3", "name": "Speared Sweep" },
+      { "slot": "skill3-2", "name": "My Spear Shall Puncture Thee True!" },
+      { "slot": "defense", "name": "Catch Breath" }
+    ]
+  }
+]

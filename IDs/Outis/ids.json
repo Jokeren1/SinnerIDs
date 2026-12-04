@@ -1,0 +1,214 @@
+[
+  {
+    "slug": "lcb",
+    "name": "LCB Sinner",
+    "rarity": 2,
+    "max": { "quote": "My name is Outis. I hope you'll remember it well.", "voiceExt": "wav" },
+    "skills": [
+      { "slot": "skill1", "name": "Pulled Blade" },
+      { "slot": "skill2", "name": "Backslash" },
+      { "slot": "skill3", "name": "Piercing Thrust" },
+      { "slot": "defense", "name": "Evade" }
+    ]
+  },
+  {
+    "slug": "bl",
+    "name": "Blade Lineage Salsu",
+    "rarity": 2,
+    "max": { "quote": "If you so wish... I shall serve you.", "voiceExt": "wav" },
+    "skills": [
+      { "slot": "skill1", "name": "Draw of the Sword" },
+      { "slot": "skill2", "name": "Acupuncture" },
+      { "slot": "skill3", "name": "Decisive Dive" },
+      { "slot": "defense", "name": "Evade" }
+    ]
+  },
+  {
+    "slug": "cinq",
+    "name": "Cinq Assoc. South Section 4",
+    "rarity": 2,
+    "max": { "quote": "Yes, it is an honor to be acknowledged by you. I will not disappoint." },
+    "skills": [
+      { "slot": "skill1", "name": "Marche" },
+      { "slot": "skill2", "name": "Punition" },
+      { "slot": "skill3", "name": "Balestra Fente" },
+      { "slot": "defense", "name": "Retraite" }
+    ]
+  },
+  {
+    "slug": "gcorp",
+    "name": "G Corp. Head Manager",
+    "rarity": 2,
+    "max": { "quote": "Salutations. I shall do my utmost to serve.", "voiceExt": "wav" },
+    "skills": [
+      { "slot": "skill1", "name": "Order" },
+      { "slot": "skill2", "name": "Onslaught Command" },
+      { "slot": "skill3", "name": "Focus" },
+      { "slot": "defense", "name": "Guard" }
+    ]
+  },
+  {
+    "slug": "ring",
+    "name": "The Ring Pointillist Student",
+    "rarity": 2,
+    "max": { "quote": "Do you understand the allure of contours of light and shadow? The beauty born from countless collections of dots? No? Then allow me to enlighten you." },
+    "skills": [
+      { "slot": "skill1", "name": "Dotting" },
+      { "slot": "skill2", "name": "Sanguine Painting" },
+      { "slot": "skill3", "name": "Artwork Inspection" },
+      { "slot": "defense", "name": "Guard" }
+    ]
+  },
+  {
+    "slug": "barber",
+    "name": "The Barber of La Manchaland",
+    "rarity": 3,
+    "max": { "quote": "How are the preparations for the Parade going? Costumes? Stage prop? Haah… you lazy bums. I will take over the final review of the preparations!" },
+    "skills": [
+      { "slot": "skill1", "name": "Sewing" },
+      { "slot": "skill2", "name": "Scission" },
+      { "slot": "skill3", "name": "Ill Make You a New Dress!" },
+      { "slot": "defense", "name": "Quite Discourteous!" }
+    ]
+  },
+  {
+    "slug": "heishou",
+    "name": "Heishou Pack - Mao Branch",
+    "rarity": 3,
+    "max": { "quote": "Your foe has been eliminated. To where must I hop next?", "voiceExt": "wav" },
+    "skills": [
+      { "slot": "skill1", "name": "Blinkstep" },
+      { "slot": "skill2", "name": "Perforating Kill" },
+      { "slot": "skill3", "name": "Cursewrit Butcherblade" },
+      { "slot": "defense", "name": "Partial Heishou Mutation" }
+    ]
+  },
+  {
+    "slug": "middle",
+    "name": "The House of Spiders: The Middle Nursefather",
+    "rarity": 3,
+    "max": { "quote": "... Good girl!", "voiceExt": "wav" },
+    "skills": [
+      { "slot": "skill1", "name": "Stomping" },
+      { "slot": "skill1_2", "name": "Stomping" },
+      { "slot": "skill1_3", "name": "Stomping" },
+      { "slot": "skill1-2", "name": "I'll Gut You Like a Fish" },
+      { "slot": "skill2", "name": "Don't Let Somethin' Like This Break You" },
+      { "slot": "skill2_2", "name": "Don't Let Somethin' Like This Break You" },
+      { "slot": "skill2_3", "name": "Don't Let Somethin' Like This Break You" },
+      { "slot": "skill2-2", "name": "Gut Stab [Lævateinn]" },
+      { "slot": "skill3", "name": "Stamp of Vengeance" },
+      { "slot": "skill3_2", "name": "Stamp of Vengeance" },
+      { "slot": "skill3_3", "name": "Stamp of Vengeance" },
+      { "slot": "skill3-2", "name": "Complete and Total Extermination [Lævateinn]" },
+      { "slot": "skill3-3", "name": "Time to Unpack!" },
+      { "slot": "skill3-3_2", "name": "Time to Unpack!" },
+      { "slot": "skill3-3_3", "name": "Time to Unpack!" },
+      { "slot": "skill3-4", "name": "Good Girl. Your Sacrifice for the Family Won't Be Forgotten." },
+      { "slot": "defense", "name": "Rule Violation" },
+      { "slot": "defense_2", "name": "Rule Violation" },
+      { "slot": "defense_3", "name": "Rule Violation" },
+      { "slot": "defense_4", "name": "Rule Violation" }
+    ]
+  },
+  {
+    "slug": "lca",
+    "name": "LCA Udjat Vanguard Team 3 Leader",
+    "rarity": 3,
+    "max": { "quote": "Udjat Khamsa, Sitta, maneuver to our left with me. Udjat Talata, Ashara, circumnavigate the building to its back entrance. Remaining units, hold this position. Maintain pressure at will on the target.", "voiceExt": "wav" },
+    "skills": [
+      { "slot": "skill1", "name": "Khopesh Swordplay" },
+      { "slot": "skill2", "name": "Mirage Incision" },
+      { "slot": "skill3", "name": "The Vanguard will See it Done" },
+      { "slot": "defense", "name": "Composure" }
+    ]
+  },
+  {
+    "slug": "magic",
+    "name": "Lobotomy E.G.O::Magic Bullet",
+    "rarity": 3,
+    "max": { "quote": "I remember the day when it offered me the contract.", "voiceExt": "wav" },
+    "skills": [
+      { "slot": "skill1", "name": "Ignition" },
+      { "slot": "skill2", "name": "Detonate Magic Bullet" },
+      { "slot": "skill3", "name": "Magic Bullet Fire" },
+      { "slot": "defense", "name": "The Price of a Bullet" }
+    ]
+  },
+  {
+    "slug": "molar",
+    "name": "Molar Office Fixer",
+    "rarity": 3,
+    "max": { "quote": "Do I really need to get involved in this...? But since you're asking nicely, sure.", "voiceExt": "wav" },
+    "skills": [
+      { "slot": "skill1", "name": "Wait Up!" },
+      { "slot": "skill2", "name": "Slice" },
+      { "slot": "skill3", "name": "Daring Decision" },
+      { "slot": "defense", "name": "Hangover Cure" }
+    ]
+  },
+  {
+    "slug": "seven",
+    "name": "Seven Assoc. South Section 6 Director",
+    "rarity": 3,
+    "max": { "quote": "This means more fieldwork for me, doesn't it... Well, fine. I won't turn down additional experience.", "voiceExt": "wav" },
+    "skills": [
+      { "slot": "skill1", "name": "Predictive Analysis" },
+      { "slot": "skill2", "name": "Field Command" },
+      { "slot": "skill3", "name": "Exploit the Gap" },
+      { "slot": "defense", "name": "I'll Take the Lead" }
+    ]
+  },
+  {
+    "slug": "tcorp",
+    "name": "T Corp. Class 3 VDCU Staff",
+    "rarity": 3,
+    "max": { "quote": "You made me drop my hat… impressive. T-3 Repossessor Model - Mace, engage max activation.", "voiceExt": "wav" },
+    "skills": [
+      { "slot": "skill1", "name": "Prepare to Collect" },
+      { "slot": "skill2", "name": "T Corp. Microcavity Module" },
+      { "slot": "skill3", "name": "T-3 Collector Mace Max Activation" },
+      { "slot": "defense", "name": "Borrowed Time - Microcavity" }
+    ]
+  },
+  {
+    "slug": "wcorp",
+    "name": "W Corp. L3 Cleanup Captain",
+    "rarity": 3,
+    "max": { "quote": "The homeward journey is…! Agh… it's still tumultuous." },
+    "skills": [
+      { "slot": "skill1", "name": "Ripple" },
+      { "slot": "skill2", "name": "Charged Leap" },
+      { "slot": "skill3", "name": "Rip Dimension" },
+      { "slot": "defense", "name": "Deploy Plasma" }
+    ]
+  },
+  {
+    "slug": "wedge",
+    "name": "Wedge Office Rep",
+    "rarity": 3,
+    "max": { "quote": "Rather generous with your intel, aren't you? An unwise habit when facing a hunter of the City. There are no more possible scenarios left to calculate—just a swift, sure thrust to stab you through.", "voiceExt": "wav" },
+    "skills": [
+      { "slot": "skill1", "name": "High-speed Stabbing" },
+      { "slot": "skill2", "name": "Sparking Spear" },
+      { "slot": "skill3", "name": "Transpierce" },
+      { "slot": "skill3-2", "name": "Assume Wedge Formation" },
+      { "slot": "skill3-3", "name": "… All units, engage for collision." },
+      { "slot": "skill3-4", "name": "The Wedge in the Wake of Dawnbreak" },
+      { "slot": "defense", "name": "Catch breath" },
+      { "slot": "defense2", "name": "Step Aside." }
+    ]
+  },
+  {
+    "slug": "butler",
+    "name": "Wuthering Heights Chief Butler",
+    "rarity": 3,
+    "max": { "quote": "Ah, a gift from the Mistress of the manor. I most graciously accept her offering.", "voiceExt": "wav" },
+    "skills": [
+      { "slot": "skill1", "name": "Knocking" },
+      { "slot": "skill2", "name": "Dusting" },
+      { "slot": "skill3", "name": "As Mistress Commands" },
+      { "slot": "defense", "name": "Insolent Fool…!" }
+    ]
+  }
+]

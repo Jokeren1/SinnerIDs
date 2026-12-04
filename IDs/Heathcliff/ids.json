@@ -1,0 +1,214 @@
+[
+  {
+    "slug": "lcb",
+    "name": "LCB Sinner",
+    "rarity": 1,
+    "max": { "quote": "Name's Heathcliff. Clobbering people is my specialty. 'Course, only when I fancy it.", "voiceExt": "wav" },
+    "skills": [
+      { "slot": "skill1", "name": "Bat Bash" },
+      { "slot": "skill2", "name": "Smackdown" },
+      { "slot": "skill3", "name": "Upheaval" },
+      { "slot": "defense", "name": "Counter" }
+    ]
+  },
+  {
+    "slug": "multicrack",
+    "name": "MultiCrack Office Fixer",
+    "rarity": 2,
+    "max": { "quote": "Oi, hey… This one's dead! Really, did you seriously kick the bucket from getting a few holes punctured on your torso?" },
+    "skills": [
+      { "slot": "skill1", "name": "40S-2 Activation" },
+      { "slot": "skill2", "name": "Photoelectric Mark" },
+      { "slot": "skill3", "name": "Photoelectric Harpoon" },
+      { "slot": "defense", "name": "Charge" }
+    ]
+  },
+  {
+    "slug": "ncorp",
+    "name": "N Corp. Kleinhammer",
+    "rarity": 2,
+    "max": { "quote": "Me…? No, don’t think I deserve to get all this… Not like I can refuse if you mean it.", "voiceExt": "wav" },
+    "skills": [
+      { "slot": "skill1", "name": "Gawky Nailing" },
+      { "slot": "skill2", "name": "Puri...fy!" },
+      { "slot": "skill3", "name": "Infirm Retribution" },
+      { "slot": "defense", "name": "Guard" }
+    ]
+  },
+  {
+    "slug": "seven",
+    "name": "Seven Assoc. South Section 4",
+    "rarity": 2,
+    "max": { "quote": "Ah. Uh—huh. Hold that thought. I'm starting to connect the dots. ...Ahh, so that's how that happened... Right. We'll chat later. Uh—huh, cheers.", "voiceExt": "wav" },
+    "skills": [
+      { "slot": "skill1", "name": "Intuition" },
+      { "slot": "skill2", "name": "The Wrap-Up" },
+      { "slot": "skill3", "name": "Forensics" },
+      { "slot": "defense", "name": "Guard" }
+    ]
+  },
+  {
+    "slug": "shi",
+    "name": "Shi Assoc. South Section 5",
+    "rarity": 2,
+    "max": { "quote": "I can keep on butchering 'em 'til you tell me to stop!", "voiceExt": "wav" },
+    "skills": [
+      { "slot": "skill1", "name": "Extreme Edge" },
+      { "slot": "skill2", "name": "Flying Sword" },
+      { "slot": "skill3", "name": "Flashing Strike" },
+      { "slot": "defense", "name": "Counter" }
+    ]
+  },
+  {
+    "slug": "fullstop",
+    "name": "Full-Stop Office Fixer",
+    "rarity": 3,
+    "max": { "quote": "Oh bugger, they saw us! Fall back! I'll return fire…!", "voiceExt": "wav" },
+    "skills": [
+      { "slot": "skill1", "name": "Return Fire" },
+      { "slot": "skill2", "name": "Headshot" },
+      { "slot": "skill3", "name": "Goin' for the Bullseye" },
+      { "slot": "skill3-2", "name": "AL-HV Pulverisation Round" },
+      { "slot": "defense", "name": "Combat Poise" },
+      { "slot": "defense2", "name": "Taking Cover" }
+    ]
+  },
+  {
+    "slug": "rouge",
+    "name": "Haute Couture::Le Rouge King of Needleworks",
+    "rarity": 3,
+    "max": { "quote": "Pick stitch too obvious, you say?! I'll pick-stitch your bum!!!", "voiceExt": "wav" },
+    "skills": [
+      { "slot": "skill1", "name": "Bla Bla Warp Bla, Yap Yap Weft Yap" },
+      { "slot": "skill2", "name": "Stitch! Per! Inch!" },
+      { "slot": "skill3", "name": "Pick stitch too obvious, you say?! I'll pick-stitch your bum!" },
+      { "slot": "skill3-2", "name": "Double stitching past the side seam? Double-needle! Rejected!" },
+      { "slot": "defense", "name": "Gnnnngh..." }
+    ]
+  },
+  {
+    "slug": "heishou",
+    "name": "Heishou Pack - You Branch Adept",
+    "rarity": 3,
+    "max": { "quote": "Learn to appreciate our silence in the morning, yeah? Roosters crow only when the lord holding our leash commands us to.", "voiceExt": "wav" },
+    "skills": [
+      { "slot": "skill1", "name": "Peck 'em" },
+      { "slot": "skill2", "name": "Mutilating Talons" },
+      { "slot": "skill3", "name": "Bloodflame Massacre [血炎亂舞]" },
+      { "slot": "skill3-2", "name": "Rooster's Rampaging Blades Under the Ensanguined Heaven [血天下雞舞亂刀]" },
+      { "slot": "defense", "name": "More Grub for Us" }
+    ]
+  },
+  {
+    "slug": "thumb",
+    "name": "The House of Spiders: The Thumb Apprentice",
+    "rarity": 3,
+    "max": { "quote": "In one-on-one duels, my Palermitan Style has the advantage.", "voiceExt": "wav" },
+    "skills": [
+      { "slot": "skill1", "name": "La Soada di Palermo" },
+      { "slot": "skill2", "name": "Colpi Sottani" },
+      { "slot": "skill3", "name": "Il Cacciatore" },
+      { "slot": "skill3-2", "name": "Sezionatura di Cervo" },
+      { "slot": "defense", "name": "Measuring Blade Reach" },
+      { "slot": "defense2", "name": "I Will Protect." }
+    ]
+  },
+  {
+    "slug": "kurokumo",
+    "name": "Kurokumo Clan Wakashu",
+    "rarity": 3,
+    "max": { "quote": "Hooah…! Anyone else lookin' for a thrashing?" },
+    "skills": [
+      { "slot": "skill1", "name": "Lenticular Rend" },
+      { "slot": "skill2", "name": "Stormcloud" },
+      { "slot": "skill3", "name": "Thundercleave" },
+      { "slot": "defense", "name": "Rules of the Backstreets" }
+    ]
+  },
+  {
+    "slug": "sunshower",
+    "name": "Lobotomy E.G.O::Sunshower",
+    "rarity": 3,
+    "max": { "quote": "Go on and pretend to be nice all you want... I'll stay wary and suspicious of you until all technology is liberated.", "voiceExt": "wav" },
+    "skills": [
+      { "slot": "skill1", "name": "Umbrella Thwack" },
+      { "slot": "skill2", "name": "Puddle Stomp" },
+      { "slot": "skill3", "name": "Spread Out!" },
+      { "slot": "defense", "name": "Warning" }
+    ]
+  },
+  {
+    "slug": "middle",
+    "name": "The Middle Big Brother",
+    "rarity": 3,
+    "max": { "quote": "Memories are important, so remember this before you cough up the last breath you ain't keeping. Name's Heathcliff, a Big Brother of the Middle... the name of the one what's gonna exterminate the whole bloody lot o' you bastards!", "voiceExt": "wav" },
+    "skills": [
+      { "slot": "skill1", "name": "Kicking", "ext": "png" },
+      { "slot": "skill2", "name": "Watch Your Back!", "ext": "png" },
+      { "slot": "skill3", "name": "MY HAIR COUPOOOOOOOOOOONS!!!!", "ext": "png" },
+      { "slot": "skill3-2", "name": "COMPLETE AND TOTAL EXTERMINATION!!", "ext": "png" },
+      { "slot": "defense", "name": "Payback", "ext": "png" }
+    ]
+  },
+  {
+    "slug": "pequod",
+    "name": "The Pequod Harpooneer",
+    "rarity": 3,
+    "max": { "quote": "It is time. Time to kill the Whale. To destroy the Whale-heart. Time to escape." },
+    "skills": [
+      { "slot": "skill1", "name": "Stalk Prey" },
+      { "slot": "skill2", "name": "Snagharpoon" },
+      { "slot": "skill3", "name": "Sever Knot" },
+      { "slot": "defense", "name": "Payback" }
+    ]
+  },
+  {
+    "slug": "rcorp",
+    "name": "R Corp. 4th Pack Rabbit",
+    "rarity": 3,
+    "max": { "quote": "Alright, now that's what I like to see!", "voiceExt": "wav" },
+    "skills": [
+      { "slot": "skill1", "name": "Graze the Grass" },
+      { "slot": "skill2", "name": "Concentrated Fire" },
+      { "slot": "skill3", "name": "Quick Suppression" },
+      { "slot": "defense", "name": "Evade" }
+    ]
+  },
+  {
+    "slug": "wcorp",
+    "name": "W Corp. L4 Cleanup Agent - CCA",
+    "rarity": 3,
+    "max": { "quote": "Back off to the other compartment… This bastard's a stowaway.", "voiceExt": "wav" },
+    "skills": [
+      { "slot": "skill1", "name": "Congestion Cleanup" },
+      { "slot": "skill2", "name": "Boost: Elbow Blade" },
+      { "slot": "skill3", "name": "Rip Space - CCA Overdrive" },
+      { "slot": "defense", "name": "CCA Overcharge" }
+    ]
+  },
+  {
+    "slug": "wild",
+    "name": "Wild Hunt",
+    "rarity": 3,
+    "max": { "quote": "The dawn of the promised banquet, the day of the hunt rises. I can feel it even at the tip of my hair... that the destruction of Wuthering Heights is nigh." },
+    "skills": [
+      { "slot": "skill1", "name": "Beheading" },
+      { "slot": "skill2", "name": "Memorial Procession" },
+      { "slot": "skill3", "name": "Requiem" },
+      { "slot": "skill3-2", "name": "Lament, Mourn, and Despair" },
+      { "slot": "defense", "name": "O Dullahan...!" }
+    ]
+  },
+  {
+    "slug": "oufi",
+    "name": "Öufi Assoc. South Section 3",
+    "rarity": 3,
+    "max": { "quote": "That was your final warning. Now, as obstruction of contract execution has been observed, I am compelled to… beat the shite out of you all!" },
+    "skills": [
+      { "slot": "skill1", "name": "Execution Advised" },
+      { "slot": "skill2", "name": "Final Warning" },
+      { "slot": "skill3", "name": "Execution Sentencing" },
+      { "slot": "defense", "name": "Do Not Obstruct" }
+    ]
+  }
+]

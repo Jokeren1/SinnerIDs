@@ -1,0 +1,204 @@
+[
+  {
+    "slug": "lcb",
+    "name": "LCB Sinner",
+    "rarity": 1,
+    "max": { "quote": "It's Ryōshū. Shūre's nice to meet ya. ...Pft.", "voiceExt": "wav" },
+    "skills": [
+      { "slot": "skill1", "name": "Paint" },
+      { "slot": "skill2", "name": "Splatter" },
+      { "slot": "skill3", "name": "Brushstroke" },
+      { "slot": "defense", "name": "Evade" }
+    ]
+  },
+  {
+    "slug": "yurodivy",
+    "name": "District 20 Yurodivy Ryoshu",
+    "rarity": 2,
+    "max": { "quote": "Hmph, fine—record all you want. Just make sure to get all the blood splatters." },
+    "skills": [
+      { "slot": "skill1", "name": "Got a Screw Loose?" },
+      { "slot": "skill2", "name": "Compression Wind-up Spanner" },
+      { "slot": "skill3", "name": "Percussive Maintenance" },
+      { "slot": "defense", "name": "Guard" }
+    ]
+  },
+  {
+    "slug": "lccb",
+    "name": "LCCB Assistant Manager",
+    "rarity": 2,
+    "max": { "quote": "Acknowledge. This is Ryōshū. Reporting total unit annihilation... Huh. The radio's also dead. Finally... I can let loose." },
+    "skills": [
+      { "slot": "skill1", "name": "Shove" },
+      { "slot": "skill2", "name": "T.N." },
+      { "slot": "skill3", "name": "O.O.F." },
+      { "slot": "defense", "name": "Guard" }
+    ]
+  },
+  {
+    "slug": "ls4",
+    "name": "Liu Assoc. South Section 4",
+    "rarity": 2,
+    "max": { "quote": "Section Director… Thought she was a useless loudmouth, but she taught me this particularly useful skill. Heh, I could use this as a finisher." },
+    "skills": [
+      { "slot": "skill1", "name": "All-out War" },
+      { "slot": "skill2", "name": "Fiery Knifehand" },
+      { "slot": "skill3", "name": "Flame Cleave" },
+      { "slot": "defense", "name": "Guard" }
+    ]
+  },
+  {
+    "slug": "sa6",
+    "name": "Seven Assoc. South Section 6",
+    "rarity": 2,
+    "max": { "quote": "Hmph, I knew you would.", "voiceExt": "wav" },
+    "skills": [
+      { "slot": "skill1", "name": "Slash" },
+      { "slot": "skill2", "name": "Upper Slash" },
+      { "slot": "skill3", "name": "Swash" },
+      { "slot": "defense", "name": "Counter" }
+    ]
+  },
+  {
+    "slug": "hos",
+    "name": "Blade of the House of Spiders",
+    "rarity": 3,
+    "max": { "quote": "I will cut down every one of you across every world... Scrape every last trace of you out of reality... And then, I alone will hold all that has been severed... It's nothing more than a return to a state of Arayashiki.", "voiceExt": "wav" },
+    "skills": [
+      { "slot": "skill1", "name": "Tripleslash [三連]" },
+      { "slot": "skill1-2", "name": "Slay the Heavens - Tiansha [天殺]" },
+      { "slot": "skill2", "name": "Tripleslash - Echoshear [三連 - 殘]" },
+      { "slot": "skill2-2", "name": "Inevitable Termination [必然殺]" },
+      { "slot": "skill3", "name": "Rend Space [空間斬]" },
+      { "slot": "skill3-2", "name": "Rend Space - Echoshear [空間斬 - 殘]" },
+      { "slot": "skill3-3", "name": "Rend Space - String Connection [空間斬 - 緣]" },
+      { "slot": "defense", "name": "Phantom Step [殘像步]" }
+    ]
+  },
+  {
+    "slug": "hongyuan",
+    "name": "Drifting Blade of Hongyuan",
+    "rarity": 3,
+    "max": { "quote": "I drift aimlessly with no lord to serve, yet still they insist on standing in my way… Hah. No doubt Daguanyuan knows it's the body in the grave that guides the tip of my spear.", "voiceExt": "wav" },
+    "skills": [
+      { "slot": "skill1", "name": "Hey, Back Off" },
+      { "slot": "skill2", "name": "Engraved in Flesh and Bone [銘肌鏤骨]" },
+      { "slot": "skill3", "name": "Aiding Strike [加斥我援]" },
+      { "slot": "defense", "name": "Sentinel" }
+    ]
+  },
+  {
+    "slug": "edgar",
+    "name": "Edgar Family Chief Butler",
+    "rarity": 3,
+    "max": { "quote": "Very well. It's about time we put an end to this, Heathcliff. Because you're… my 'housekeeping chore' to take care of." },
+    "skills": [
+      { "slot": "skill1", "name": "Receiving Arts 1: The Hunt" },
+      { "slot": "skill2", "name": "Receiving Arts 7: Capture" },
+      { "slot": "skill3", "name": "Receiving Arts 2: S.Y.N.C." },
+      { "slot": "defense", "name": "Mediocre" }
+    ]
+  },
+  {
+    "slug": "noir",
+    "name": "Haute Couture::Le Noir Footwear",
+    "rarity": 3,
+    "max": { "quote": "Ever tried holding your entire body up on a single leg? If you can't comprehend the nobility behind this gait, then you're bound to trip and fall.", "voiceExt": "wav" },
+    "skills": [
+      { "slot": "skill1", "name": "You, Revolting Thing." },
+      { "slot": "skill2", "name": "Come and Try It On" },
+      { "slot": "skill3", "name": "Triple Stamped Stitching" },
+      { "slot": "skill3-2", "name": "Single Kick - Couture Multiple" },
+      { "slot": "defense", "name": "Tch. Stupid Customer. You're Wrinkling the Merchandise!" }
+    ]
+  },
+  {
+    "slug": "heishou",
+    "name": "Heishou Pack - Mao Branch",
+    "rarity": 3,
+    "max": { "quote": "How does it feel, as the teeth of a beast you once trusted sink deep into your neck? Explain it slowly, and in detail. I won't rush.", "voiceExt": "wav" },
+    "skills": [
+      { "slot": "skill1", "name": "Blinkstep" },
+      { "slot": "skill2", "name": "As Written" },
+      { "slot": "skill3", "name": "I'll guy you with a curse-engraved blade" },
+      { "slot": "defense", "name": "Strider, Unleashed. Heh" }
+    ]
+  },
+  {
+    "slug": "kurokumo",
+    "name": "Kurokumo Clan Wakashu",
+    "rarity": 3,
+    "max": { "quote": "I'll show you the ultimate swordsmanship.", "voiceExt": "wav" },
+    "skills": [
+      { "slot": "skill1", "name": "Focus Strike" },
+      { "slot": "skill2", "name": "Clean Up" },
+      { "slot": "skill3", "name": "Lenticular Swirl" },
+      { "slot": "defense", "name": "Guard" }
+    ]
+  },
+  {
+    "slug": "faint",
+    "name": "Lobotomy E.G.O::Faint Aroma & Solitude",
+    "rarity": 3,
+    "max": { "quote": "If a single bolt won't pierce through it, then emptying the whole cylinder of this six-shooter gets the job done. *puff* See that? That's how you use an E.G.O weapon, amateurs.", "voiceExt": "wav" },
+    "skills": [
+      { "slot": "skill1", "name": "Bang. Bang." },
+      { "slot": "skill1-2", "name": "Stories that Never Cease" },
+      { "slot": "skill2", "name": "Blossoming Fragrance in the Void" },
+      { "slot": "skill3", "name": "Full Bloom" },
+      { "slot": "skill3-2", "name": "Magnificent End" },
+      { "slot": "defense", "name": "A.A.T." }
+    ]
+  },
+  {
+    "slug": "red",
+    "name": "Lobotomy E.G.O::Red Eyes & Penitence",
+    "rarity": 3,
+    "max": { "quote": "Ever seen an E.G.O this well-tamed? This multi-eyed one just feels so natural in my hand." },
+    "skills": [
+      { "slot": "skill1", "name": "Both of You, Shut Up" },
+      { "slot": "skill2", "name": "S.H. / S.F." },
+      { "slot": "skill3", "name": "Skullbuster" },
+      { "slot": "skill3-2", "name": "Serious Skullbuster" },
+      { "slot": "defense", "name": "Mealtime, Bedtime" }
+    ]
+  },
+  {
+    "slug": "ncorp",
+    "name": "N Corp. E.G.O::Contempy, Awe",
+    "rarity": 3,
+    "max": { "quote": "You squalid thing. Without my touch, that abominable form is unable to change, unable to be hidden. So… scatter.", "voiceExt": "wav" },
+    "skills": [
+      { "slot": "skill1", "name": "Contemptuous Thing" },
+      { "slot": "skill2", "name": "Be Awed" },
+      { "slot": "skill3", "name": "Awe, Contempt" },
+      { "slot": "skill3-2", "name": "Cascading Gaze of Awe Underneath Contempt", "icon": "skill3" },
+      { "slot": "skill4", "name": "I Shall Fire / Anytime" },
+      { "slot": "defense", "name": "To Grasp" }
+    ]
+  },
+  {
+    "slug": "rb",
+    "name": "R.B. Chef Cuisine",
+    "rarity": 3,
+    "max": { "quote": "Finally, I'm joining the Eight— This isn't about that? Tsk, not that interested then.", "voiceExt": "wav" },
+    "skills": [
+      { "slot": "skill1", "name": "P.C." },
+      { "slot": "skill2", "name": "I.H." },
+      { "slot": "skill3", "name": "I Can Cook Anything" },
+      { "slot": "defense", "name": "F.I. in Sight" }
+    ]
+  },
+  {
+    "slug": "wcorp",
+    "name": "W Corp. L3 Cleanup Agent",
+    "rarity": 3,
+    "max": { "quote": "Hmph. So you acknowledge my abilities. Then assign me to proper fieldwork, not babysitting.", "voiceExt": "wav" },
+    "skills": [
+      { "slot": "skill1", "name": "E.C." },
+      { "slot": "skill2", "name": "Leap" },
+      { "slot": "skill3", "name": "D.D.E.D.R." },
+      { "slot": "defense", "name": "Charged Evade" }
+    ]
+  }
+]

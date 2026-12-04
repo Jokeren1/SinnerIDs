@@ -1,0 +1,220 @@
+[
+  {
+    "slug": "lcb",
+    "name": "LCB Sinner",
+    "rarity": 1,
+    "max": { "quote": "Hiya~ I'm Rodya. I have a longer name, but that makes things look cold, so just stick with Rodya~", "voiceExt": "wav" },
+    "skills": [
+      { "slot": "skill1", "name": "Strike Down" },
+      { "slot": "skill2", "name": "Axe Combo" },
+      { "slot": "skill3", "name": "Slay" },
+      { "slot": "defense", "name": "Counter" }
+    ]
+  },
+  {
+    "slug": "lccb",
+    "name": "LCCB Assistant Manager",
+    "rarity": 2,
+    "max": { "quote": "A promotion at last? What's on the table? A raise? Transfer to the After Team? ...Neither? Phooey.", "voiceExt": "wav" },
+    "skills": [
+      { "slot": "skill1", "name": "Bludgeon" },
+      { "slot": "skill2", "name": "Thrust" },
+      { "slot": "skill3", "name": "Suppress" },
+      { "slot": "defense", "name": "Guard" }
+    ]
+  },
+  {
+    "slug": "ncorp",
+    "name": "N Corp. Mittelhammer",
+    "rarity": 2,
+    "max": { "quote": "I swear, I swear to you! I will return this favor… Fuhu!", "voiceExt": "wav" },
+    "skills": [
+      { "slot": "skill1", "name": "Devoted Hammering" },
+      { "slot": "skill2", "name": "Zealous Purge" },
+      { "slot": "skill3", "name": "Ironclad Retribution" },
+      { "slot": "defense", "name": "Counter" }
+    ]
+  },
+  {
+    "slug": "tcorp",
+    "name": "T Corp. Class 2 Collection Staff",
+    "rarity": 2,
+    "max": { "quote": "It's pointless to resist. I'll always be one step ahead of you because I'm pulling time from the future." },
+    "skills": [
+      { "slot": "skill1", "name": "Prepare to Collect" },
+      { "slot": "skill2", "name": "T Corp. Martial Suppression" },
+      { "slot": "skill3", "name": "Execute Collections" },
+      { "slot": "defense", "name": "Borrow Time" }
+    ]
+  },
+  {
+    "slug": "zwei",
+    "name": "Zwei Assoc. South Section 5",
+    "rarity": 2,
+    "max": { "quote": "It's good to be recognized~ Hm... Though, I'd prefer better pay for the missions~", "voiceExt": "wav" },
+    "skills": [
+      { "slot": "skill1", "name": "Careful Obstruction" },
+      { "slot": "skill2", "name": "Focused Defense" },
+      { "slot": "skill3", "name": "Subdue Threat" },
+      { "slot": "defense", "name": "Guard" }
+    ]
+  },
+  {
+    "slug": "devyat",
+    "name": "Devyat' Assoc. North Section 3",
+    "rarity": 3,
+    "max": { "quote": "Courier Trunk activation level 1… Alright, let's take care of this before it gets to 3!" },
+    "skills": [
+      { "slot": "skill1", "name": "Courier Trunk - Decay Knife" },
+      { "slot": "skill2", "name": "Courier Trunk - Gadget Reveal" },
+      { "slot": "skill3", "name": "I Trust Ya, Polu!" },
+      { "slot": "defense", "name": "Courier Support & Control Sequence" },
+      { "slot": "defense2", "name": "Just... a Strategic Time Off!" }
+    ]
+  },
+  {
+    "slug": "dieci",
+    "name": "Dieci Assoc. South Section 4",
+    "rarity": 3,
+    "max": { "quote": "How'd it go again? With knowledge as my key... I shall continue to devote myself to the opening of the door.", "voiceExt": "wav" },
+    "skills": [
+      { "slot": "skill1", "name": "Illuminate Thy Vacuity" },
+      { "slot": "skill2", "name": "Weight of Knowledge" },
+      { "slot": "skill3", "name": "Excruciating Study" },
+      { "slot": "defense", "name": "Fixated Study" }
+    ]
+  },
+  {
+    "slug": "haute",
+    "name": "Haute Couture::Alteration Shop",
+    "rarity": 3,
+    "max": { "quote": "Torn or burnt—bring the imperfect to me, and by my fingers they will be made whole. Even the unborn... and those drifting into sleep.", "voiceExt": "wav" },
+    "skills": [
+      { "slot": "skill1", "name": "Retouche" },
+      { "slot": "skill1-2", "name": "Patterning" },
+      { "slot": "skill2", "name": "Pin and Trim Along the Patterns" },
+      { "slot": "skill2-2", "name": "Cutout" },
+      { "slot": "skill3", "name": "Coupez dans le Biais" },
+      { "slot": "defense", "name": "Trimming" }
+    ]
+  },
+  {
+    "slug": "heishou",
+    "name": "Heishou Pack - Si Branch",
+    "rarity": 3,
+    "max": { "quote": "Didya see that? Doubt ya did… A crooked snake whips faster than the speed of sound, you know.", "voiceExt": "wav" },
+    "skills": [
+      { "slot": "skill1", "name": "Serpent Glint" },
+      { "slot": "skill2", "name": "Snake Fang" },
+      { "slot": "skill3", "name": "Serpent's Mortal Flurry" },
+      { "slot": "defense", "name": "Reversal Kick" }
+    ]
+  },
+  {
+    "slug": "thumb",
+    "name": "The House of Spiders: The Thumb Nursefather",
+    "rarity": 3,
+    "max": { "quote": "Haha… Do you even have any idea who you forgot… what you threw away to get this far? From the first day her baby hands held a sword, all the way to the day she brought you here, I… You got any idea how I honed that Ticket of mine, day after day…? Ungrateful little bitch, how dare you forget my Ticket!", "voiceExt": "wav" },
+    "skills": [
+      { "slot": "skill1", "name": "Colpi di Taglio" },
+      { "slot": "skill1-2", "name": "Sezionatura di Coniglio" },
+      { "slot": "skill2", "name": "I'll Gladly Blast a Hole Through Ya" },
+      { "slot": "skill2-2", "name": "Sezionatura di Cervo" },
+      { "slot": "skill3", "name": "Sezionatura di Elefante" },
+      { "slot": "skill3-2", "name": "Disposal" },
+      { "slot": "defense", "name": "Fuck Off!" },
+      { "slot": "defense2", "name": "Precognition" }
+    ]
+  },
+  {
+    "slug": "kurokumo",
+    "name": "Kurokumo Clan Wakashu",
+    "rarity": 3,
+    "max": { "quote": "You aren't gonna make a difference by doing a street dweller like me extra favors. It's not like I'm here to stay... Still, I guess it's nice to get something.", "voiceExt": "wav" },
+    "skills": [
+      { "slot": "skill1", "name": "Sharpened Blade" },
+      { "slot": "skill2", "name": "Scattering Slash" },
+      { "slot": "skill3", "name": "Sky-clearing Cut" },
+      { "slot": "defense", "name": "Counter" }
+    ]
+  },
+  {
+    "slug": "liu",
+    "name": "Liu Assoc. South Section 4 Director",
+    "rarity": 3,
+    "max": { "quote": "Focus on a singular point. A single, determined strike against a sole point could hurt just as much as a spear or a sword. Even if you stab 'em bare-handed." },
+    "skills": [
+      { "slot": "skill1", "name": "Flaming Fists", "ext": "png" },
+      { "slot": "skill2", "name": "Fiery Knifehand-Combust", "ext": "png" },
+      { "slot": "skill3", "name": "Pinpoint Blitz", "ext": "png" },
+      { "slot": "defense", "name": "Counter", "ext": "png" }
+    ]
+  },
+  {
+    "slug": "kod",
+    "name": "Lobotomy E.G.O::The Sword Sharpened with Tears",
+    "rarity": 3,
+    "max": { "quote": "I'm going to fight back with those tears and the constellations we extracted from you. It doesn't matter if I was your chosen one or not—I have to carry out the manager's orders.", "voiceExt": "wav" },
+    "skills": [
+      { "slot": "skill1", "name": "The Knight's Sanctuary" },
+      { "slot": "skill1-2", "name": "Faded Faith" },
+      { "slot": "skill2", "name": "With the Power of Justice" },
+      { "slot": "skill2-2", "name": "With the Tear-sharpened Sword" },
+      { "slot": "skill3", "name": "Arcana Pierce" },
+      { "slot": "skill3-2", "name": "Arcana: Tear and Pierce" },
+      { "slot": "defense", "name": "The Knight's Faith" },
+      { "slot": "defense2", "name": "Weathered Pride" }
+    ]
+  },
+  {
+    "slug": "princess",
+    "name": "The Princess of La Manchaland",
+    "rarity": 3,
+    "max": { "quote": "The Parade will be… different tonight. The real Carnival begins now." },
+    "skills": [
+      { "slot": "skill1", "name": "Begone" },
+      { "slot": "skill2", "name": "In Finely Ground Mistfall" },
+      { "slot": "skill3", "name": "The Festival Will End" },
+      { "slot": "skill3-2", "name": "Ascendant Don Quixote Hardblood Arts - The Finale" },
+      { "slot": "defense", "name": "Don Quixote Hardblood Arts 15: Parasol" }
+    ]
+  },
+  {
+    "slug": "rcorp",
+    "name": "R Corp. 4th Pack Reindeer",
+    "rarity": 3,
+    "max": { "quote": "… Yeah, Merry Christmas to us all. Let there be blessings or whatever to all the poor souls working the holy night away.", "voiceExt": "wav" },
+    "skills": [
+      { "slot": "skill1", "name": "Energy Strike - 'That's What You Get for Giving Us Holiday Shifts!'" },
+      { "slot": "skill2", "name": "Concentration - 'Burst and Pop with Christmas Colors!'" },
+      { "slot": "skill3", "name": "Mind Whip - 'Ahaha… Look, Everyone! We're the Fireworks this Christmas!'" },
+      { "slot": "defense", "name": "Energy Condensation - 'Haha! Everybody's Sparkling and Glittering!'" }
+    ]
+  },
+  {
+    "slug": "ring",
+    "name": "The Ring Fauvist Docent",
+    "rarity": 3,
+    "max": { "quote": "Hear that? That's the feral melody of bones, all taken from different creatures, finally locking together. There—just a few tendons tugged, and it all clicks right into place, clean and snug... Hey, wait up. Are ya not even gonna pretend to hear me out before making a break for it? Well, if you don't wanna... Guess I'll just have to carve it into your bones instead. That tends to leave an unforgettable impression.", "voiceExt": "wav" },
+    "skills": [
+      { "slot": "skill1", "name": "Vehement Overpainting" },
+      { "slot": "skill2", "name": "Expression of Primary Colors" },
+      { "slot": "skill3", "name": "Le Fauvisme - Déchaînement Brutal" },
+      { "slot": "skill3-2", "name": "Burst Forth the Pulsing Crimson under Your Skin" },
+      { "slot": "defense", "name": "Trimming the Medium" },
+      { "slot": "defense2", "name": "Critique" }
+    ]
+  },
+  {
+    "slug": "rosespanner",
+    "name": "Rosespanner Workshop Rep",
+    "rarity": 3,
+    "max": { "quote": "Hm~? I'm already the rep, I don't see how I can get to a higher position~ Just get us more work instead!", "voiceExt": "wav" },
+    "skills": [
+      { "slot": "skill1", "name": "Rev Up" },
+      { "slot": "skill2", "name": "Vibration Compression" },
+      { "slot": "skill3", "name": "Let's Rack Up Some Scores" },
+      { "slot": "defense", "name": "Preheat" }
+    ]
+  }
+]

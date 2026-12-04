@@ -1,0 +1,210 @@
+[
+  {
+    "slug": "lcb",
+    "name": "LCB Sinner",
+    "rarity": 1,
+    "max": { "quote": "It's Faust. A genius with whom you're lucky to cross paths even once in your life.", "voiceExt": "wav" },
+    "skills": [
+      { "slot": "skill1", "name": "Downward Slash" },
+      { "slot": "skill2", "name": "Upward Slash" },
+      { "slot": "skill3", "name": "Drilling Stab" },
+      { "slot": "defense", "name": "Evade" }
+    ]
+  },
+  {
+    "slug": "lcr",
+    "name": "Lobotomy Corp. Remnant",
+    "rarity": 2,
+    "max": { "quote": "I suppose I'll put forth some effort one more time.", "voiceExt": "wav" },
+    "skills": [
+      { "slot": "skill1", "name": "Sole Strike" },
+      { "slot": "skill2", "name": "Deep Cuts" },
+      { "slot": "skill3", "name": "Opportunistic Slash" },
+      { "slot": "defense", "name": "Evade" }
+    ]
+  },
+  {
+    "slug": "wcorp",
+    "name": "W Corp. L2 Cleanup Agent",
+    "rarity": 2,
+    "max": { "quote": "I'm starting to get a good grasp of this place.", "voiceExt": "wav" },
+    "skills": [
+      { "slot": "skill1", "name": "Energy Cycle" },
+      { "slot": "skill2", "name": "Leap" },
+      { "slot": "skill3", "name": "Overcharge" },
+      { "slot": "defense", "name": "Guard" }
+    ]
+  },
+  {
+    "slug": "wh",
+    "name": "Wuthering Heights Butler",
+    "rarity": 2,
+    "max": { "quote": "... Come this way, dear guests. For any and all uninvited guests, though we sincerely apologize for this impudence, we must ask you to immediately vacate the premises." },
+    "skills": [
+      { "slot": "skill1", "name": "Confiscation" },
+      { "slot": "skill2", "name": "Interloper Reception" },
+      { "slot": "skill3", "name": "Reception Arts 4: Heartseal" },
+      { "slot": "defense", "name": "Hunting Plans" }
+    ]
+  },
+  {
+    "slug": "zs4",
+    "name": "Zwei Assoc. South Section 4",
+    "rarity": 2,
+    "max": { "quote": "Yes, indeed. It is only natural that greater responsibilities are assigned to finer agents. I look forward to working with you." },
+    "skills": [
+      { "slot": "skill1", "name": "Patrolling" },
+      { "slot": "skill2", "name": "Client Protection" },
+      { "slot": "skill3", "name": "Law and Order" },
+      { "slot": "defense", "name": "Guard" }
+    ]
+  },
+  {
+    "slug": "bl",
+    "name": "Blade Lineage Salsu",
+    "rarity": 3,
+    "max": { "quote": "This is a good night to engage in a dance of blades. Particularly exquisite are the flowers blossoming from the tip of a moon-dipped blade. Why not go and appreciate the petals?", "voiceExt": "wav" },
+    "skills": [
+      { "slot": "skill1", "name": "Moonlit Blade Dance" },
+      { "slot": "skill2", "name": "Acupuncture" },
+      { "slot": "skill3", "name": "Red Plum Blossoms Scatter" },
+      { "slot": "defense", "name": "Redirect" }
+    ]
+  },
+  {
+    "slug": "dawn",
+    "name": "Dawn Office Fixer",
+    "rarity": 3,
+    "max": { "quote": "Let us cut the conversation short, shall we? Herr Gregor, Sinclair... Let us proceed at once.", "artExt": "png", "portraitExt": "png", "voiceExt": "wav" },
+    "skills": [
+      { "slot": "skill1", "name": "Flash of Sunup", "placeholder": true },
+      { "slot": "skill1-2", "name": "Seconded Offensive", "placeholder": true },
+      { "slot": "skill2", "name": "Butterfly Slash", "placeholder": true },
+      { "slot": "skill3", "name": "Eject", "placeholder": true },
+      { "slot": "skill3-2", "name": "Eject - High Noon", "placeholder": true },
+      { "slot": "defense", "name": "Stigmatize", "placeholder": true },
+      { "slot": "defense2", "name": "Dismemberment at High Noon", "placeholder": true }
+    ]
+  },
+  {
+    "slug": "heishou",
+    "name": "Heishou Pack - Mao Branch Adept",
+    "rarity": 3,
+    "max": { "quote": "Your will is understood; that vision of righteousness shall swiftly be realized.", "voiceExt": "wav" },
+    "skills": [
+      { "slot": "skill1", "name": "Blinkstep" },
+      { "slot": "skill2", "name": "Clearing the Path, My Lord." },
+      { "slot": "skill3", "name": "Traceless to Sight and Sound Alike" },
+      { "slot": "skill3-2", "name": "Ascendant Heishou - Mao Technique: Cloudsplitting Manifestation" },
+      { "slot": "defense", "name": "It Shall Be Done." },
+      { "slot": "defense2", "name": "Swiftfeet Protection" }
+    ]
+  },
+  {
+    "slug": "ring",
+    "name": "The House of Spiders: The Ring Apprentice",
+    "rarity": 3,
+    "max": { "quote": "Focus your ears and listen. Listen to Fascia's heartbeat... this pulsating sound of life!", "voiceExt": "wav" },
+    "skills": [
+      { "slot": "skill1", "name": "Butcher - Ribs" },
+      { "slot": "skill1-2", "name": "Butcher - Ribs" },
+      { "slot": "skill2", "name": "Fascia Hungers" },
+      { "slot": "skill2-2", "name": "Time for Your Meal, Fascia" },
+      { "slot": "skill3", "name": "Repressed Flesh" },
+      { "slot": "skill3-2", "name": "Liberation of the the Repressed Flesh" },
+      { "slot": "defense", "name": "Exhibition Arrangements" },
+      { "slot": "defense2", "name": "The Exhibition Begins" },
+      { "slot": "defense3", "name": "No Acts of Vandalism Allowed" }
+    ]
+  },
+  {
+    "slug": "index",
+    "name": "The Index Proselyte:【Paper Slip】",
+    "rarity": 3,
+    "max": { "quote": "A new Prescript has arrived: \"Behead seven dwellers of the Backstreets who resist when a blade touches their throat.\" The tally aligns—seven of you stand before me. I shall commence.", "voiceExt": "wav" },
+    "skills": [
+      { "slot": "skill1", "name": "Unerringly, as the Prescript Demands" },
+      { "slot": "skill2", "name": "Undertake the Prescript, Again Undertake" },
+      { "slot": "skill3", "name": "As the Prescript Demands, You Will Be Eliminated" },
+      { "slot": "defense", "name": "Prescript-granted, Prescript-woven Fabric" }
+    ]
+  },
+  {
+    "slug": "ardor",
+    "name": "LCE E.G.O::Ardor Blossom Star",
+    "rarity": 3,
+    "max": { "quote": "Those enticed by the lapping flames will be incinerated without a trace.", "voiceExt": "wav" },
+    "skills": [
+      { "slot": "skill1", "name": "Ignition" },
+      { "slot": "skill2", "name": "E.G.O - A.B.S. Activation" },
+      { "slot": "skill3", "name": "Drawn By Flame" },
+      { "slot": "skill3-2", "name": "A.B.S. Max Attunement 【Degraded Corrosion】" },
+      { "slot": "defense", "name": "Resonating by Raising A.B.S. Attunement." }
+    ]
+  },
+  {
+    "slug": "regret",
+    "name": "Lobotomy E.G.O::Regret",
+    "rarity": 3,
+    "max": { "quote": "Control Team Captain, Agent Faust. Commencing suppression of the Green Dawn Ordeal as per the Manager's orders." },
+    "skills": [
+      { "slot": "skill1", "name": "Contracting Straight-jacket" },
+      { "slot": "skill2", "name": "Metallic Ringing" },
+      { "slot": "skill3", "name": "Unleashed Violence" },
+      { "slot": "defense", "name": "Gathering Spite" }
+    ]
+  },
+  {
+    "slug": "mcr",
+    "name": "MultiCrack Office Rep",
+    "rarity": 3,
+    "max": { "quote": "The contract target has been taken care of. The meticulous preparation for this contract expedition has certainly borne fruit." },
+    "skills": [
+      { "slot": "skill1", "name": "40Y-3 Activation" },
+      { "slot": "skill2", "name": "Charge Countercurrent" },
+      { "slot": "skill3", "name": "40Y-3 Charge" },
+      { "slot": "defense", "name": "Charge" }
+    ]
+  },
+  {
+    "slug": "grips",
+    "name": "The One Who Grips",
+    "rarity": 3,
+    "max": { "quote": "Higher… Still higher! Let me advance… toward a purer body… Huhu!", "voiceExt": "wav" },
+    "skills": [
+      { "slot": "skill1", "name": "Cackle" },
+      { "slot": "skill2", "name": "The Gripping" },
+      { "slot": "skill3", "name": "Execution" },
+      { "slot": "defense", "name": "Such Filth" }
+    ]
+  },
+  {
+    "slug": "sa4",
+    "name": "Seven Assoc. South Section 4",
+    "rarity": 3,
+    "max": { "quote": "Yes, of course. You may call upon me at any time should the need arise. Unless it's tea time, that is.", "voiceExt": "wav" },
+    "skills": [
+      { "slot": "skill1", "name": "Predictive Analysis" },
+      { "slot": "skill2", "name": "Dissect Target" },
+      { "slot": "skill3", "name": "Profiling" },
+      { "slot": "defense", "name": "Let's Wrap it Up" }
+    ]
+  },
+  {
+    "slug": "se3",
+    "name": "Shi Assoc. East Section 3",
+    "rarity": 3,
+    "max": { "quote": "Nock the arrow, pull, loose—it punches through the target, felling it. It is simple, manual labor with very little chance of error.", "voiceExt": "wav" },
+    "skills": [
+      { "slot": "skill1", "name": "Cleave" },
+      { "slot": "skill2", "name": "Positioning Maneuver" },
+      { "slot": "skill3", "name": "Glimmering Bow [弓閃]" },
+      { "slot": "skill3-2", "name": "Bow's Glimmer [閃弓]" },
+      { "slot": "skill3-2_2", "name": "Bow's Glimmer [閃弓] (Wrath)" },
+      { "slot": "skill3-2_3", "name": "Bow's Glimmer [閃弓] (Pride)" },
+      { "slot": "skill3-2_4", "name": "Bow's Glimmer [閃弓] (Envy)" },
+      { "slot": "defense", "name": "Unfold Bowblade [弓刀]" },
+      { "slot": "defense2", "name": "Evade" }
+    ]
+  }
+]

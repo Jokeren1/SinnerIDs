@@ -1,0 +1,234 @@
+[
+  {
+    "slug": "lcb",
+    "name": "LCB Sinner",
+    "rarity": 1,
+    "max": { "quote": "I'm Sinclair… Emil Sinclair. Oh, my number is, uhm… eleven.", "voiceExt": "wav" },
+    "skills": [
+      { "slot": "skill1", "name": "Downward Swing" },
+      { "slot": "skill2", "name": "Halberd combo" },
+      { "slot": "skill3", "name": "Ravaging Cut" },
+      { "slot": "defense", "name": "Counter" }
+    ]
+  },
+  {
+    "slug": "red",
+    "name": "Lobotomy E.G.O::Red Sheet",
+    "rarity": 2,
+    "max": { "quote": "For the liberation... I'll bear this, even if it's a curse.", "voiceExt": "wav" },
+    "skills": [
+      { "slot": "skill1", "name": "Magnify Wound" },
+      { "slot": "skill2", "name": "Poliferating Talismans" },
+      { "slot": "skill3", "name": "Rupturing Talisman" },
+      { "slot": "defense", "name": "Guard" }
+    ]
+  },
+  {
+    "slug": "jefe",
+    "name": "Los Mariachis Jefe",
+    "rarity": 2,
+    "max": { "quote": "I'll repay you with merrier music.", "voiceExt": "wav" },
+    "skills": [
+      { "slot": "skill1", "name": "Baile y Rola" },
+      { "slot": "skill2", "name": "Danza de Pasión" },
+      { "slot": "skill3", "name": "Pañata Party" },
+      { "slot": "defense", "name": "Evade" }
+    ]
+  },
+  {
+    "slug": "molar",
+    "name": "Molar Boatworks fixer",
+    "rarity": 2,
+    "max": { "quote": "The upgrade certainly improved the output... but it kinda feels redundant if all I'm doing with it is catching more crabs.", "voiceExt": "wav" },
+    "skills": [
+      { "slot": "skill1", "name": "Fierce Assault" },
+      { "slot": "skill2", "name": "Steady..." },
+      { "slot": "skill3", "name": "Gamble" },
+      { "slot": "defense", "name": "Crab Bastards...!" }
+    ]
+  },
+  {
+    "slug": "zweis",
+    "name": "Zwei Assoc. South Section 6",
+    "rarity": 2,
+    "max": { "quote": "I'll work even harder! I'll be sure not to let you down.", "voiceExt": "wav" },
+    "skills": [
+      { "slot": "skill1", "name": "Baton" },
+      { "slot": "skill2", "name": "Suppress" },
+      { "slot": "skill3", "name": "Strong Strike" },
+      { "slot": "defense", "name": "Guard" }
+    ]
+  },
+  {
+    "slug": "zweiw",
+    "name": "Zwei Assoc. West Section 3",
+    "rarity": 2,
+    "max": { "quote": "Don't worry. You're my target… so I'll protect you no matter what." },
+    "skills": [
+      { "slot": "skill1", "name": "Suppressing." },
+      { "slot": "skill2", "name": "Combat Preparation" },
+      { "slot": "skill3", "name": "Fence" },
+      { "slot": "defense", "name": "Zwei Knight's Greatsword Form - Guard" }
+    ]
+  },
+  {
+    "slug": "bl",
+    "name": "Blade Lineage Salsu",
+    "rarity": 3,
+    "max": { "quote": "I'll become a sharper blade.", "voiceExt": "wav" },
+    "skills": [
+      { "slot": "skill1", "name": "Slice then Stab" },
+      { "slot": "skill2", "name": "Slash Series" },
+      { "slot": "skill3", "name": "To Claim Their Bones" },
+      { "slot": "defense", "name": "Newsprung Counter" }
+    ]
+  },
+  {
+    "slug": "cinq",
+    "name": "Cinq Assoc. South Section 4 Director",
+    "rarity": 3,
+    "max": { "quote": "I'll show you impeccable focus. Though you will never see as I do." },
+    "skills": [
+      { "slot": "skill1", "name": "Remise" },
+      { "slot": "skill2", "name": "Engagement" },
+      { "slot": "skill3", "name": "Contre Attaque" },
+      { "slot": "defense", "name": "Défensive" }
+    ]
+  },
+  {
+    "slug": "dawn",
+    "name": "Dawn Office Fixer",
+    "rarity": 3,
+    "max": { "quote": "No one's going to shed their tears on behalf of my sorrow.", "voiceExt": "wav" },
+    "skills": [
+      { "slot": "skill1", "name": "Fierce Charge" },
+      { "slot": "skill1-ego", "name": "Fierce Charge" },
+      { "slot": "skill2", "name": "Sunset Blade" },
+      { "slot": "skill2-ego", "name": "Sunset Blade" },
+      { "slot": "skill3", "name": "Stigmatize" },
+      { "slot": "skill3-2", "name": "Blazing Strike" },
+      { "slot": "defense", "name": "Rue" },
+      { "slot": "defense-ego", "name": "Rue" }
+    ]
+  },
+  {
+    "slug": "devyat",
+    "name": "Devyat' Assoc. North Section 3",
+    "rarity": 3,
+    "max": { "quote": "Ugh, I really hoped it wouldn't have to come to this, but I need to get there in time…! Poludnitsa, engage mode conversion!" },
+    "skills": [
+      { "slot": "skill1", "name": "Courier Trunk - Decay Hammer" },
+      { "slot": "skill2", "name": "Courier Trunk - Demolition Gadget" },
+      { "slot": "skill3", "name": "Poludnitsa… I trust you!" },
+      { "slot": "defense", "name": "Courier Assistance & Crisis Control System" },
+      { "slot": "defense2", "name": "W-wait, I need to do some maintenance…!" }
+    ]
+  },
+  {
+    "slug": "heishou",
+    "name": "Heishou Pack - You Branch",
+    "rarity": 3,
+    "max": { "quote": "There's nothing unfair about the way you're going out. It's not bad luck or the lord's disfavor that killed you here today. It's your weakness.", "voiceExt": "wav" },
+    "skills": [
+      { "slot": "skill1", "name": "Oh, Let the Smell of Burning Blood…" },
+      { "slot": "skill2", "name": "… Fuel My Rampage." },
+      { "slot": "skill3", "name": "Bloodflame Massacre [血炎亂舞]" },
+      { "slot": "defense", "name": "Rooster's Deathstrike [鷄窮則殺]" }
+    ]
+  },
+  {
+    "slug": "pinky",
+    "name": "The House of Spiders: The Pinky Apprentice",
+    "rarity": 3,
+    "max": { "quote": "A rare assignment my master has bestowed upon me. I shall treasure this chance, so as not to cast shame upon the Moonlit Azure Blade (月下靑刀) my master has imparted unto me.", "voiceExt": "wav" },
+    "skills": [
+      { "slot": "skill1", "name": "Chainstrike [連擊]" },
+      { "slot": "skill2", "name": "Nameless Slash [無名斬]" },
+      { "slot": "skill3", "name": "Fallstar Slayer [落星一殺]" },
+      { "slot": "defense", "name": "Defend [守]" },
+      { "slot": "defense2", "name": "Swerve [回]" }
+    ]
+  },
+  {
+    "slug": "middle",
+    "name": "The Middle Little Brother",
+    "rarity": 3,
+    "max": { "quote": "Aha… Yeah, yeah. Pipe down, one at a time. Where's Big Brother headed to again?" },
+    "skills": [
+      { "slot": "skill1", "name": "Is it You?!" },
+      { "slot": "skill2", "name": "Payback with Interest" },
+      { "slot": "skill3", "name": "Write 'em all down" },
+      { "slot": "defense", "name": "Warmup in the East" }
+    ]
+  },
+  {
+    "slug": "night-drifter-of-the-drunken-palm",
+    "name": "Night Drifter of the Drunken Palm",
+    "rarity": 3,
+    "max": { "quote": "???", "placeholder": true },
+    "skills": [
+      { "slot": "skill1", "name": "???", "placeholder": true },
+      { "slot": "skill2", "name": "???", "placeholder": true },
+      { "slot": "skill3", "name": "???", "placeholder": true },
+      { "slot": "defense", "name": "???", "placeholder": true }
+    ]
+  },
+  {
+    "slug": "grip",
+    "name": "The One Who Shall Grip",
+    "rarity": 3,
+    "max": { "quote": "This doesn't really feel special. I have... always had talent... as the chosen one.", "voiceExt": "wav" },
+    "skills": [
+      { "slot": "skill1", "name": "Coerced Judgement" },
+      { "slot": "skill2", "name": "Amoral Enactment" },
+      { "slot": "skill3", "name": "Self-destructive Purge" },
+      { "slot": "defense", "name": "Enough..." }
+    ]
+  },
+  {
+    "slug": "rouge",
+    "name": "Haute Couture::The Crimson God of Le Rouge",
+    "rarity": 3,
+    "max": { "quote": "At long last, the Buffet is served. We—I—shall devour this department store from foundation to apex, so that none among you shall ever scrape an empty plate again.", "voiceExt": "wav" },
+    "skills": [
+      { "slot": "skill1", "name": "La Pulsion" },
+      { "slot": "skill1-2", "name": "Je vous aide" },
+      { "slot": "skill1-3", "name": "Je m'expulse" },
+      { "slot": "skill2", "name": "L'Appétit" },
+      { "slot": "skill2-2", "name": "Je m'abjecte" },
+      { "slot": "skill2-3", "name": "La Demande" },
+      { "slot": "skill3", "name": "Le Baptême rouge" },
+      { "slot": "skill3-2", "name": "Le Manque-á-être" },
+      { "slot": "skill3-3", "name": "La Voracité" },
+      { "slot": "skill3-4", "name": "La Castration" },
+      { "slot": "defense", "name": "La Fuite" },
+      { "slot": "defense2", "name": "La Garde" },
+      { "slot": "defense3", "name": "Le Trait unaire" }
+    ]
+  },
+  {
+    "slug": "thumb",
+    "name": "The Thumb East Soldato II",
+    "rarity": 3,
+    "max": { "quote": "Daring to breathe when you haven't even followed the underboss's command? Now that's quite discourteous.", "voiceExt": "wav" },
+    "skills": [
+      { "slot": "skill1", "name": "Adherence to Propriety." },
+      { "slot": "skill2", "name": "Respect the Thumb." },
+      { "slot": "skill3", "name": "Thruster Compression" },
+      { "slot": "defense", "name": "Ferrous Guard" }
+    ]
+  },
+  {
+    "slug": "wedge",
+    "name": "Wedge Office Fixer",
+    "rarity": 3,
+    "max": { "quote": "Hey, don't glare at us now. We just poked you to make sure. Heh heh, I had heard that thou wert supposed to be \"nice\"—I expect naught else but the maximum generosity from thee!", "voiceExt": "wav" },
+    "skills": [
+      { "slot": "skill1", "name": "Collision" },
+      { "slot": "skill2", "name": "Riding the Tide of the Offensive" },
+      { "slot": "skill3", "name": "Speared Sweep" },
+      { "slot": "skill3-2", "name": "I'll Run You Through Quick & True" },
+      { "slot": "defense", "name": "Catch Breath" }
+    ]
+  }
+]

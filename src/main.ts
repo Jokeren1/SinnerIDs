@@ -1,31 +1,14 @@
-import {
-    yiSangIDs, faustIDs, donIDs, ryoshuIDs, meursaultIDs, hongLuIDs, 
-    heathcliffIDs, ishmaelIDs, rodionIDs, sinclairIDs, outisIDs, gregorIDs
-} from "./data.js";
-import type { Rarity, SinnerID, Skill } from "./type.js";
+import { loadSinners } from "./loader.js";
+import type { Look, Rarity, SinnerID, Skill, UptieKey } from "./type.js";
 
 interface SinnerMenuData {
     name: string;
-    portrait: string;
     ids: SinnerID[];
     equippedID: SinnerID;
 }
 
-
-const sinners: SinnerMenuData[] = [
-    { name: "Yi Sang", portrait: "IDs/YiSang/Portraits/LCB_Yi_Sang.jpg", ids: yiSangIDs, equippedID: yiSangIDs[0]!},
-    { name: "Faust", portrait: "IDs/Faust/Portraits/LCB_Faust.jpg", ids: faustIDs, equippedID: faustIDs[0]!},
-    { name: "Don Quixote", portrait: "IDs/Don/Portraits/LCB_Don.jpg", ids: donIDs, equippedID: donIDs[0]!},
-    { name: "Ryoshu", portrait: "IDs/Ryoshu/Portraits/LCB_Ryoshu.jpg", ids: ryoshuIDs, equippedID: ryoshuIDs[0]!},
-    { name: "Meursault", portrait: "IDs/Meursault/Portraits/LCB_Meursault.jpg", ids: meursaultIDs, equippedID: meursaultIDs[0]!},
-    { name: "Hong Lu", portrait: "IDs/HongLu/Portraits/LCB_HongLu.jpg", ids: hongLuIDs, equippedID: hongLuIDs[0]!},
-    { name: "Heathcliff", portrait: "IDs/Heathcliff/Portraits/LCB_Heathcliff.jpg", ids: heathcliffIDs, equippedID: heathcliffIDs[0]!},
-    { name: "Ishmael", portrait: "IDs/Ishmael/Portraits/LCB_Ishmael.jpg", ids: ishmaelIDs, equippedID: ishmaelIDs[0]!},
-    { name: "Rodion", portrait: "IDs/Rodion/Portraits/LCB_Rodion.jpg", ids: rodionIDs, equippedID: rodionIDs[0]!},
-    { name: "Sinclair", portrait: "IDs/Sinclair/Portraits/LCB_Sinclair.jpg", ids: sinclairIDs, equippedID: sinclairIDs[0]!},
-    { name: "Outis", portrait: "IDs/Outis/Portraits/LCB_Outis.jpg", ids: outisIDs, equippedID: outisIDs[0]!},
-    { name: "Gregor", portrait: "IDs/Gregor/Portraits/LCB_Gregor.jpg", ids: gregorIDs, equippedID: gregorIDs[0]!}
-];
+// Filled from IDs/sinners.json + IDs/<Sinner>/ids.json (see loadData below).
+let sinners: SinnerMenuData[] = [];
 
 const sinnerGrid = document.getElementById("sinnerGrid")! as HTMLDivElement;
 const mainMenu = document.getElementById("mainMenu")! as HTMLDivElement;
@@ -53,6 +36,14 @@ const equipID = document.getElementById("equipID")! as HTMLButtonElement;
 const filterChips = document.querySelectorAll<HTMLButtonElement>(".filter-chip");
 const sortSelect = document.getElementById("sortSelect")! as HTMLSelectElement;
 const idCount = document.getElementById("idCount")! as HTMLSpanElement;
+
+// Which version of each ID is shown. Switching this to "base" (e.g. from a toggle) shows the
+// pre-uptie art / portrait / voiceline / quote for IDs that have one; others fall back to max.
+let currentUptie: UptieKey = "max";
+
+function lookOf(id: SinnerID): Look {
+    return id.looks[currentUptie] ?? id.looks.max;
+}
 
 // The sinner whose ID menu is open, and the ID currently shown in the viewer.
 let currentSinner: SinnerMenuData | null = null;
@@ -178,7 +169,7 @@ function createSinnerCard(sinner: SinnerMenuData): HTMLDivElement {
 
     const image = document.createElement("img");
     // Shows the sinner's currently equipped ID, so equipping updates this card.
-    image.src = sinner.equippedID.portrait;
+    image.src = lookOf(sinner.equippedID).portrait;
     image.alt = sinner.name;
     portrait.appendChild(image);
 
@@ -204,7 +195,27 @@ function loadMainMenu(): void {
     }
 }
 
-loadMainMenu();
+async function fetchJson(path: string): Promise<unknown> {
+    const response = await fetch(path);
+    if (!response.ok) {
+        throw new Error(`${path}: ${response.status} ${response.statusText}`);
+    }
+    return response.json();
+}
+
+async function loadData(): Promise<void> {
+    try {
+        const loaded = await loadSinners(fetchJson);
+        sinners = loaded.map((s) => ({ name: s.name, ids: s.ids, equippedID: s.ids[0]! }));
+    } catch (error) {
+        console.error(error);
+        sinnerGrid.textContent = "Couldn't load the identity data. Open the site through a local web server and check the console.";
+        return;
+    }
+    loadMainMenu();
+}
+
+await loadData();
 
 function openIDMenu(sinner: SinnerMenuData): void {
     console.log(`Opening ID menu for ${sinner.name}`);
@@ -221,7 +232,7 @@ function openIDMenu(sinner: SinnerMenuData): void {
 function renderIDMenu(sinner: SinnerMenuData): void {
     selectedSinnerName.textContent = sinner.name;
 
-    equippedIDPortrait.src = sinner.equippedID.portrait;
+    equippedIDPortrait.src = lookOf(sinner.equippedID).portrait;
     equippedIDPortrait.alt = sinner.equippedID.idName;
     equippedIDName.textContent = sinner.equippedID.idName;
     applyRarity(equippedRarity, sinner.equippedID.rarity);
@@ -281,7 +292,7 @@ function renderIDGrid(sinner: SinnerMenuData): void {
         }
 
         const image = document.createElement("img");
-        image.src = id.portrait;
+        image.src = lookOf(id).portrait;
         image.alt = id.idName;
 
         // Name that slides up over the portrait on hover / keyboard focus.
@@ -340,11 +351,8 @@ function updateEquipButton(): void {
 }
 
 /* ---------- Skills ----------
-   Skills are grouped by their skillNum: "Defense..." goes under Defense, "Passive..." under
-   Passives (none in the data yet), and everything else is an attack skill. */
-const isDefenseSkill = (skill: Skill): boolean => skill.skillNum.toLowerCase().startsWith("defense");
-const isPassiveSkill = (skill: Skill): boolean => skill.skillNum.toLowerCase().startsWith("passive");
-
+   Skills are grouped by their kind (derived from the slot name in the data):
+   "defense..." -> Defense, "passive..." -> Passives, everything else -> Attack Skills. */
 function createSkillCard(skill: Skill): HTMLDivElement {
     const skillCard = document.createElement("div");
     skillCard.className = "skill-card";
@@ -366,9 +374,9 @@ function renderSkills(skills: Skill[]): void {
     skillGrid.innerHTML = "";
 
     const groups = [
-        { label: "Attack Skills", skills: skills.filter((s) => !isDefenseSkill(s) && !isPassiveSkill(s)) },
-        { label: "Defense", skills: skills.filter(isDefenseSkill) },
-        { label: "Passives", skills: skills.filter(isPassiveSkill) }
+        { label: "Attack Skills", skills: skills.filter((s) => s.kind === "attack") },
+        { label: "Defense", skills: skills.filter((s) => s.kind === "defense") },
+        { label: "Passives", skills: skills.filter((s) => s.kind === "passive") }
     ];
 
     for (const group of groups) {
@@ -403,17 +411,18 @@ function viewIDDetails(id: SinnerID): void {
     idMenu.hidden = true;
     idViewer.hidden = false;
 
-    fullArt.src = id.image;
+    const look = lookOf(id);
+    fullArt.src = look.image;
     fullArt.alt = id.idName;
 
     idSinnerName.textContent = id.sinner;
     applyRarity(idRarity, id.rarity);
     idNameText.textContent = id.idName;
-    quoteText.textContent = id.quote;
+    quoteText.textContent = look.quote;
 
     renderSkills(id.skills);
     updateEquipButton();
 
-    voiceline.src = id.voiceline;
+    voiceline.src = look.voiceline;
     void voiceline.play().catch(() => {});
 }
