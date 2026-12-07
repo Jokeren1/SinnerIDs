@@ -77,13 +77,13 @@
     "rarity": 3,
     "max": { "quote": "Let us cut the conversation short, shall we? Herr Gregor, Sinclair... Let us proceed at once.", "artExt": "png", "portraitExt": "png", "voiceExt": "wav" },
     "skills": [
-      { "slot": "skill1", "name": "Flash of Sunup", "placeholder": true },
-      { "slot": "skill1-2", "name": "Seconded Offensive", "placeholder": true },
-      { "slot": "skill2", "name": "Butterfly Slash", "placeholder": true },
-      { "slot": "skill3", "name": "Eject", "placeholder": true },
-      { "slot": "skill3-2", "name": "Eject - High Noon", "placeholder": true },
-      { "slot": "defense", "name": "Stigmatize", "placeholder": true },
-      { "slot": "defense2", "name": "Dismemberment at High Noon", "placeholder": true }
+      { "slot": "skill1", "name": "Flash of Sunup" },
+      { "slot": "skill1-2", "name": "Seconded Offensive" },
+      { "slot": "skill2", "name": "Butterfly Slash" },
+      { "slot": "skill3", "name": "Eject" },
+      { "slot": "skill3-2", "name": "Eject - High Noon" },
+      { "slot": "defense", "name": "Stigmatize" },
+      { "slot": "defense2", "name": "Dismemberment at High Noon" }
     ]
   },
   {
