@@ -102,10 +102,11 @@
     "rarity": 3,
     "max": { "quote": "???", "placeholder": true },
     "skills": [
-      { "slot": "skill1", "name": "???", "placeholder": true },
-      { "slot": "skill2", "name": "???", "placeholder": true },
-      { "slot": "skill3", "name": "???", "placeholder": true },
-      { "slot": "defense", "name": "???", "placeholder": true }
+      { "slot": "skill1", "name": "Serpent Summons [巳募]", "placeholder": true },
+      { "slot": "skill2", "name": "Snake Fang", "placeholder": true },
+      { "slot": "skill3", "name": "Garroting Serpentcoil [絶巳絞殺]", "placeholder": true },
+      { "slot": "skill3-2", "name": "Headserpent's Mortal Flurry [伯巳絶命巳亂]", "placeholder": true},
+      { "slot": "defense", "name": "Reversal Kick [反蹴]", "placeholder": true }
     ]
   },
   {

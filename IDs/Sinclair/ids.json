@@ -167,10 +167,12 @@
     "rarity": 3,
     "max": { "quote": "???", "placeholder": true },
     "skills": [
-      { "slot": "skill1", "name": "???", "placeholder": true },
-      { "slot": "skill2", "name": "???", "placeholder": true },
-      { "slot": "skill3", "name": "???", "placeholder": true },
-      { "slot": "defense", "name": "???", "placeholder": true }
+      { "slot": "skill1", "name": "Frontal Swirl [前旋斬]", "placeholder": true },
+      { "slot": "skill2", "name": "Drunklaim [取]", "placeholder": true },
+      { "slot": "skill3", "name": "True Decapitation Deathblow [眞鎭終斬]", "placeholder": true },
+      { "slot": "skill3-2", "name": "Ultimate True Decapitation Deathblow [眞-眞鎭終斬]", "placeholder": true },
+      { "slot": "skill3-3", "name": "Plastered Sleep, Unrestrained Ripples [醉睡浪浪]", "placeholder": true },
+      { "slot": "defense", "name": "Drunken Shadowwalking [醉影步]", "placeholder": true }
     ]
   },
   {
