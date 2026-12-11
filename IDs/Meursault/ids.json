@@ -103,11 +103,11 @@
     "base": { "quote": "Overnight. My scales split open, and snake venom seeped through and soaked the bedding. ... It seems my next audience with the Heishou-Xianren is due.", "voiceExt": "wav" },
     "max": { "quote": "Speak fast, before your tongue falls numb. My lord wishes to hear your death poem.", "voiceExt": "wav" },
     "skills": [
-      { "slot": "skill1", "name": "Serpent Summons [巳募]", "placeholder": true },
-      { "slot": "skill2", "name": "Snake Fang", "placeholder": true },
-      { "slot": "skill3", "name": "Garroting Serpentcoil [絶巳絞殺]", "placeholder": true },
-      { "slot": "skill3-2", "name": "Headserpent's Mortal Flurry [伯巳絶命巳亂]", "placeholder": true},
-      { "slot": "defense", "name": "Reversal Kick [反蹴]", "placeholder": true }
+      { "slot": "skill1", "name": "Serpent Summons [巳募]" },
+      { "slot": "skill2", "name": "Snake Fang" },
+      { "slot": "skill3", "name": "Garroting Serpentcoil [絶巳絞殺]" },
+      { "slot": "skill3-2", "name": "Headserpent's Mortal Flurry [伯巳絶命巳亂]"},
+      { "slot": "defense", "name": "Reversal Kick [反蹴]" }
     ]
   },
   {
