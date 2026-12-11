@@ -15,6 +15,7 @@
     "slug": "dead",
     "name": "Dead Rabbits Boss",
     "rarity": 2,
+    "base": { "quote": "… I was not expecting any guests on such a drizzling day. What are you, a hound drenched in alcohol?" },
     "max": { "quote": "We will soon have to make time. Quite opportune that there are other gangs roaming our streets. I see this as a perfect opportunity to make some extra time." },
     "skills": [
       { "slot": "skill1", "name": "Bat Strike" },
@@ -27,6 +28,7 @@
     "slug": "liu",
     "name": "Liu Assoc, South Section 6",
     "rarity": 2,
+    "base": { "quote": "If it is fire you need, then I will provide it.", "voiceExt": "wav" },
     "max": { "quote": "I will strive to become a keener flame.", "voiceExt": "wav" },
     "skills": [
       { "slot": "skill1", "name": "Assault" },
@@ -39,6 +41,7 @@
     "slug": "middle",
     "name": "The Middle Little Brother",
     "rarity": 2,
+    "base": { "quote": "I am Meursault. I aid the Big Brother in his endeavors. That is all." },
     "max": { "quote": "Has something happened to you? Please, come here and tell me what transpired, in full detail. I will add it to the Book of Vengeance so that this offense may be avenged." },
     "skills": [
       { "slot": "skill1", "name": "We Remember" },
@@ -51,6 +54,7 @@
     "slug": "rosespanner",
     "name": "Rosespanner Workshop Fixer",
     "rarity": 2,
+    "base": { "quote": "Hm... You can place new assignments on the left--Ah, you called for me.", "voiceExt": "wav" },
     "max": { "quote": "Hm. You're giving me a raise. Entendu. Pardon me then, as I have tasks to take care of.", "voiceExt": "wav" },
     "skills": [
       { "slot": "skill1", "name": "Saddled Tasks" },
@@ -63,6 +67,7 @@
     "slug": "bl",
     "name": "Blade Lineage Mentor",
     "rarity": 3,
+    "base": { "quote": "We are not placing our stone here, then? Mm, then the tides drive us to resign." },
     "max": { "quote": "No matter how many assassins they send, they are nothing before me but the placement of a single stone in a game of baduk. My play has yet to flourish... will you respond nevertheless?" },
     "skills": [
       { "slot": "skill1", "name": "Draw of the Sword" },
@@ -76,6 +81,7 @@
     "slug": "cinq",
     "name": "Cinq Assoc. West Section 3",
     "rarity": 3,
+    "base": { "quote": "Today's interview ends here. Please refer any further questions to the Cinq Association West's Public Relations Department." },
     "max": { "quote": "A moment, please. You will now observe a demonstration of a duel; the interview may resume afterward." },
     "skills": [
       { "slot": "skill1", "name": "Allez" },
@@ -88,6 +94,7 @@
     "slug": "dieci",
     "name": "Dieci Assoc. South Section 4",
     "rarity": 3,
+    "base": { "quote": "Mm, good. No one is absent from tonight's late-night studies session. Remember not only to refill what you have burned but also to add new knowledge into your repositories." },
     "max": { "quote": "Thus from this brilliant fabric radiates the weight of layers upon layers of knowledge; now, my fists wreathed in its full weight, shall smite you down." },
     "skills": [
       { "slot": "skill1", "name": "Studious Dedication" },
@@ -114,6 +121,7 @@
     "slug": "hornet",
     "name": "Lobotomy E.G.O::Hornet 【Alteration】 ",
     "rarity": 3,
+    "base": { "quote": "Confirming Work Initiation Sequences… complete. Initiating 38th Insight Work on Subject T-04-50.", "voiceExt": "wav" },
     "max": { "quote": "Ordeal \"Food Chain\" identified. Commencing suppression and the requested field experimentation. Agents mustn't take offensive maneuvers even should the Captain be swallowed by an Ordeal. That would be all.", "voiceExt": "wav" },
     "skills": [
       { "slot": "skill1", "name": "Warning Shot" },
@@ -126,6 +134,7 @@
     "slug": "ncorp",
     "name": "N Corp. Großhammer",
     "rarity": 3,
+    "base": { "quote": "Here is the hammer of the One Who Grips.", "voiceExt": "wav" },
     "max": { "quote": "Though I believe myself to be ever too puny to deserve such recognition, I will accept if you insist.", "voiceExt": "wav" },
     "skills": [
       { "slot": "skill1", "name": "Drive" },
@@ -138,6 +147,7 @@
     "slug": "prince",
     "name": "The Prince of La Manchaland",
     "rarity": 3,
+    "base": { "quote": "A defeated kingdom has no place for a Prince… Thus, he must rise to the occasion and crown himself its monarch.", "voiceExt": "wav" },
     "max": { "quote": "The Parade commences. Open the palace gates and let the soldiers take the vanguard in this procession. This is the endlessly, eternally blessed Carnival… So, do enjoy yourselves.", "voiceExt": "wav" },
     "skills": [
       { "slot": "skill1", "name": "March Conductor" },
@@ -151,6 +161,7 @@
     "slug": "rcorp",
     "name": "R Corp. 4th Pack Rhino Meursault",
     "rarity": 3,
+    "base": { "quote": "I'm ready. Let me take the vanguard.", "voiceExt": "wav" },
     "max": { "quote": "Understood. I will bring you results that are as good as your support.", "voiceExt": "wav" },
     "skills": [
       { "slot": "skill1", "name": "Weighty Bash" },
@@ -163,6 +174,7 @@
     "slug": "ring",
     "name": "The Ring Fauvist Student",
     "rarity": 3,
+    "base": { "quote": "Prioritize the rawness of the medium over functionality, apply the bonding pigment in a way that accentuates the cadaveric spasms—Understood, Docent. The impressions highlighted in your feedback will all be addressed.", "voiceExt": "wav" },
     "max": { "quote": "Hm. Loose claws: addressed. The excitement of the subject about to grip the prey in its claws: ... clearly communicated. This particular iteration is now worthy of submission for evaluation. ... In that case, now would be the opportune time to collect new material for my next piece.", "voiceExt": "wav" },
     "skills": [
       { "slot": "skill1", "name": "Rough Portrayal" },
@@ -175,6 +187,7 @@
     "slug": "thumb",
     "name": "The Thumb East Capo IIII",
     "rarity": 3,
+    "base": { "quote": "Think it over three times, hard, before talking to me. I have ripped out enough tongues today.", "voiceExt": "wav" },
     "max": { "quote": "The fact that the name of Tiantui Star's blade must remain hidden is a shame, indeed… but here, that want is fulfilled by another—that I may roar like a winged tiger. This sates me.", "voiceExt": "wav" },
     "skills": [
       { "slot": "skill1", "name": "Double Slash - Blast [爆]" },
@@ -188,6 +201,7 @@
     "slug": "wcorp",
     "name": "W Corp. L3 Cleanup Agent",
     "rarity": 3,
+    "base": { "quote": "Tell me your destination, and I'll guide you there.", "voiceExt": "wav" },
     "max": { "quote": "Promotions... That, I am used to.", "voiceExt": "wav" },
     "skills": [
       { "slot": "skill1", "name": "Rip" },
