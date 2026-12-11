@@ -920,3 +920,69 @@ body {
         transform: none;
     }
 }
+
+/* =====================================================================
+   Pre-uptie / max-uptie switch on the ID viewer
+   ===================================================================== */
+.uptie-toggle {
+    position: absolute;
+    left: 50%;
+    bottom: 1.1rem;
+    z-index: 3;
+    display: flex;
+    gap: 2px;
+    padding: 3px;
+    transform: translateX(-50%);
+    background: rgba(14, 14, 13, 0.82);
+    border: 1px solid var(--border);
+    border-radius: 3px;
+    backdrop-filter: blur(4px);
+}
+
+.uptie-toggle[hidden] {
+    display: none;
+}
+
+.uptie-option {
+    padding: 0.45rem 1rem;
+    background: transparent;
+    border: 1px solid transparent;
+    border-radius: 2px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--muted);
+    transition: color 0.15s ease, background 0.15s ease, border-color 0.15s ease;
+}
+
+.uptie-option:hover {
+    color: var(--text);
+}
+
+.uptie-option.active {
+    color: var(--gold-bright);
+    background: rgba(196, 164, 107, 0.16);
+    border-color: var(--gold);
+}
+
+/* Fades used when switching versions (see switchUptie in main.ts).
+   The fade-in is slower and softer than the fade-out. */
+.full-art-panel img {
+    transition: opacity 0.35s ease;
+}
+
+.full-art-panel img.is-fading {
+    opacity: 0;
+    transition-duration: 0.2s;
+}
+
+.id-quote {
+    transition: opacity 0.6s ease 0.1s, transform 0.6s ease 0.1s;
+}
+
+.id-quote.is-fading {
+    opacity: 0;
+    transform: translateY(6px);
+    transition: opacity 0.18s ease, transform 0.18s ease;
+}

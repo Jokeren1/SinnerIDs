@@ -22,18 +22,34 @@ const voiceline = document.getElementById("voiceline");
 const playVoiceline = document.getElementById("playVoiceline");
 const stopVoiceline = document.getElementById("stopVoiceline");
 const equipID = document.getElementById("equipID");
+const uptieToggle = document.getElementById("uptieToggle");
+const uptieOptions = uptieToggle.querySelectorAll(".uptie-option");
 const filterChips = document.querySelectorAll(".filter-chip");
 const sortSelect = document.getElementById("sortSelect");
 const idCount = document.getElementById("idCount");
-// Which version of each ID is shown. Switching this to "base" (e.g. from a toggle) shows the
-// pre-uptie art / portrait / voiceline / quote for IDs that have one; others fall back to max.
-let currentUptie = "max";
-function lookOf(id) {
-    return id.looks[currentUptie] ?? id.looks.max;
+// Every ID can have a pre-uptie ("base") and a max-uptie ("max") version. Pre-uptie is what's shown
+// by default (menus and when an ID is first opened); IDs without one just show max.
+function defaultUptie(id) {
+    return id.looks.base ? "base" : "max";
+}
+// The version chosen with the switch on the ID page is remembered per ID (until the page is reloaded),
+// so the ID list shows, and re-opening the ID starts on, whichever version you last picked.
+const chosenUptie = new Map();
+function uptieFor(id) {
+    return chosenUptie.get(id) ?? defaultUptie(id);
+}
+/** "base" only counts if the ID really has a pre-uptie version; otherwise it's max. */
+function effectiveUptie(id, uptie) {
+    return id.looks[uptie] ? uptie : "max";
+}
+function lookOf(id, uptie = uptieFor(id)) {
+    return id.looks[uptie] ?? id.looks.max;
 }
 // The sinner whose ID menu is open, and the ID currently shown in the viewer.
 let currentSinner = null;
 let viewedID = null;
+let viewedUptie = "max";
+let swapToken = 0; // lets a newer switch cancel an older one that is still fading
 let rarityFilter = "all";
 let sortMode = "default";
 /* ---------- Tooltips ----------
@@ -120,6 +136,7 @@ equipID.addEventListener("click", () => {
         return;
     }
     currentSinner.equippedID = viewedID;
+    currentSinner.equippedUptie = effectiveUptie(viewedID, viewedUptie);
     updateEquipButton();
     loadMainMenu();
     console.log(`Equipped ID: ${viewedID.idName}`);
@@ -132,7 +149,7 @@ function createSinnerCard(sinner) {
     portrait.className = "sinner-portrait";
     const image = document.createElement("img");
     // Shows the sinner's currently equipped ID, so equipping updates this card.
-    image.src = lookOf(sinner.equippedID).portrait;
+    image.src = lookOf(sinner.equippedID, sinner.equippedUptie).portrait;
     image.alt = sinner.name;
     portrait.appendChild(image);
     const name = document.createElement("p");
@@ -161,7 +178,10 @@ async function fetchJson(path) {
 async function loadData() {
     try {
         const loaded = await loadSinners(fetchJson);
-        sinners = loaded.map((s) => ({ name: s.name, ids: s.ids, equippedID: s.ids[0] }));
+        sinners = loaded.map((s) => {
+            const first = s.ids[0];
+            return { name: s.name, ids: s.ids, equippedID: first, equippedUptie: defaultUptie(first) };
+        });
     }
     catch (error) {
         console.error(error);
@@ -183,7 +203,7 @@ function openIDMenu(sinner) {
 // Left: the sinner's equipped ID. Right: filter/sort bar and a grid of equally sized portraits.
 function renderIDMenu(sinner) {
     selectedSinnerName.textContent = sinner.name;
-    equippedIDPortrait.src = lookOf(sinner.equippedID).portrait;
+    equippedIDPortrait.src = lookOf(sinner.equippedID, sinner.equippedUptie).portrait;
     equippedIDPortrait.alt = sinner.equippedID.idName;
     equippedIDName.textContent = sinner.equippedID.idName;
     applyRarity(equippedRarity, sinner.equippedID.rarity);
@@ -276,7 +296,10 @@ sortSelect.addEventListener("change", () => {
     }
 });
 function updateEquipButton() {
-    const isEquipped = currentSinner !== null && currentSinner.equippedID === viewedID;
+    const isEquipped = currentSinner !== null &&
+        viewedID !== null &&
+        currentSinner.equippedID === viewedID &&
+        currentSinner.equippedUptie === effectiveUptie(viewedID, viewedUptie);
     equipID.textContent = isEquipped ? "Equipped" : "Equip ID";
     equipID.disabled = isEquipped;
 }
@@ -322,14 +345,70 @@ function renderSkills(skills) {
         skillGrid.appendChild(section);
     }
 }
+function preloadImage(src) {
+    return new Promise((resolve) => {
+        const probe = new Image();
+        probe.onload = () => resolve();
+        probe.onerror = () => resolve(); // don't hang the switch if a file is missing
+        probe.src = src;
+    });
+}
+const wait = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
+function updateUptieToggle(id) {
+    // Only IDs that have a pre-uptie version have anything to switch between.
+    uptieToggle.hidden = !id.looks.base;
+    for (const option of uptieOptions) {
+        const isActive = option.dataset.uptie === viewedUptie;
+        option.classList.toggle("active", isActive);
+        option.setAttribute("aria-pressed", String(isActive));
+    }
+}
+function playLook(look) {
+    voiceline.src = look.voiceline;
+    void voiceline.play().catch(() => { });
+}
+// Switch the viewer to the other version: the voiceline starts right away, the art cross-fades
+// and the quote fades out and back in with the new text.
+async function switchUptie(uptie) {
+    if (!viewedID || uptie === viewedUptie || !viewedID.looks[uptie]) {
+        return;
+    }
+    const id = viewedID;
+    const look = lookOf(id, uptie);
+    const token = ++swapToken;
+    viewedUptie = uptie;
+    chosenUptie.set(id, uptie);
+    updateUptieToggle(id);
+    updateEquipButton();
+    playLook(look); // inside the click, so the browser allows the audio
+    fullArt.classList.add("is-fading");
+    quoteText.classList.add("is-fading");
+    await Promise.all([preloadImage(look.image), wait(220)]);
+    if (token !== swapToken) {
+        return; // a newer switch took over
+    }
+    fullArt.src = look.image;
+    quoteText.textContent = look.quote;
+    fullArt.classList.remove("is-fading");
+    quoteText.classList.remove("is-fading");
+}
+for (const option of uptieOptions) {
+    option.addEventListener("click", () => {
+        void switchUptie(option.dataset.uptie === "base" ? "base" : "max");
+    });
+}
 // Left: full artwork. Right: name, quote, skill cards, voiceline + equip controls.
 function viewIDDetails(id) {
     viewedID = id;
+    viewedUptie = uptieFor(id);
+    swapToken++; // cancel any switch still in progress for the previous ID
     hideTooltip();
     mainMenu.hidden = true;
     idMenu.hidden = true;
     idViewer.hidden = false;
-    const look = lookOf(id);
+    const look = lookOf(id, viewedUptie);
+    fullArt.classList.remove("is-fading");
+    quoteText.classList.remove("is-fading");
     fullArt.src = look.image;
     fullArt.alt = id.idName;
     idSinnerName.textContent = id.sinner;
@@ -338,7 +417,7 @@ function viewIDDetails(id) {
     quoteText.textContent = look.quote;
     renderSkills(id.skills);
     updateEquipButton();
-    voiceline.src = look.voiceline;
-    void voiceline.play().catch(() => { });
+    updateUptieToggle(id);
+    playLook(look);
 }
 //# sourceMappingURL=main.js.map

@@ -97,10 +97,11 @@
     ]
   },
   {
-    "slug": "heishou-pack-si-branch-adept",
+    "slug": "heishou",
     "name": "Heishou Pack - Si Branch Adept",
     "rarity": 3,
-    "max": { "quote": "???", "placeholder": true },
+    "base": { "quote": "Overnight. My scales split open, and snake venom seeped through and soaked the bedding. ... It seems my next audience with the Heishou-Xianren is due.", "voiceExt": "wav" },
+    "max": { "quote": "Speak fast, before your tongue falls numb. My lord wishes to hear your death poem.", "voiceExt": "wav" },
     "skills": [
       { "slot": "skill1", "name": "Serpent Summons [巳募]", "placeholder": true },
       { "slot": "skill2", "name": "Snake Fang", "placeholder": true },
