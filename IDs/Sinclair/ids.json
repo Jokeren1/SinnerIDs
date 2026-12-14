@@ -168,12 +168,12 @@
     "base": { "quote": "Easy, friend, no need for the sour face. Surely this old soul isn't the only poor, ragged drifter come to leech some liquor at this party.", "voiceExt": "wav" },
     "max": { "quote": "He emerges with a sole liquor bottle in hand, only to fade into the nightly shadow... And so the world has seen fit to name him Night Drifter of the Drunken Palm.", "voiceExt": "wav" },
     "skills": [
-      { "slot": "skill1", "name": "Frontal Swirl [前旋斬]", "placeholder": true },
-      { "slot": "skill2", "name": "Drunklaim [取]", "placeholder": true },
-      { "slot": "skill3", "name": "True Decapitation Deathblow [眞鎭終斬]", "placeholder": true },
-      { "slot": "skill3-2", "name": "Ultimate True Decapitation Deathblow [眞-眞鎭終斬]", "placeholder": true },
-      { "slot": "skill3-3", "name": "Plastered Sleep, Unrestrained Ripples [醉睡浪浪]", "placeholder": true },
-      { "slot": "defense", "name": "Drunken Shadowwalking [醉影步]", "placeholder": true }
+      { "slot": "skill1", "name": "Frontal Swirl [前旋斬]" },
+      { "slot": "skill2", "name": "Drunklaim [取]" },
+      { "slot": "skill3", "name": "True Decapitation Deathblow [眞鎭終斬]" },
+      { "slot": "skill3-2", "name": "Ultimate True Decapitation Deathblow [眞-眞鎭終斬]" },
+      { "slot": "skill3-3", "name": "Plastered Sleep, Unrestrained Ripples [醉睡浪浪]" },
+      { "slot": "defense", "name": "Drunken Shadowwalking [醉影步]" }
     ]
   },
   {

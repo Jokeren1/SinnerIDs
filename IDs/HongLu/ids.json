@@ -15,6 +15,7 @@
     "slug": "fanghunt",
     "name": "Fanghunt Office Fixer",
     "rarity": 2,
+    "base": { "quote": "Bloodfiends are not only vile, they're also very persistent. So~ we should make sure we have everything ready to take them on, right?" },
     "max": { "quote": "Ha ha… How does it feel, getting hunted down by your prey?" },
     "skills": [
       { "slot": "skill1", "name": "Slam" },
@@ -27,6 +28,7 @@
     "slug": "hook",
     "name": "Hook Office Fixer",
     "rarity": 2,
+    "base": { "quote": "Wow~ We can just kill people left and right and get praised in this Office?" },
     "max": { "quote": "I agree, I did good work~ Just bring me some more, and I'll show you what I'm really made of. You will, right?" },
     "skills": [
       { "slot": "skill1", "name": "Track" },
@@ -39,6 +41,7 @@
     "slug": "kurokumo",
     "name": "Kurokumo Clan Wakashu",
     "rarity": 2,
+    "base": { "quote": "I can follow your commands no problem~ Obedience might be a tall order, though~", "voiceExt": "wav" },
     "max": { "quote": "Thank you. Is there anything else you'd like me to fell?", "voiceExt": "wav" },
     "skills": [
       { "slot": "skill1", "name": "Cleave" },
@@ -51,6 +54,7 @@
     "slug": "liu",
     "name": "Liu Assoc, South Section 5",
     "rarity": 2,
+    "base": { "quote": "What do you say we have a drink together? It'll warm you right up~", "voiceExt": "wav" },
     "max": { "quote": "I see~ I was starting to wonder when you'd bring this up~", "voiceExt": "wav" },
     "skills": [
       { "slot": "skill1", "name": "Warm Up" },
@@ -63,6 +67,7 @@
     "slug": "wcorp",
     "name": "W Corp. L2 Cleanup Agent",
     "rarity": 2,
+    "base": { "quote": "Those WARP trains tend to be rather cramped, don't you think?", "voiceExt": "wav" },
     "max": { "quote": "Oh, is this a new lesson? I hope it's about something new for once~", "voiceExt": "wav" },
     "skills": [
       { "slot": "skill1", "name": "Energy Cycle" },
@@ -75,6 +80,7 @@
     "slug": "cinq",
     "name": "Cinq Assoc. East Section 3",
     "rarity": 3,
+    "base": { "quote": "Whoops, just squeezing through~ Oh, please don't let me interrupt you—I'm not here to stand in as proxy for anyone's duel. A bowl of biangbiang noodles over here, please!", "voiceExt": "wav" },
     "max": { "quote": "Okay. Now, the Cinq will be taking over this duel. Hm… Why don't you yield? You might want to decide soon, because you're this close to catching fire, from the collar up.", "voiceExt": "wav" },
     "skills": [
       { "slot": "skill1", "name": "Fa Jin" },
@@ -87,6 +93,7 @@
     "slug": "dieci",
     "name": "Dieci Assoc. South Section 4",
     "rarity": 3,
+    "base": { "quote": "Oho~ So that's how it's written~" },
     "max": { "quote": "Good thinking. Let my key be the guide to your enlightenment." },
     "skills": [
       { "slot": "skill1", "name": "Expend Knowledge" },
@@ -99,6 +106,7 @@
     "slug": "yurodivy",
     "name": "District 20 Yurodivy",
     "rarity": 3,
+    "base": { "quote": "So this is the murder scene? Hmm… What an amateurish finish… They must've been really pressed for time." },
     "max": { "quote": "Okay, let's think. How would I do this, if I was the killer? I just have to slowly think it through, and… … Hehe, I suppose I'll find the truth sooner or later, hm?" },
     "skills": [
       { "slot": "skill1", "name": "Deduction Start" },
@@ -111,6 +119,7 @@
     "slug": "fullstop",
     "name": "Full-Stop Office Rep",
     "rarity": 3,
+    "base": { "quote": "Hold your fire, now. We'll chase them down as soon as we get a clear shot.", "voiceExt": "wav" },
     "max": { "quote": "Three shots to the chest, and… doesn't look like I'll even need to shoot them in the head for good measure.", "voiceExt": "wav" },
     "skills": [
       { "slot": "skill1", "name": "Take the Shot" },
@@ -127,6 +136,7 @@
     "slug": "noir",
     "name": "Haute Couture::Le Noir 3F Public Address Room",
     "rarity": 3,
+    "base": { "quote": "Desire. And to the meaassuuuurrrreeee... Hm... A shame the tape's stretched so thin. That's too bad, it was one of my favorites. Well, not that I'll ever need to broadcast this derelict Voice again.", "voiceExt": "wav" },
     "max": { "quote": "That false Voice has led you astray—I'm afraid I'll have to tuck you under a blanket and give those profaned ears a good cleansing wash.", "voiceExt": "wav" },
     "skills": [
       { "slot": "skill1", "name": "Please Listen to Me" },
@@ -140,6 +150,7 @@
     "slug": "ring",
     "name": "The House of Spiders: The Ring Nursefather",
     "rarity": 3,
+    "base": { "quote": "Let us explore together—the pulsations of your remaining life.", "voiceExt": "wav" },
     "max": { "quote": "Allow me to play the curator for our guests—from kitsch to avant-garde, delving deep into each trend of art movement.", "voiceExt": "wav" },
     "skills": [
       { "slot": "skill1", "name": "Anatomize" },
@@ -156,6 +167,7 @@
     "slug": "kcorp",
     "name": "K Corp. Class 3 Excision Staff",
     "rarity": 3,
+    "base": { "quote": "Hmm... So I need to excise everyone in sight, right?", "voiceExt": "wav" },
     "max": { "quote": "Is it a... deployment order? You'll be calling me more often in the future? That's wonderful~ I've been terribly bored.", "voiceExt": "wav" },
     "skills": [
       { "slot": "skill1", "name": "Impede the Intruder" },
@@ -168,6 +180,7 @@
     "slug": "lord",
     "name": "The Lord of Hongyuan",
     "rarity": 3,
+    "base": { "quote": "So this is what Daguanyuan looks like from the zenith of Hongyuan, huh? Fuhu, then I suppose… … I have need of this pretense no longer.", "voiceExt": "wav" },
     "max": { "quote": "Adepts of each Branch shall heed me: your Lord finds this present circumstance… utterly vexing. Educate them. Teach them what conclusion awaits those who dare wield the blade of rebellion to recalcitrate against their Lord.", "voiceExt": "wav" },
     "skills": [
       { "slot": "skill1", "name": "I Wish to Open the Path" },
@@ -183,6 +196,7 @@
     "slug": "rcorp",
     "name": "R Corp. 4th Pack Reindeer",
     "rarity": 3,
+    "base": { "quote": "Haah… They're sending in the Reindeer team first? Hello, please tell Rabbits and Rhinos to hurry up, or there won't be any grass left to graze on.", "voiceExt": "wav" },
     "max": { "quote": "Don't be anxious… don't be… I have to empty my thoughts to endure this— Agh! Get lost!", "voiceExt": "wav" },
     "skills": [
       { "slot": "skill1", "name": "Energy Strike" },
@@ -195,6 +209,7 @@
     "slug": "scorp",
     "name": "S Corp. Ch'unokkun",
     "rarity": 3,
+    "base": { "quote": "Hehe, haven't I warned you already? Jump as it might, a flea can't escape the hand closing over it~", "voiceExt": "wav" },
     "max": { "quote": "All right, be a nice Nobi and come on out, so I can tie you up like the convict that you are! Let's not keep my Scarlet Bonds waiting, okay?", "voiceExt": "wav" },
     "skills": [
       { "slot": "skill1", "name": "Constricting Ohra Bonds" },
@@ -207,6 +222,7 @@
     "slug": "tingtang",
     "name": "Tingtang Gang Gangleader",
     "rarity": 3,
+    "base": { "quote": "Who chose to bring me here? Think you can handle the consequences?", "voiceExt": "wav" },
     "max": { "quote": "Oh, you're flattering me~ I won't say no to it, though~", "voiceExt": "wav" },
     "skills": [
       { "slot": "skill1", "name": "Throat Slit" },
