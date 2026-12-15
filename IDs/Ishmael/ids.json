@@ -15,6 +15,7 @@
     "slug": "edgar",
     "name": "Edgar Family Butler",
     "rarity": 2,
+    "base": { "quote": "Oh, there's some dust left here. Remember. Our Master has respiratory issues, so… No, I'll do it myself." },
     "max": { "quote": "I am a Butler in the employment of your household. What else could I possibly provide other than the utmost competence? I will clean up every fool who seeks to take advantage of your sickness." },
     "skills": [
       { "slot": "skill1", "name": "Sweeping Redirection" },
@@ -27,6 +28,7 @@
     "slug": "lccb",
     "name": "LCCB Assistant Manager",
     "rarity": 2,
+    "base": { "quote": "Ishmael speaking. Is there anything I can help you with?", "voiceExt": "wav" },
     "max": { "quote": "Ishmael speaking. Is there anything I can help you with?", "voiceExt": "wav" },
     "skills": [
       { "slot": "skill1", "name": "Shove" },
@@ -39,6 +41,7 @@
     "slug": "sloshing",
     "name": "Lobotomy E.G.O::Sloshing",
     "rarity": 2,
+    "base": { "quote": "Haah... Please hold that laughter. Does it look like I wore this because I liked it?", "voiceExt": "wav" },
     "max": { "quote": "Oh, joy... I get recognition for this nonsense... Not sure how I should feel about it.", "voiceExt": "wav" },
     "skills": [
       { "slot": "skill1", "name": "It's Heavy...!" },
@@ -51,6 +54,7 @@
     "slug": "shi",
     "name": "Shi Assoc. South Section 5",
     "rarity": 2,
+    "base": { "quote": "With impeccable swiftness... I will render them silent.", "voiceExt": "wav" },
     "max": { "quote": "I'll repay the favor with my performance, now that it's more reliable and efficient.", "voiceExt": "wav" },
     "skills": [
       { "slot": "skill1", "name": "Flying Sword" },
@@ -63,6 +67,7 @@
     "slug": "family",
     "name": "Family Heirarch Candidate",
     "rarity": 3,
+    "base": { "quote": "No flower ever endures the fall… or so they say. Hongyuan's certainly not changed one bit. Except for its roads, I suppose.", "voiceExt": "wav" },
     "max": { "quote": "Didn't even have the courtesy of showing up to my banquet, but now you're here… at my Nuanxiangwu. Itching for a chance to cut off my head, huh?", "voiceExt": "wav" },
     "skills": [
       { "slot": "skill1", "name": "Crimson Strike" },
@@ -76,6 +81,7 @@
     "slug": "rouge",
     "name": "Haute Couture::Boutique du Rouge",
     "rarity": 3,
+    "base": { "quote": "Have you found an outfit to your liking? *chuckle* Go ahead and see how it feels to the touch. They say you can't appreciate the true value of Rouge fashion until you've laid your fingertips on the material.", "voiceExt": "wav" },
     "max": { "quote": "Don... Desire... The Voice may have faded, but I can't seem to forget it.", "voiceExt": "wav" },
     "skills": [
       { "slot": "skill1", "name": "Ahh... You Can't Hear It, Can You?" },
@@ -89,6 +95,7 @@
     "slug": "middle",
     "name": "The House of Spiders: The Middle Apprentice",
     "rarity": 3,
+    "base": { "quote": "*sigh* C'mon, Mama! I thought I asked you to knock before barging into my room! I mean, it's not like I hate you coming in or anything, just… I was just flipping through some Fixers Monthly pages. … Wanna come read with me and see who our next kill's gonna be, if you're not busy?", "voiceExt": "wav" },
     "max": { "quote": "Nahh, he folded way too quick. Was tryna see every single move he'd flexed about in interviews and video streams—dude looked exactly like that protagonist from City Fighter 3 and all… Ugh, I really should've gotten an autograph before I kicked his ass into the afterlife.", "voiceExt": "wav" },
     "skills": [
       { "slot": "skill1", "name": "Totally Badass Ass-kicking" },
@@ -101,6 +108,7 @@
     "slug": "jeong",
     "name": "Jeong's Office Rep",
     "rarity": 3,
+    "base": { "quote": "You know what they say—sometimes in life, you gotta stop and smell the flowers. Hah, too bad people we deal with often end up pushing daisies.", "voiceExt": "wav" },
     "max": { "quote": "Nope. The card's out in the open... there's no forfeiting once the die is cast. No matter how screwed you are.", "voiceExt": "wav" },
     "skills": [
       { "slot": "skill1", "name": "Tsuru-giri [鶴斬り]" },
@@ -114,6 +122,7 @@
     "slug": "kurokumo",
     "name": "Kurokumo Clan Captain",
     "rarity": 3,
+    "base": { "quote": "I would like to ask you to save business until later. I'd like to clean my blade in peace." },
     "max": { "quote": "My name is Ishmael, thirty-fourth Captain of the Kurokumo Clan… And I accept your Showdown challenge." },
     "skills": [
       { "slot": "skill1", "name": "Clean Up" },
@@ -126,6 +135,7 @@
     "slug": "lcd",
     "name": "LCD OSIR Team",
     "rarity": 3,
+    "base": { "quote": "\"A mass outbreak of Distortion shares a common\"... uh, common... Tsk. I know I read this part in the manual. Common... Ah... It's gone—I can't remember.", "voiceExt": "wav" },
     "max": { "quote": "The winds may wear me down, and the rains may weather me hollow, but the edge of my blade shall never dull. Therefore, I will take up my burden as I am bidden to carry myself. *exhale* LCD On-site Investigative Reasoning Team Ishmael—now commencing Distortion capture as directed.", "voiceExt": "wav" },
     "skills": [
       { "slot": "skill1", "name": "Rending Arts" },
@@ -141,6 +151,7 @@
     "slug": "liu",
     "name": "Liu Assoc. South Section 4",
     "rarity": 3,
+    "base": { "quote": "You called me? Ow, my tongue's burning... Right, how can I help?", "voiceExt": "wav" },
     "max": { "quote": "...I see. I'll get busier, won't I. Well, I'll be training myself to prepare for it.", "voiceExt": "wav" },
     "skills": [
       { "slot": "skill1", "name": "Red Kick" },
@@ -153,6 +164,7 @@
     "slug": "molar",
     "name": "Molar Boatworks Fixer",
     "rarity": 3,
+    "base": { "quote": "Haah, keep your distance. I still have loads of crabs to hunt. Plus... you do NOT want crab guts on you.", "voiceExt": "wav" },
     "max": { "quote": "Hup... I made a few modifications to the crab driver. I might try using this one to get the big guy.", "voiceExt": "wav" },
     "skills": [
       { "slot": "skill1", "name": "Ready to Crush" },
@@ -165,6 +177,7 @@
     "slug": "pequod",
     "name": "The Pequod Captain",
     "rarity": 3,
+    "base": { "quote": "Welcome aboard, greenhorn! You are able-bodied and ready for the voyage, I trust?" },
     "max": { "quote": "Thunder and lightning… Yes, the battle of our lifetimes will soon be upon us! We will hunt the Whale of all evils! Hahahahahaha!" },
     "skills": [
       { "slot": "skill1", "name": "To Me!" },
@@ -177,6 +190,7 @@
     "slug": "rcorp",
     "name": "R Corp. 4th Pack Reindeer",
     "rarity": 3,
+    "base": { "quote": "Huff, let's skip the formalities. What do I need to do?", "voiceExt": "wav" },
     "max": { "quote": "Hngh... Haah, I feel my power has grown more potent... But my headache's gotten worse, too...", "voiceExt": "wav" },
     "skills": [
       { "slot": "skill1", "name": "Mind Strike" },
@@ -189,6 +203,7 @@
     "slug": "zwei",
     "name": "Zwei Assoc. West Section 3",
     "rarity": 3,
+    "base": { "quote": "Zip it and get in line. I'd prefer it if we didn't have to sit through a scolding in the morning assembly." },
     "max": { "quote": "Don't worry. Not even a single arrow will get through as long as I stand between you and your enemies." },
     "skills": [
       { "slot": "skill1", "name": "Zwei Knight's Greatsword Form" },
