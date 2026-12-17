@@ -15,6 +15,7 @@
     "slug": "bl",
     "name": "Blade Lineage Salsu",
     "rarity": 2,
+    "base": { "quote": "I've followed the flow to this place, and I'll cut down all that impedes it.", "voiceExt": "wav" },
     "max": { "quote": "If you so wish... I shall serve you.", "voiceExt": "wav" },
     "skills": [
       { "slot": "skill1", "name": "Draw of the Sword" },
@@ -27,6 +28,7 @@
     "slug": "cinq",
     "name": "Cinq Assoc. South Section 4",
     "rarity": 2,
+    "base": { "quote": "Now, accept the duel. Or flee like the dirty coward you are." },
     "max": { "quote": "Yes, it is an honor to be acknowledged by you. I will not disappoint." },
     "skills": [
       { "slot": "skill1", "name": "Marche" },
@@ -39,6 +41,7 @@
     "slug": "gcorp",
     "name": "G Corp. Head Manager",
     "rarity": 2,
+    "base": { "quote": "As of this moment, anyone who frowns at me will be dishonorably discharged.", "voiceExt": "wav" },
     "max": { "quote": "Salutations. I shall do my utmost to serve.", "voiceExt": "wav" },
     "skills": [
       { "slot": "skill1", "name": "Order" },
@@ -51,6 +54,7 @@
     "slug": "ring",
     "name": "The Ring Pointillist Student",
     "rarity": 2,
+    "base": { "quote": "You're getting an 'F', end of story. No, I don't accept appeals." },
     "max": { "quote": "Do you understand the allure of contours of light and shadow? The beauty born from countless collections of dots? No? Then allow me to enlighten you." },
     "skills": [
       { "slot": "skill1", "name": "Dotting" },
@@ -63,6 +67,7 @@
     "slug": "barber",
     "name": "The Barber of La Manchaland",
     "rarity": 3,
+    "base": { "quote": "Welcome. I'll show you what it means to really 'dress up'… You may look forward to it." },
     "max": { "quote": "How are the preparations for the Parade going? Costumes? Stage prop? Haah… you lazy bums. I will take over the final review of the preparations!" },
     "skills": [
       { "slot": "skill1", "name": "Sewing" },
@@ -75,6 +80,7 @@
     "slug": "heishou",
     "name": "Heishou Pack - Mao Branch",
     "rarity": 3,
+    "base": { "quote": "The hare has no name. I am nothing but an animal lurking in the shadows.", "voiceExt": "wav" },
     "max": { "quote": "Your foe has been eliminated. To where must I hop next?", "voiceExt": "wav" },
     "skills": [
       { "slot": "skill1", "name": "Blinkstep" },
@@ -87,6 +93,7 @@
     "slug": "middle",
     "name": "The House of Spiders: The Middle Nursefather",
     "rarity": 3,
+    "base": { "quote": "Kiddo, remember what Mama told you? You ever find anything you don't like, you can talk to me about it!", "voiceExt": "wav" },
     "max": { "quote": "... Good girl!", "voiceExt": "wav" },
     "skills": [
       { "slot": "skill1", "name": "Stomping" },
@@ -115,6 +122,7 @@
     "slug": "lca",
     "name": "LCA Udjat Vanguard Team 3 Leader",
     "rarity": 3,
+    "base": { "quote": "EM interceptor… faulty. Emergency shielding alloy… faulty. Rifle pressure regulator… hah. Faulty.", "voiceExt": "wav" },
     "max": { "quote": "Udjat Khamsa, Sitta, maneuver to our left with me. Udjat Talata, Ashara, circumnavigate the building to its back entrance. Remaining units, hold this position. Maintain pressure at will on the target.", "voiceExt": "wav" },
     "skills": [
       { "slot": "skill1", "name": "Khopesh Swordplay" },
@@ -127,6 +135,7 @@
     "slug": "magic",
     "name": "Lobotomy E.G.O::Magic Bullet",
     "rarity": 3,
+    "base": { "quote": "Don't step into my line of fire. Unless you'd like to be made a target of the Devil's Bullet, that is.", "voiceExt": "wav" },
     "max": { "quote": "I remember the day when it offered me the contract.", "voiceExt": "wav" },
     "skills": [
       { "slot": "skill1", "name": "Ignition" },
@@ -139,6 +148,7 @@
     "slug": "molar",
     "name": "Molar Office Fixer",
     "rarity": 3,
+    "base": { "quote": "Ah... What is it? Slowly, I've got a hell of a hangover.", "voiceExt": "wav" },
     "max": { "quote": "Do I really need to get involved in this...? But since you're asking nicely, sure.", "voiceExt": "wav" },
     "skills": [
       { "slot": "skill1", "name": "Wait Up!" },
@@ -151,6 +161,7 @@
     "slug": "seven",
     "name": "Seven Assoc. South Section 6 Director",
     "rarity": 3,
+    "base": { "quote": "Hm, it's Outis. What brings you here?", "voiceExt": "wav" },
     "max": { "quote": "This means more fieldwork for me, doesn't it... Well, fine. I won't turn down additional experience.", "voiceExt": "wav" },
     "skills": [
       { "slot": "skill1", "name": "Predictive Analysis" },
@@ -163,6 +174,7 @@
     "slug": "tcorp",
     "name": "T Corp. Class 3 VDCU Staff",
     "rarity": 3,
+    "base": { "quote": "You have thirty-one T Corp. central clock tower seconds to present your defense. No additional time will be allocated.", "voiceExt": "wav" },
     "max": { "quote": "You made me drop my hat… impressive. T-3 Repossessor Model - Mace, engage max activation.", "voiceExt": "wav" },
     "skills": [
       { "slot": "skill1", "name": "Prepare to Collect" },
@@ -175,6 +187,7 @@
     "slug": "wcorp",
     "name": "W Corp. L3 Cleanup Captain",
     "rarity": 3,
+    "base": { "quote": "Commencing train cleanup mission. Let's bring those passengers back to their seats." },
     "max": { "quote": "The homeward journey is…! Agh… it's still tumultuous." },
     "skills": [
       { "slot": "skill1", "name": "Ripple" },
@@ -187,6 +200,7 @@
     "slug": "wedge",
     "name": "Wedge Office Rep",
     "rarity": 3,
+    "base": { "quote": "That old friend left me with quite the troublesome little fellow...", "voiceExt": "wav" },
     "max": { "quote": "Rather generous with your intel, aren't you? An unwise habit when facing a hunter of the City. There are no more possible scenarios left to calculate—just a swift, sure thrust to stab you through.", "voiceExt": "wav" },
     "skills": [
       { "slot": "skill1", "name": "High-speed Stabbing" },
@@ -203,6 +217,7 @@
     "slug": "butler",
     "name": "Wuthering Heights Chief Butler",
     "rarity": 3,
+    "base": { "quote": "Did you make sure to clean the dirt from your boots? I implore you to not touch a single thing, even furniture, in this manor without my explicit permission.", "voiceExt": "wav" },
     "max": { "quote": "Ah, a gift from the Mistress of the manor. I most graciously accept her offering.", "voiceExt": "wav" },
     "skills": [
       { "slot": "skill1", "name": "Knocking" },
