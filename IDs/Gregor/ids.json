@@ -15,6 +15,7 @@
     "slug": "kurokumo",
     "name": "Kurokumo Clan Captain",
     "rarity": 2,
+    "base": { "quote": "Man, this is some good wine~ Anotha bottle, please... Heheheh." },
     "max": { "quote": "Hooah... My mind's clearer than ever, man. And with this delicious cig... I'd say I'm in peak physical shape... to wreck shop." },
     "skills": [
       { "slot": "skill1", "name": "Lenticular Rend" },
@@ -27,6 +28,7 @@
     "slug": "liu",
     "name": "Liu Assoc. South Section 6",
     "rarity": 2,
+    "base": { "quote": "Say, Manager Bud, you like fireworks?", "voiceExt": "wav" },
     "max": { "quote": "C'mon, I don't need all this. You're pressuring me into working harder." },
     "skills": [
       { "slot": "skill1", "name": "Single-point Stab" },
@@ -39,6 +41,7 @@
     "slug": "rb",
     "name": "R.B. Sous-chef",
     "rarity": 2,
+    "base": { "quote": "Got some good meat for me...?", "voiceExt": "wav" },
     "max": { "quote": "Me...? Ha, guess you do know who the real chef is here, huh...?" },
     "skills": [
       { "slot": "skill1", "name": "Keep It Fresh" },
@@ -51,6 +54,7 @@
     "slug": "rosespanner",
     "name": "Rosespanner Workshop Fixer",
     "rarity": 2,
+    "base": { "quote": "Yeah, hey there, nice to meet you... Got a screw to spare?", "voiceExt": "wav" },
     "max": { "quote": "Oh, erm... I wasn't planning to stay here for long... You gonna take the responsibility?", "voiceExt": "wav" },
     "skills": [
       { "slot": "skill1", "name": "Rev Up" },
@@ -63,6 +67,7 @@
     "slug": "dawn",
     "name": "Dawn Office Rep",
     "rarity": 3,
+    "base": { "quote": "Ooh… Is that Ssanghwa-cha I smell? It's got a strong aroma and taste today, I like it. Look at that, the egg yolk's sitting right in the center again—very nice.", "voiceExt": "wav" },
     "max": { "quote": "... *puff* Well, I hope you weren't looking forward to a peaceful end after imbruing your hands in so much blood. Gird your loins, rookie. It's about to get real.", "artExt": "png", "portraitExt": "png", "voiceExt": "wav" },
     "skills": [
       { "slot": "skill1", "name": "Flash of Sunup" },
@@ -77,6 +82,7 @@
     "slug": "edgar",
     "name": "Edgar Family Heir",
     "rarity": 3,
+    "base": { "quote": "Are you here to join the hunt for that bastard as well? Or are you merely here to… take in this desolation?", "voiceExt": "mp3" },
     "max": { "quote": "Yes… it's about time I sharpened the blade of my sword.", "voiceExt": "mp3" },
     "skills": [
       { "slot": "skill1", "name": "Sabre Slash" },
@@ -89,6 +95,7 @@
     "slug": "firefist",
     "name": "Firefist Office Survivor",
     "rarity": 3,
+    "base": { "quote": "They're… all from our Office. Firefist Office.", "voiceExt": "wav" },
     "max": { "quote": "It's a cold, cold City, bud… Let's at least have the decency to serve revenge piping hot.", "voiceExt": "wav" },
     "skills": [
       { "slot": "skill1", "name": "Flamethrow" },
@@ -101,6 +108,7 @@
     "slug": "gcorp",
     "name": "G Corp. Manager Corporal",
     "rarity": 3,
+    "base": { "quote": "Employee Gregor, reporting for duty! It's an honor to join your mission, Manager!", "voiceExt": "wav" },
     "max": { "quote": "Salutations! I'll continue to aid you to the best of my ability, Manager!", "voiceExt": "wav" },
     "skills": [
       { "slot": "skill1", "name": "Hack" },
@@ -113,6 +121,7 @@
     "slug": "rouge",
     "name": "Haute Couture::Le Riyge B2F Skein Nest",
     "rarity": 3,
+    "base": { "quote": "Here for some thread? All right, then tell me what you're here for—let's see what color your desires and longings have. If it's a shade I can admire, well... I might just let you have some.", "voiceExt": "wav" },
     "max": { "quote": "Right, our wants have crossed threads, eh? And there's only one way... to align them. One desire must be swallowed to make room for the other.", "voiceExt": "wav" },
     "skills": [
       { "slot": "skill1", "name": "Pulsating Thread" },
@@ -127,6 +136,7 @@
     "slug": "heishou",
     "name": "Heishou Pack - Si Branch",
     "rarity": 3,
+    "base": { "quote": "This is pretty much a human arm alright. I thought they were replacing both of my arms with actual snakes.", "voiceExt": "wav" },
     "max": { "quote": "Hey, no point in looking around for a way out. I'm all coiled up now, ready to strike. You're not getting out of this.", "voiceExt": "wav" },
     "skills": [
       { "slot": "skill1", "name": "Snake Fang" },
@@ -139,6 +149,7 @@
     "slug": "lce",
     "name": "LCE E.G.O::AEDD",
     "rarity": 3,
+    "base": { "quote": "Alright, let me welcome you to our humble research team. Take this—I lost a bet today, so I've got to buy everyone a cup of joe.", "voiceExt": "wav" },
     "max": { "quote": "Activating structural analyzer... Mm. It's operational. Alright, drill that shape into your heads, because if I flip a tail with the Monolith... this may very well be what I become.Take a good look at the vulnerabilities now, so you can take me out in one fell swoop later. Got it?", "voiceExt": "wav" },
     "skills": [
       { "slot": "skill1", "name": "Electric Release" },
@@ -152,6 +163,7 @@
     "slug": "lamp",
     "name": "Lobotomy E.G.O::Lamp",
     "rarity": 3,
+    "base": { "quote": "Despite the popular sentiment, \"next time, some other time\" rarely do come around. So this time, I'm going to do something about it. Overdue regrets leave behind only that… hideous emotion, after all.", "voiceExt": "wav" },
     "max": { "quote": "I can see everything with utter clarity, no matter the distance—things I couldn't see before, things that were shrouded in shadows. … That's enough testing. It's obvious that I have enough aptitude to wield both this E.G.O and the Gift at the same time.", "voiceExt": "wav" },
     "skills": [
       { "slot": "skill1", "name": "Intense Stare: Zero Range" },
@@ -164,6 +176,7 @@
     "slug": "night",
     "name": "Night Awls Capitano",
     "rarity": 3,
+    "base": { "quote": "Gotta leave this alley for good once the rain lets up. *puff* I don't intend on getting whacked just yet.", "voiceExt": "wav" },
     "max": { "quote": "The Index, W Corp., Shi Association... They're using all kinds of techniques, just as I've heard. Still, whoever you're up against, there's always a gap to strike through. There's still hope... We might just come out of this alive yet.", "voiceExt": "wav" },
     "skills": [
       { "slot": "skill1", "name": "Gap Attack" },
@@ -178,6 +191,7 @@
     "slug": "priest",
     "name": "The Priest of La Manchaland",
     "rarity": 3,
+    "base": { "quote": "Though I may forgive them in Father's stead… he will not find the same clemency within him for my absolution." },
     "max": { "quote": "Though this shame may be masked… the thirst underneath its surface won't leave me alone." },
     "skills": [
       { "slot": "skill1", "name": "Sacrifice for the Family" },
@@ -190,6 +204,7 @@
     "slug": "twinhook",
     "name": "Twinhook Pirates First Mate",
     "rarity": 3,
+    "base": { "quote": "Hooh... Yeah, that's me. The first mate of the Twinhook Pirates. What, want an autograph?" },
     "max": { "quote": "You wanna work together? Hmm~ Well, sure, I think you'll do. Well, then... let's make this work." },
     "skills": [
       { "slot": "skill1", "name": "Negotiation Start" },
@@ -202,6 +217,7 @@
     "slug": "zwei",
     "name": "Zwei Assoc. South Section 4",
     "rarity": 3,
+    "base": { "quote": "Ah! Hey, our client buddy, pal... Any chance I could borrow a light?", "voiceExt": "wav" },
     "max": { "quote": "My time to shine, huh? Let me be your shield!", "voiceExt": "wav" },
     "skills": [
       { "slot": "skill1", "name": "Standoff" },
