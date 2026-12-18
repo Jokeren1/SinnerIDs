@@ -33,6 +33,7 @@ export interface SinnerID {
     idName: string;
     rarity: Rarity;
     released?: string;  // ISO date, e.g. "2024-03-28"
+    season?: number;    // e.g. 3 for Season 3
     looks: { max: Look; base?: Look };
     skills: Skill[];
     passives: Passive[];
@@ -66,6 +67,7 @@ export interface IDRecord {
     name: string;
     rarity: 1 | 2 | 3;
     released?: string;
+    season?: number;
     max: LookRecord;
     base?: LookRecord;  // pre-uptie version, add when you have it
     skills: SkillRecord[];

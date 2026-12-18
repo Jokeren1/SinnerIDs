@@ -65,6 +65,9 @@ export function buildSinnerID(sinner, rec) {
     if (rec.released) {
         id.released = rec.released;
     }
+    if (rec.season !== undefined) {
+        id.season = rec.season;
+    }
     return id;
 }
 /** readJson fetches/reads a JSON file by path, e.g. "IDs/sinners.json". */

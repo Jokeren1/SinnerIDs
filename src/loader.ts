@@ -83,6 +83,9 @@ export function buildSinnerID(sinner: SinnerRecord, rec: IDRecord): SinnerID {
     if (rec.released) {
         id.released = rec.released;
     }
+    if (rec.season !== undefined) {
+        id.season = rec.season;
+    }
     return id;
 }
 

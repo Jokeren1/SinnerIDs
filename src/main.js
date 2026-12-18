@@ -15,6 +15,7 @@ const equippedRarity = document.getElementById("equippedRarity");
 const fullArt = document.getElementById("FullArt");
 const idSinnerName = document.getElementById("idSinnerName");
 const idRarity = document.getElementById("idRarity");
+const idSeason = document.getElementById("idSeason");
 const idNameText = document.getElementById("idNameText");
 const quoteText = document.getElementById("quoteText");
 const skillGrid = document.getElementById("skillGrid");
@@ -207,11 +208,21 @@ function renderIDMenu(sinner) {
     equippedIDPortrait.alt = sinner.equippedID.idName;
     equippedIDName.textContent = sinner.equippedID.idName;
     applyRarity(equippedRarity, sinner.equippedID.rarity);
+    refreshSortOptions(sinner);
     renderIDGrid(sinner);
 }
-// Applies the current rarity filter and sort order. "Default" keeps the order in data.ts
-// (Ø, then ØØ, then ØØØ, alphabetical within each tier). A "release" mode can be added once
-// IDs have a release date.
+// Compares two optional values. IDs that don't have the data yet always go last, in either direction.
+function compareOptional(a, b, direction) {
+    if (a === undefined && b === undefined)
+        return 0;
+    if (a === undefined)
+        return 1;
+    if (b === undefined)
+        return -1;
+    return a === b ? 0 : (a < b ? -1 : 1) * direction;
+}
+// Applies the current rarity filter and sort order. "Default" keeps the order in the data files.
+// Whenever two IDs tie, the one earlier in the data files comes first.
 function getVisibleIDs(sinner) {
     const indexed = sinner.ids.map((id, index) => ({ id, index }));
     const filtered = indexed.filter(({ id }) => rarityFilter === "all" || id.rarity.length === rarityFilter);
@@ -223,11 +234,46 @@ function getVisibleIDs(sinner) {
                 return b.id.rarity.length - a.id.rarity.length || a.index - b.index;
             case "rarity-asc":
                 return a.id.rarity.length - b.id.rarity.length || a.index - b.index;
+            case "release-new":
+            case "release-old": {
+                const direction = sortMode === "release-new" ? -1 : 1;
+                return compareOptional(a.id.released, b.id.released, direction) || a.index - b.index;
+            }
+            case "season-new":
+            case "season-old": {
+                // within a season, order by release date in the same direction
+                const direction = sortMode === "season-new" ? -1 : 1;
+                return compareOptional(a.id.season, b.id.season, direction)
+                    || compareOptional(a.id.released, b.id.released, direction)
+                    || a.index - b.index;
+            }
             default:
                 return a.index - b.index;
         }
     });
     return filtered.map(({ id }) => id);
+}
+// Release / season sorting only makes sense once this sinner's IDs have that data, so grey those options out until then.
+const sortOptions = [...sortSelect.options];
+for (const option of sortOptions) {
+    option.dataset.label = option.textContent ?? "";
+}
+function refreshSortOptions(sinner) {
+    const available = {
+        released: sinner.ids.some((id) => id.released !== undefined),
+        season: sinner.ids.some((id) => id.season !== undefined),
+    };
+    for (const option of sortOptions) {
+        const needs = option.dataset.needs;
+        const missing = needs !== undefined && !available[needs];
+        option.disabled = missing;
+        option.textContent = missing ? `${option.dataset.label} – no data yet` : (option.dataset.label ?? "");
+    }
+    const current = sortOptions.find((option) => option.value === sortMode);
+    if (current?.disabled) {
+        sortMode = "default"; // the chosen sort has no data for this sinner
+    }
+    sortSelect.value = sortMode;
 }
 function renderIDGrid(sinner) {
     const visibleIDs = getVisibleIDs(sinner);
@@ -413,6 +459,8 @@ function viewIDDetails(id) {
     fullArt.alt = id.idName;
     idSinnerName.textContent = id.sinner;
     applyRarity(idRarity, id.rarity);
+    idSeason.hidden = id.season === undefined;
+    idSeason.textContent = id.season === undefined ? "" : `Season ${id.season}`;
     idNameText.textContent = id.idName;
     quoteText.textContent = look.quote;
     renderSkills(id.skills);
