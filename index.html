@@ -54,6 +54,10 @@
                         <span id="idCount" class="id-count"></span>
                         <select id="sortSelect" class="sort-select" aria-label="Sort identities">
                             <option value="default">Default order</option>
+                            <option value="release-new" data-needs="released">Release date (newest first)</option>
+                            <option value="release-old" data-needs="released">Release date (oldest first)</option>
+                            <option value="season-new" data-needs="season">Season (newest first)</option>
+                            <option value="season-old" data-needs="season">Season (oldest first)</option>
                             <option value="name">Name (A&ndash;Z)</option>
                             <option value="rarity-desc">Rarity (high &rarr; low)</option>
                             <option value="rarity-asc">Rarity (low &rarr; high)</option>
@@ -74,12 +78,19 @@
         <div class="id-viewer-layout">
             <figure class="full-art-panel">
                 <img id="FullArt" src="" alt="">
+
+                <!-- Shown only for IDs that have a pre-uptie version -->
+                <div id="uptieToggle" class="uptie-toggle" role="group" aria-label="Choose version" hidden>
+                    <button class="uptie-option" data-uptie="base" aria-pressed="false">Pre-Uptie</button>
+                    <button class="uptie-option" data-uptie="max" aria-pressed="false">Max Uptie</button>
+                </div>
             </figure>
 
             <section class="id-info-panel">
                 <div class="id-meta">
                     <span id="idSinnerName" class="id-sinner"></span>
                     <span id="idRarity" class="rarity-badge"></span>
+                    <span id="idSeason" class="id-season" hidden></span>
                 </div>
                 <h1 id="idNameText" class="id-name"></h1>
 

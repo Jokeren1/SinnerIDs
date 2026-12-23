@@ -1,0 +1,6 @@
+Things to add in future:
+    - Passives
+    - Voiceline to play when equipping an ID 
+    
+TODO:
+    

@@ -1,18 +1,6 @@
-import { yiSangIDs, faustIDs, donIDs, ryoshuIDs, meursaultIDs, hongLuIDs, heathcliffIDs, ishmaelIDs, rodionIDs, sinclairIDs, outisIDs, gregorIDs } from "./data.js";
-const sinners = [
-    { name: "Yi Sang", portrait: "IDs/YiSang/Portraits/LCB_Yi_Sang.jpg", ids: yiSangIDs, equippedID: yiSangIDs[0] },
-    { name: "Faust", portrait: "IDs/Faust/Portraits/LCB_Faust.jpg", ids: faustIDs, equippedID: faustIDs[0] },
-    { name: "Don Quixote", portrait: "IDs/Don/Portraits/LCB_Don.jpg", ids: donIDs, equippedID: donIDs[0] },
-    { name: "Ryoshu", portrait: "IDs/Ryoshu/Portraits/LCB_Ryoshu.jpg", ids: ryoshuIDs, equippedID: ryoshuIDs[0] },
-    { name: "Meursault", portrait: "IDs/Meursault/Portraits/LCB_Meursault.jpg", ids: meursaultIDs, equippedID: meursaultIDs[0] },
-    { name: "Hong Lu", portrait: "IDs/HongLu/Portraits/LCB_HongLu.jpg", ids: hongLuIDs, equippedID: hongLuIDs[0] },
-    { name: "Heathcliff", portrait: "IDs/Heathcliff/Portraits/LCB_Heathcliff.jpg", ids: heathcliffIDs, equippedID: heathcliffIDs[0] },
-    { name: "Ishmael", portrait: "IDs/Ishmael/Portraits/LCB_Ishmael.jpg", ids: ishmaelIDs, equippedID: ishmaelIDs[0] },
-    { name: "Rodion", portrait: "IDs/Rodion/Portraits/LCB_Rodion.jpg", ids: rodionIDs, equippedID: rodionIDs[0] },
-    { name: "Sinclair", portrait: "IDs/Sinclair/Portraits/LCB_Sinclair.jpg", ids: sinclairIDs, equippedID: sinclairIDs[0] },
-    { name: "Outis", portrait: "IDs/Outis/Portraits/LCB_Outis.jpg", ids: outisIDs, equippedID: outisIDs[0] },
-    { name: "Gregor", portrait: "IDs/Gregor/Portraits/LCB_Gregor.jpg", ids: gregorIDs, equippedID: gregorIDs[0] }
-];
+import { loadSinners } from "./loader.js";
+// Filled from IDs/sinners.json + IDs/<Sinner>/ids.json (see loadData below).
+let sinners = [];
 const sinnerGrid = document.getElementById("sinnerGrid");
 const mainMenu = document.getElementById("mainMenu");
 const idMenu = document.getElementById("idMenu");
@@ -27,6 +15,7 @@ const equippedRarity = document.getElementById("equippedRarity");
 const fullArt = document.getElementById("FullArt");
 const idSinnerName = document.getElementById("idSinnerName");
 const idRarity = document.getElementById("idRarity");
+const idSeason = document.getElementById("idSeason");
 const idNameText = document.getElementById("idNameText");
 const quoteText = document.getElementById("quoteText");
 const skillGrid = document.getElementById("skillGrid");
@@ -34,12 +23,34 @@ const voiceline = document.getElementById("voiceline");
 const playVoiceline = document.getElementById("playVoiceline");
 const stopVoiceline = document.getElementById("stopVoiceline");
 const equipID = document.getElementById("equipID");
+const uptieToggle = document.getElementById("uptieToggle");
+const uptieOptions = uptieToggle.querySelectorAll(".uptie-option");
 const filterChips = document.querySelectorAll(".filter-chip");
 const sortSelect = document.getElementById("sortSelect");
 const idCount = document.getElementById("idCount");
+// Every ID can have a pre-uptie ("base") and a max-uptie ("max") version. Pre-uptie is what's shown
+// by default (menus and when an ID is first opened); IDs without one just show max.
+function defaultUptie(id) {
+    return id.looks.base ? "base" : "max";
+}
+// The version chosen with the switch on the ID page is remembered per ID (until the page is reloaded),
+// so the ID list shows, and re-opening the ID starts on, whichever version you last picked.
+const chosenUptie = new Map();
+function uptieFor(id) {
+    return chosenUptie.get(id) ?? defaultUptie(id);
+}
+/** "base" only counts if the ID really has a pre-uptie version; otherwise it's max. */
+function effectiveUptie(id, uptie) {
+    return id.looks[uptie] ? uptie : "max";
+}
+function lookOf(id, uptie = uptieFor(id)) {
+    return id.looks[uptie] ?? id.looks.max;
+}
 // The sinner whose ID menu is open, and the ID currently shown in the viewer.
 let currentSinner = null;
 let viewedID = null;
+let viewedUptie = "max";
+let swapToken = 0; // lets a newer switch cancel an older one that is still fading
 let rarityFilter = "all";
 let sortMode = "default";
 /* ---------- Tooltips ----------
@@ -126,6 +137,7 @@ equipID.addEventListener("click", () => {
         return;
     }
     currentSinner.equippedID = viewedID;
+    currentSinner.equippedUptie = effectiveUptie(viewedID, viewedUptie);
     updateEquipButton();
     loadMainMenu();
     console.log(`Equipped ID: ${viewedID.idName}`);
@@ -138,7 +150,7 @@ function createSinnerCard(sinner) {
     portrait.className = "sinner-portrait";
     const image = document.createElement("img");
     // Shows the sinner's currently equipped ID, so equipping updates this card.
-    image.src = sinner.equippedID.portrait;
+    image.src = lookOf(sinner.equippedID, sinner.equippedUptie).portrait;
     image.alt = sinner.name;
     portrait.appendChild(image);
     const name = document.createElement("p");
@@ -157,7 +169,29 @@ function loadMainMenu() {
         sinnerGrid.appendChild(card);
     }
 }
-loadMainMenu();
+async function fetchJson(path) {
+    const response = await fetch(path);
+    if (!response.ok) {
+        throw new Error(`${path}: ${response.status} ${response.statusText}`);
+    }
+    return response.json();
+}
+async function loadData() {
+    try {
+        const loaded = await loadSinners(fetchJson);
+        sinners = loaded.map((s) => {
+            const first = s.ids[0];
+            return { name: s.name, ids: s.ids, equippedID: first, equippedUptie: defaultUptie(first) };
+        });
+    }
+    catch (error) {
+        console.error(error);
+        sinnerGrid.textContent = "Couldn't load the identity data. Open the site through a local web server and check the console.";
+        return;
+    }
+    loadMainMenu();
+}
+await loadData();
 function openIDMenu(sinner) {
     console.log(`Opening ID menu for ${sinner.name}`);
     currentSinner = sinner;
@@ -170,15 +204,25 @@ function openIDMenu(sinner) {
 // Left: the sinner's equipped ID. Right: filter/sort bar and a grid of equally sized portraits.
 function renderIDMenu(sinner) {
     selectedSinnerName.textContent = sinner.name;
-    equippedIDPortrait.src = sinner.equippedID.portrait;
+    equippedIDPortrait.src = lookOf(sinner.equippedID, sinner.equippedUptie).portrait;
     equippedIDPortrait.alt = sinner.equippedID.idName;
     equippedIDName.textContent = sinner.equippedID.idName;
     applyRarity(equippedRarity, sinner.equippedID.rarity);
+    refreshSortOptions(sinner);
     renderIDGrid(sinner);
 }
-// Applies the current rarity filter and sort order. "Default" keeps the order in data.ts
-// (Ø, then ØØ, then ØØØ, alphabetical within each tier). A "release" mode can be added once
-// IDs have a release date.
+// Compares two optional values. IDs that don't have the data yet always go last, in either direction.
+function compareOptional(a, b, direction) {
+    if (a === undefined && b === undefined)
+        return 0;
+    if (a === undefined)
+        return 1;
+    if (b === undefined)
+        return -1;
+    return a === b ? 0 : (a < b ? -1 : 1) * direction;
+}
+// Applies the current rarity filter and sort order. "Default" keeps the order in the data files.
+// Whenever two IDs tie, the one earlier in the data files comes first.
 function getVisibleIDs(sinner) {
     const indexed = sinner.ids.map((id, index) => ({ id, index }));
     const filtered = indexed.filter(({ id }) => rarityFilter === "all" || id.rarity.length === rarityFilter);
@@ -190,11 +234,46 @@ function getVisibleIDs(sinner) {
                 return b.id.rarity.length - a.id.rarity.length || a.index - b.index;
             case "rarity-asc":
                 return a.id.rarity.length - b.id.rarity.length || a.index - b.index;
+            case "release-new":
+            case "release-old": {
+                const direction = sortMode === "release-new" ? -1 : 1;
+                return compareOptional(a.id.released, b.id.released, direction) || a.index - b.index;
+            }
+            case "season-new":
+            case "season-old": {
+                // within a season, order by release date in the same direction
+                const direction = sortMode === "season-new" ? -1 : 1;
+                return compareOptional(a.id.season, b.id.season, direction)
+                    || compareOptional(a.id.released, b.id.released, direction)
+                    || a.index - b.index;
+            }
             default:
                 return a.index - b.index;
         }
     });
     return filtered.map(({ id }) => id);
+}
+// Release / season sorting only makes sense once this sinner's IDs have that data, so grey those options out until then.
+const sortOptions = [...sortSelect.options];
+for (const option of sortOptions) {
+    option.dataset.label = option.textContent ?? "";
+}
+function refreshSortOptions(sinner) {
+    const available = {
+        released: sinner.ids.some((id) => id.released !== undefined),
+        season: sinner.ids.some((id) => id.season !== undefined),
+    };
+    for (const option of sortOptions) {
+        const needs = option.dataset.needs;
+        const missing = needs !== undefined && !available[needs];
+        option.disabled = missing;
+        option.textContent = missing ? `${option.dataset.label} – no data yet` : (option.dataset.label ?? "");
+    }
+    const current = sortOptions.find((option) => option.value === sortMode);
+    if (current?.disabled) {
+        sortMode = "default"; // the chosen sort has no data for this sinner
+    }
+    sortSelect.value = sortMode;
 }
 function renderIDGrid(sinner) {
     const visibleIDs = getVisibleIDs(sinner);
@@ -219,7 +298,7 @@ function renderIDGrid(sinner) {
             card.classList.add("equipped");
         }
         const image = document.createElement("img");
-        image.src = id.portrait;
+        image.src = lookOf(id).portrait;
         image.alt = id.idName;
         // Name that slides up over the portrait on hover / keyboard focus.
         const nameTag = document.createElement("span");
@@ -263,15 +342,16 @@ sortSelect.addEventListener("change", () => {
     }
 });
 function updateEquipButton() {
-    const isEquipped = currentSinner !== null && currentSinner.equippedID === viewedID;
+    const isEquipped = currentSinner !== null &&
+        viewedID !== null &&
+        currentSinner.equippedID === viewedID &&
+        currentSinner.equippedUptie === effectiveUptie(viewedID, viewedUptie);
     equipID.textContent = isEquipped ? "Equipped" : "Equip ID";
     equipID.disabled = isEquipped;
 }
 /* ---------- Skills ----------
-   Skills are grouped by their skillNum: "Defense..." goes under Defense, "Passive..." under
-   Passives (none in the data yet), and everything else is an attack skill. */
-const isDefenseSkill = (skill) => skill.skillNum.toLowerCase().startsWith("defense");
-const isPassiveSkill = (skill) => skill.skillNum.toLowerCase().startsWith("passive");
+   Skills are grouped by their kind (derived from the slot name in the data):
+   "defense..." -> Defense, "passive..." -> Passives, everything else -> Attack Skills. */
 function createSkillCard(skill) {
     const skillCard = document.createElement("div");
     skillCard.className = "skill-card";
@@ -288,9 +368,9 @@ function createSkillCard(skill) {
 function renderSkills(skills) {
     skillGrid.innerHTML = "";
     const groups = [
-        { label: "Attack Skills", skills: skills.filter((s) => !isDefenseSkill(s) && !isPassiveSkill(s)) },
-        { label: "Defense", skills: skills.filter(isDefenseSkill) },
-        { label: "Passives", skills: skills.filter(isPassiveSkill) }
+        { label: "Attack Skills", skills: skills.filter((s) => s.kind === "attack") },
+        { label: "Defense", skills: skills.filter((s) => s.kind === "defense") },
+        { label: "Passives", skills: skills.filter((s) => s.kind === "passive") }
     ];
     for (const group of groups) {
         if (group.skills.length === 0) {
@@ -311,22 +391,81 @@ function renderSkills(skills) {
         skillGrid.appendChild(section);
     }
 }
+function preloadImage(src) {
+    return new Promise((resolve) => {
+        const probe = new Image();
+        probe.onload = () => resolve();
+        probe.onerror = () => resolve(); // don't hang the switch if a file is missing
+        probe.src = src;
+    });
+}
+const wait = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
+function updateUptieToggle(id) {
+    // Only IDs that have a pre-uptie version have anything to switch between.
+    uptieToggle.hidden = !id.looks.base;
+    for (const option of uptieOptions) {
+        const isActive = option.dataset.uptie === viewedUptie;
+        option.classList.toggle("active", isActive);
+        option.setAttribute("aria-pressed", String(isActive));
+    }
+}
+function playLook(look) {
+    voiceline.src = look.voiceline;
+    void voiceline.play().catch(() => { });
+}
+// Switch the viewer to the other version: the voiceline starts right away, the art cross-fades
+// and the quote fades out and back in with the new text.
+async function switchUptie(uptie) {
+    if (!viewedID || uptie === viewedUptie || !viewedID.looks[uptie]) {
+        return;
+    }
+    const id = viewedID;
+    const look = lookOf(id, uptie);
+    const token = ++swapToken;
+    viewedUptie = uptie;
+    chosenUptie.set(id, uptie);
+    updateUptieToggle(id);
+    updateEquipButton();
+    playLook(look); // inside the click, so the browser allows the audio
+    fullArt.classList.add("is-fading");
+    quoteText.classList.add("is-fading");
+    await Promise.all([preloadImage(look.image), wait(220)]);
+    if (token !== swapToken) {
+        return; // a newer switch took over
+    }
+    fullArt.src = look.image;
+    quoteText.textContent = look.quote;
+    fullArt.classList.remove("is-fading");
+    quoteText.classList.remove("is-fading");
+}
+for (const option of uptieOptions) {
+    option.addEventListener("click", () => {
+        void switchUptie(option.dataset.uptie === "base" ? "base" : "max");
+    });
+}
 // Left: full artwork. Right: name, quote, skill cards, voiceline + equip controls.
 function viewIDDetails(id) {
     viewedID = id;
+    viewedUptie = uptieFor(id);
+    swapToken++; // cancel any switch still in progress for the previous ID
     hideTooltip();
     mainMenu.hidden = true;
     idMenu.hidden = true;
     idViewer.hidden = false;
-    fullArt.src = id.image;
+    const look = lookOf(id, viewedUptie);
+    fullArt.classList.remove("is-fading");
+    quoteText.classList.remove("is-fading");
+    fullArt.src = look.image;
     fullArt.alt = id.idName;
     idSinnerName.textContent = id.sinner;
     applyRarity(idRarity, id.rarity);
+    idSeason.hidden = id.season === undefined;
+    idSeason.textContent = id.season === undefined ? "" : `Season ${id.season}`;
     idNameText.textContent = id.idName;
-    quoteText.textContent = id.quote;
+    quoteText.textContent = look.quote;
     renderSkills(id.skills);
     updateEquipButton();
-    voiceline.src = id.voiceline;
-    void voiceline.play().catch(() => { });
+    updateUptieToggle(id);
+    playLook(look);
 }
 //# sourceMappingURL=main.js.map

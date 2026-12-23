@@ -1,0 +1,16 @@
+IDs: 198   file operations: 1497 (1496 moves, 1 copies)
+YiSang     16 IDs   slugs: lcb, ds4, lce, mof, tpf, sa6, bl, spicebush, noir, heishou, index, ls3, solemn, fell, ring, wcorp
+Faust      16 IDs   slugs: lcb, lcr, wcorp, wh, zs4, bl, dawn, heishou, ring, index, ardor, regret, mcr, grips, sa4, se3
+Don        16 IDs   slugs: lcb, bl, lantern, ncorp, sa5, ce3, cs5, noir, heishou, index, love, manager, middle, tcorp, wcorp, wedge
+Ryoshu     16 IDs   slugs: lcb, yurodivy, lccb, ls4, sa6, hos, hongyuan, edgar, noir, heishou, kurokumo, faint, red, ncorp, rb, wcorp
+Meursault  16 IDs   slugs: lcb, dead, liu, middle, rosespanner, bl, cinq, dieci, heishou-pack-si-branch-adept, hornet, ncorp, prince, rcorp, ring, thumb, wcorp
+HongLu     17 IDs   slugs: lcb, fanghunt, hook, kurokumo, liu, wcorp, cinq, dieci, yurodivy, fullstop, noir, ring, kcorp, lord, rcorp, scorp, tingtang
+Heathcliff 17 IDs   slugs: lcb, multicrack, ncorp, seven, shi, fullstop, rouge, heishou, thumb, kurokumo, sunshower, middle, pequod, rcorp, wcorp, wild, oufi
+Ishmael    16 IDs   slugs: lcb, edgar, lccb, sloshing, shi, family, rouge, middle, jeong, kurokumo, lcd, liu, molar, pequod, rcorp, zwei
+Rodion     17 IDs   slugs: lcb, lccb, ncorp, tcorp, zwei, devyat, dieci, haute, heishou, thumb, kurokumo, liu, kod, princess, rcorp, ring, rosespanner
+Sinclair   18 IDs   slugs: lcb, red, jefe, molar, zweis, zweiw, bl, cinq, dawn, devyat, heishou, pinky, middle, night-drifter-of-the-drunken-palm, grip, rouge, thumb, wedge
+Outis      16 IDs   slugs: lcb, bl, cinq, gcorp, ring, barber, heishou, middle, lca, magic, molar, seven, tcorp, wcorp, wedge, butler
+Gregor     17 IDs   slugs: lcb, kurokumo, liu, rb, rosespanner, dawn, edgar, firefist, gcorp, rouge, heishou, lce, lamp, night, priest, twinhook, zwei
+
+Files shared by more than one ID/skill (copied):
+  IDs/YiSang/Icons/NCorp/Skill3.webp  ->  IDs/YiSang/fell/skills/skill3.webp
