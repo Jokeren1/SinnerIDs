@@ -3,6 +3,8 @@
     "slug": "lcb",
     "name": "LCB Sinner",
     "rarity": 1,
+    "released": "2023-02-27",
+    "season": 1,
     "max": { "quote": "It's Ryōshū. Shūre's nice to meet ya. ...Pft.", "voiceExt": "wav" },
     "skills": [
       { "slot": "skill1", "name": "Paint" },
@@ -15,6 +17,8 @@
     "slug": "yurodivy",
     "name": "District 20 Yurodivy Ryoshu",
     "rarity": 2,
+    "released": "2024-06-13",
+    "season": 4,
     "base": { "quote": "5 excavating screws for a pack of cigs? Sounds like you've got a screw loose yourself." },
     "max": { "quote": "Hmph, fine—record all you want. Just make sure to get all the blood splatters." },
     "skills": [
@@ -28,6 +32,8 @@
     "slug": "lccb",
     "name": "LCCB Assistant Manager",
     "rarity": 2,
+    "released": "2023-11-16",
+    "season": 3,
     "base": { "quote": "Ryōshū. I.A.L. Hm? This isn't standard comms protocol? Stop using acronyms? What, why? ...Because I'm a rookie...? Haah..." },
     "max": { "quote": "Acknowledge. This is Ryōshū. Reporting total unit annihilation... Huh. The radio's also dead. Finally... I can let loose." },
     "skills": [
@@ -41,6 +47,8 @@
     "slug": "ls4",
     "name": "Liu Assoc. South Section 4",
     "rarity": 2,
+    "released": "2024-03-07",
+    "season": 3,
     "base": { "quote": "Hmph. Did you wish to witness the art performed in a training room?" },
     "max": { "quote": "Section Director… Thought she was a useless loudmouth, but she taught me this particularly useful skill. Heh, I could use this as a finisher." },
     "skills": [
@@ -54,6 +62,8 @@
     "slug": "sa6",
     "name": "Seven Assoc. South Section 6",
     "rarity": 2,
+    "released": "2023-02-27",
+    "season": 1,
     "base": { "quote": "You... Have you seen the pinnacle of art? I'm here to find it.", "voiceExt": "wav" },
     "max": { "quote": "Hmph, I knew you would.", "voiceExt": "wav" },
     "skills": [
@@ -67,6 +77,8 @@
     "slug": "hos",
     "name": "Blade of the House of Spiders",
     "rarity": 3,
+    "released": "2026-05-14",
+    "season": 7,
     "base": { "quote": "I will take you to hell. If that's what it takes to burn and cut through the Nursefathers... Then yes, I will gladly become a bottomless pit for you to cast down every ugly secret you would rather forget and never see surfaced again. So come. There in its depths... await all of me from every path, waiting with our blades drawn to cut down all of you.", "voiceExt": "wav" },
     "max": { "quote": "I will cut down every one of you across every world... Scrape every last trace of you out of reality... And then, I alone will hold all that has been severed... It's nothing more than a return to a state of Arayashiki.", "voiceExt": "wav" },
     "skills": [
@@ -84,6 +96,8 @@
     "slug": "hongyuan",
     "name": "Drifting Blade of Hongyuan",
     "rarity": 3,
+    "released": "2025-12-04",
+    "season": 6,
     "base": { "quote": "What else remains for me to cut down when I have already failed the one I was meant to protect? Do you know? … Right, I didn't think so.", "voiceExt": "wav" },
     "max": { "quote": "I drift aimlessly with no lord to serve, yet still they insist on standing in my way… Hah. No doubt Daguanyuan knows it's the body in the grave that guides the tip of my spear.", "voiceExt": "wav" },
     "skills": [
@@ -97,6 +111,8 @@
     "slug": "edgar",
     "name": "Edgar Family Chief Butler",
     "rarity": 3,
+    "released": "2024-04-18",
+    "season": 4,
     "base": { "quote": "S.P.D. You call yourself a Butler? I'll demonstrate, so just shut up and watch. It's all about the Speed, Precision, and Decisiveness…" },
     "max": { "quote": "Very well. It's about time we put an end to this, Heathcliff. Because you're… my 'housekeeping chore' to take care of." },
     "skills": [
@@ -110,6 +126,8 @@
     "slug": "noir",
     "name": "Haute Couture::Le Noir Footwear",
     "rarity": 3,
+    "released": "2026-09-17",
+    "season": 8,
     "base": { "quote": "The number of legs that touch the ground is a symbol of divine providence in the Footwear Hall. So why should I, a One-leg, stoop to serve ignoble clientele who chase after every à la mode fad that passes by?", "voiceExt": "wav" },
     "max": { "quote": "Ever tried holding your entire body up on a single leg? If you can't comprehend the nobility behind this gait, then you're bound to trip and fall.", "voiceExt": "wav" },
     "skills": [
@@ -124,6 +142,8 @@
     "slug": "heishou",
     "name": "Heishou Pack - Mao Branch",
     "rarity": 3,
+    "released": "2025-03-20",
+    "season": 5,
     "base": { "quote": "I still have some time… to finish smoking this L.C.", "voiceExt": "wav" },
     "max": { "quote": "How does it feel, as the teeth of a beast you once trusted sink deep into your neck? Explain it slowly, and in detail. I won't rush.", "voiceExt": "wav" },
     "skills": [
@@ -137,6 +157,8 @@
     "slug": "kurokumo",
     "name": "Kurokumo Clan Wakashu",
     "rarity": 3,
+    "released": "2023-02-27",
+    "season": 1,
     "base": { "quote": "If it gets in my way... not even the shadows are safe from my blade.", "voiceExt": "wav" },
     "max": { "quote": "I'll show you the ultimate swordsmanship.", "voiceExt": "wav" },
     "skills": [
@@ -150,6 +172,8 @@
     "slug": "faint",
     "name": "Lobotomy E.G.O::Faint Aroma & Solitude",
     "rarity": 3,
+    "released": "2026-03-05",
+    "season": 7,
     "base": { "quote": "… To think that the fairy tale would wither into such an anticlimactic ending. Hah. Should've spared myself the trouble of hearing it out.", "voiceExt": "wav" },
     "max": { "quote": "If a single bolt won't pierce through it, then emptying the whole cylinder of this six-shooter gets the job done. *puff* See that? That's how you use an E.G.O weapon, amateurs.", "voiceExt": "wav" },
     "skills": [
@@ -165,6 +189,8 @@
     "slug": "red",
     "name": "Lobotomy E.G.O::Red Eyes & Penitence",
     "rarity": 3,
+    "released": "2024-09-05",
+    "season": 4,
     "base": { "quote": "I like this new look in your eyes. You've finally understood that I am *not* your prey." },
     "max": { "quote": "Ever seen an E.G.O this well-tamed? This multi-eyed one just feels so natural in my hand." },
     "skills": [
@@ -179,6 +205,8 @@
     "slug": "ncorp",
     "name": "N Corp. E.G.O::Contempy, Awe",
     "rarity": 3,
+    "released": "2025-09-11",
+    "season": 6,
     "base": { "quote": "Why don't you just die standing up? The freshness of your hideous gaze is… decaying by the second.", "voiceExt": "wav" },
     "max": { "quote": "You squalid thing. Without my touch, that abominable form is unable to change, unable to be hidden. So… scatter.", "voiceExt": "wav" },
     "skills": [
@@ -194,6 +222,8 @@
     "slug": "rb",
     "name": "R.B. Chef Cuisine",
     "rarity": 3,
+    "released": "2023-04-27",
+    "season": 1,
     "base": { "quote": "You here? Want a pie to snack on?", "voiceExt": "wav" },
     "max": { "quote": "Finally, I'm joining the Eight— This isn't about that? Tsk, not that interested then.", "voiceExt": "wav" },
     "skills": [
@@ -207,6 +237,8 @@
     "slug": "wcorp",
     "name": "W Corp. L3 Cleanup Agent",
     "rarity": 3,
+    "released": "2023-08-24",
+    "season": 2,
     "base": { "quote": "Absurd. Can't believe I'm relegated to B.S.", "voiceExt": "wav" },
     "max": { "quote": "Hmph. So you acknowledge my abilities. Then assign me to proper fieldwork, not babysitting.", "voiceExt": "wav" },
     "skills": [

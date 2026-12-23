@@ -3,6 +3,8 @@
     "slug": "lcb",
     "name": "LCB Sinner",
     "rarity": 1,
+    "released": "2023-02-27",
+    "season": 1,
     "max": { "quote": "Name's Heathcliff. Clobbering people is my specialty. 'Course, only when I fancy it.", "voiceExt": "wav" },
     "skills": [
       { "slot": "skill1", "name": "Bat Bash" },
@@ -15,6 +17,8 @@
     "slug": "multicrack",
     "name": "MultiCrack Office Fixer",
     "rarity": 2,
+    "released": "2024-08-08",
+    "season": 4,
     "base": { "quote": "Today's slow as shite, innit…?" },
     "max": { "quote": "Oi, hey… This one's dead! Really, did you seriously kick the bucket from getting a few holes punctured on your torso?" },
     "skills": [
@@ -28,7 +32,9 @@
     "slug": "ncorp",
     "name": "N Corp. Kleinhammer",
     "rarity": 2,
-    "base": { "quote": "Right, I—I am… Wait, you’re not the superior… What?", "voiceExt": "wav" },
+    "released": "2023-03-23",
+    "season": 1,
+    "base": { "quote": "Right, I—I am… Wait, you're not the superior… What?", "voiceExt": "wav" },
     "max": { "quote": "Me…? No, don't think I deserve to get all this… Not like I can refuse if you mean it.", "voiceExt": "wav" },
     "skills": [
       { "slot": "skill1", "name": "Gawky Nailing" },
@@ -41,6 +47,8 @@
     "slug": "seven",
     "name": "Seven Assoc. South Section 4",
     "rarity": 2,
+    "released": "2023-09-07",
+    "season": 2,
     "base": { "quote": "All evidence points to the conclusion that this case was... Agh, bloody hell, I almost had it! Wait a moment.", "voiceExt": "wav" },
     "max": { "quote": "Ah. Uh—huh. Hold that thought. I'm starting to connect the dots. ...Ahh, so that's how that happened... Right. We'll chat later. Uh—huh, cheers.", "voiceExt": "wav" },
     "skills": [
@@ -54,6 +62,8 @@
     "slug": "shi",
     "name": "Shi Assoc. South Section 5",
     "rarity": 2,
+    "released": "2023-02-27",
+    "season": 1,
     "base": { "quote": "Equal death to something or... Tch. Whatever, I'm here to wreck stuff.", "voiceExt": "wav" },
     "max": { "quote": "I can keep on butchering 'em 'til you tell me to stop!", "voiceExt": "wav" },
     "skills": [
@@ -67,6 +77,8 @@
     "slug": "fullstop",
     "name": "Full-Stop Office Fixer",
     "rarity": 3,
+    "released": "2025-01-09",
+    "season": 5,
     "base": { "quote": "Locked and loaded. Bullet type… Atelier Logic High Velocity Pulverisation Round. Right, then. Ready to fire.", "voiceExt": "wav" },
     "max": { "quote": "Oh bugger, they saw us! Fall back! I'll return fire…!", "voiceExt": "wav" },
     "skills": [
@@ -82,6 +94,8 @@
     "slug": "rouge",
     "name": "Haute Couture::Le Rouge King of Needleworks",
     "rarity": 3,
+    "released": "2026-10-29",
+    "season": 8,
     "base": { "quote": "Ohh, is that right, mate...? No soul in machine stitching, eh...? Right, I'll give you your bloody handmade! HANDMADE! BESPOKE! HAND-SEWN!!", "voiceExt": "wav" },
     "max": { "quote": "Pick stitch too obvious, you say?! I'll pick-stitch your bum!!!", "voiceExt": "wav" },
     "skills": [
@@ -96,6 +110,8 @@
     "slug": "heishou",
     "name": "Heishou Pack - You Branch Adept",
     "rarity": 3,
+    "released": "2025-11-20",
+    "season": 6,
     "base": { "quote": "Yesss...! Finally! Listen up, gamefowls! Get your talons out! We'll be fightin' the night away tonight, 'till there's no more feed left on the sand circle...!", "voiceExt": "wav" },
     "max": { "quote": "Learn to appreciate our silence in the morning, yeah? Roosters crow only when the lord holding our leash commands us to.", "voiceExt": "wav" },
     "skills": [
@@ -110,6 +126,8 @@
     "slug": "thumb",
     "name": "The House of Spiders: The Thumb Apprentice",
     "rarity": 3,
+    "released": "2026-06-25",
+    "season": 7,
     "base": { "quote": "… But she took me in and put a roof over my head. Fed me. Taught me this… bloody incredible swordfighting style—the sort a lowly vagrant like me would never have had the chance to learn. I know that. Shite, I know that, but… is this how the rest of my life's gonna go?", "voiceExt": "wav" },
     "max": { "quote": "In one-on-one duels, my Palermitan Style has the advantage.", "voiceExt": "wav" },
     "skills": [
@@ -125,6 +143,8 @@
     "slug": "kurokumo",
     "name": "Kurokumo Clan Wakashu",
     "rarity": 3,
+    "released": "2025-02-06",
+    "season": 5,
     "base": { "quote": "Is chatting politely in a circle all we're doing here? It's a gathering of Syndicates, dammit… When's the showdown anyway?" },
     "max": { "quote": "Hooah…! Anyone else lookin' for a thrashing?" },
     "skills": [
@@ -138,6 +158,8 @@
     "slug": "sunshower",
     "name": "Lobotomy E.G.O::Sunshower",
     "rarity": 3,
+    "released": "2023-06-08",
+    "season": 2,
     "base": { "quote": "...Go away. Don't bother poking at me.", "voiceExt": "wav" },
     "max": { "quote": "Go on and pretend to be nice all you want... I'll stay wary and suspicious of you until all technology is liberated.", "voiceExt": "wav" },
     "skills": [
@@ -151,6 +173,8 @@
     "slug": "middle",
     "name": "The Middle Big Brother",
     "rarity": 3,
+    "released": "2026-04-30",
+    "season": 7,
     "base": { "quote": "Hup! *sigh* Every bleedin' joint's stiff somethin' awful today... Wha? Your back givin' out, footstool? Ain't that rich? Well, then why'd you go narkin' us if you knew what was comin', eh?", "voiceExt": "wav" },
     "max": { "quote": "Memories are important, so remember this before you cough up the last breath you ain't keeping. Name's Heathcliff, a Big Brother of the Middle... the name of the one what's gonna exterminate the whole bloody lot o' you bastards!", "voiceExt": "wav" },
     "skills": [
@@ -165,6 +189,8 @@
     "slug": "pequod",
     "name": "The Pequod Harpooneer",
     "rarity": 3,
+    "released": "2023-12-07",
+    "season": 3,
     "base": { "quote": "This rope. Hold on tight. ... Or sink." },
     "max": { "quote": "It is time. Time to kill the Whale. To destroy the Whale-heart. Time to escape." },
     "skills": [
@@ -178,6 +204,8 @@
     "slug": "rcorp",
     "name": "R Corp. 4th Pack Rabbit",
     "rarity": 3,
+    "released": "2023-02-27",
+    "season": 1,
     "base": { "quote": "Hippity-hop... Out on a bop... The rabbit hops in. To smash it to bits!", "voiceExt": "wav" },
     "max": { "quote": "Alright, now that's what I like to see!", "voiceExt": "wav" },
     "skills": [
@@ -191,6 +219,8 @@
     "slug": "wcorp",
     "name": "W Corp. L4 Cleanup Agent - CCA",
     "rarity": 3,
+    "released": "2025-10-23",
+    "season": 6,
     "base": { "quote": "And the new lads're all dead… Yeah, had a feelin' soon as I clocked the monitorin' pad. Out of that Congested compartment, you lot—here comes L4 Cleanup Agent.", "voiceExt": "wav" },
     "max": { "quote": "Back off to the other compartment… This bastard's a stowaway.", "voiceExt": "wav" },
     "skills": [
@@ -204,6 +234,8 @@
     "slug": "wild",
     "name": "Wild Hunt",
     "rarity": 3,
+    "released": "2024-08-22",
+    "season": 4,
     "base": { "quote": "What kindled this flame of wrath that burns within me…? …No. It doesn't matter why it burns—what matters is that I am the ripping and tearing tempest that will bring about their ruin." },
     "max": { "quote": "The dawn of the promised banquet, the day of the hunt rises. I can feel it even at the tip of my hair... that the destruction of Wuthering Heights is nigh." },
     "skills": [
@@ -218,6 +250,8 @@
     "slug": "oufi",
     "name": "Öufi Assoc. South Section 3",
     "rarity": 3,
+    "released": "2024-03-21",
+    "season": 3,
     "base": { "quote": "Now, we will proceed to review the contract with mutual attendance of both parties. Let's not do anything stupid and waste each other's time, yeah?" },
     "max": { "quote": "That was your final warning. Now, as obstruction of contract execution has been observed, I am compelled to… beat the shite out of you all!" },
     "skills": [

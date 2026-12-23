@@ -3,6 +3,8 @@
     "slug": "lcb",
     "name": "LCB Sinner",
     "rarity": 1,
+    "released": "2023-02-27",
+    "season": 1,
     "max": { "quote": "Hiya~ I'm Rodya. I have a longer name, but that makes things look cold, so just stick with Rodya~", "voiceExt": "wav" },
     "skills": [
       { "slot": "skill1", "name": "Strike Down" },
@@ -15,6 +17,8 @@
     "slug": "lccb",
     "name": "LCCB Assistant Manager",
     "rarity": 2,
+    "released": "2023-02-27",
+    "season": 1,
     "base": { "quote": "Oh~ So it's you? You're the one who'll be bossing me around?", "voiceExt": "wav" },
     "max": { "quote": "A promotion at last? What's on the table? A raise? Transfer to the After Team? ...Neither? Phooey.", "voiceExt": "wav" },
     "skills": [
@@ -28,6 +32,8 @@
     "slug": "ncorp",
     "name": "N Corp. Mittelhammer",
     "rarity": 2,
+    "released": "2023-03-09",
+    "season": 1,
     "base": { "quote": "You've decided to use me at last…! Ufu, you certainly won't regret it.", "voiceExt": "wav" },
     "max": { "quote": "I swear, I swear to you! I will return this favor… Fuhu!", "voiceExt": "wav" },
     "skills": [
@@ -41,6 +47,8 @@
     "slug": "tcorp",
     "name": "T Corp. Class 2 Collection Staff",
     "rarity": 2,
+    "released": "2024-06-27",
+    "season": 4,
     "base": { "quote": "Haah… I can't believe I'm wasting my time on this gross-colored meat. Makes me wish I'd never seen color growing up." },
     "max": { "quote": "It's pointless to resist. I'll always be one step ahead of you because I'm pulling time from the future." },
     "skills": [
@@ -54,6 +62,8 @@
     "slug": "zwei",
     "name": "Zwei Assoc. South Section 5",
     "rarity": 2,
+    "released": "2023-07-13",
+    "season": 2,
     "base": { "quote": "Mm~ What nice weather. Right, so who needed my protection?", "voiceExt": "wav" },
     "max": { "quote": "It's good to be recognized~ Hm... Though, I'd prefer better pay for the missions~", "voiceExt": "wav" },
     "skills": [
@@ -67,6 +77,8 @@
     "slug": "devyat",
     "name": "Devyat' Assoc. North Section 3",
     "rarity": 3,
+    "released": "2024-09-19",
+    "season": 4,
     "base": { "quote": "Phew… Now that's enough rest. Let's keep on keeping on, everyone. And stay toasty~" },
     "max": { "quote": "Courier Trunk activation level 1… Alright, let's take care of this before it gets to 3!" },
     "skills": [
@@ -81,6 +93,8 @@
     "slug": "dieci",
     "name": "Dieci Assoc. South Section 4",
     "rarity": 3,
+    "released": "2023-09-21",
+    "season": 2,
     "base": { "quote": "Shhh...! Hey, eat this. Don't act surprised. Just put it in your mouth and chew—no need to thank me, fuhu.", "voiceExt": "wav" },
     "max": { "quote": "How'd it go again? With knowledge as my key... I shall continue to devote myself to the opening of the door.", "voiceExt": "wav" },
     "skills": [
@@ -94,6 +108,8 @@
     "slug": "haute",
     "name": "Haute Couture::Alteration Shop",
     "rarity": 3,
+    "released": "2026-09-24",
+    "season": 8,
     "base": { "quote": "Shoulder seams hanging a touch too low... hems of the arm a span too short. And that loose thread sticking out of your collar would look much cleaner snipped away. Fuhu~ Lots of work to be done, this customer. So, which part would you like to have altered first?", "voiceExt": "wav" },
     "max": { "quote": "Torn or burnt—bring the imperfect to me, and by my fingers they will be made whole. Even the unborn... and those drifting into sleep.", "voiceExt": "wav" },
     "skills": [
@@ -109,6 +125,8 @@
     "slug": "heishou",
     "name": "Heishou Pack - Si Branch",
     "rarity": 3,
+    "released": "2025-05-15",
+    "season": 6,
     "base": { "quote": "I did everything as I was told… I was fiercely loyal… so… why wasn't it me?", "voiceExt": "wav" },
     "max": { "quote": "Didya see that? Doubt ya did… A crooked snake whips faster than the speed of sound, you know.", "voiceExt": "wav" },
     "skills": [
@@ -122,6 +140,8 @@
     "slug": "thumb",
     "name": "The House of Spiders: The Thumb Nursefather",
     "rarity": 3,
+    "released": "2026-06-25",
+    "season": 7,
     "base": { "quote": "… I've already waited way past what anyone oughta put up with. And right when I thought I was finally getting my ass outta this goddamn cold, what happens? My Ticket turns into blank scrap paper, all because of that mongrel brat! Ha… Haha… Gimme a fucking break.", "voiceExt": "wav" },
     "max": { "quote": "Haha… Do you even have any idea who you forgot… what you threw away to get this far? From the first day her baby hands held a sword, all the way to the day she brought you here, I… You got any idea how I honed that Ticket of mine, day after day…? Ungrateful little bitch, how dare you forget my Ticket!", "voiceExt": "wav" },
     "skills": [
@@ -139,6 +159,8 @@
     "slug": "kurokumo",
     "name": "Kurokumo Clan Wakashu",
     "rarity": 3,
+    "released": "2023-02-27",
+    "season": 1,
     "base": { "quote": "I'm here to cut things. Be it people, flowing water, drifting clouds, or someone's heart.", "voiceExt": "wav" },
     "max": { "quote": "You aren't gonna make a difference by doing a street dweller like me extra favors. It's not like I'm here to stay... Still, I guess it's nice to get something.", "voiceExt": "wav" },
     "skills": [
@@ -152,6 +174,8 @@
     "slug": "liu",
     "name": "Liu Assoc. South Section 4 Director",
     "rarity": 3,
+    "released": "2024-03-07",
+    "season": 3,
     "base": { "quote": "Shopping is totally the greatest pastime in the world~ Okay! What do you wanna eat next?" },
     "max": { "quote": "Focus on a singular point. A single, determined strike against a sole point could hurt just as much as a spear or a sword. Even if you stab 'em bare-handed." },
     "skills": [
@@ -165,6 +189,8 @@
     "slug": "kod",
     "name": "Lobotomy E.G.O::The Sword Sharpened with Tears",
     "rarity": 3,
+    "released": "2025-07-17",
+    "season": 6,
     "base": { "quote": "All I had left was the hollow, weathered pride that I was the first one to manage you, and… you'd rather choose that kid…?", "voiceExt": "wav" },
     "max": { "quote": "I'm going to fight back with those tears and the constellations we extracted from you. It doesn't matter if I was your chosen one or not—I have to carry out the manager's orders.", "voiceExt": "wav" },
     "skills": [
@@ -182,6 +208,8 @@
     "slug": "princess",
     "name": "The Princess of La Manchaland",
     "rarity": 3,
+    "released": "2024-11-14",
+    "season": 5,
     "base": { "quote": "Welcome to the grand Carnival of La Manchaland. … Will you join us in this… eternal Parade?" },
     "max": { "quote": "The Parade will be… different tonight. The real Carnival begins now." },
     "skills": [
@@ -196,6 +224,8 @@
     "slug": "rcorp",
     "name": "R Corp. 4th Pack Reindeer",
     "rarity": 3,
+    "released": "2025-12-18",
+    "season": 6,
     "base": { "quote": "Uh… Hang on a sec. I just have to top the tree, and… whew, it's done! Isn't it pretty? … Huh?! We're setting off now?", "voiceExt": "wav" },
     "max": { "quote": "… Yeah, Merry Christmas to us all. Let there be blessings or whatever to all the poor souls working the holy night away.", "voiceExt": "wav" },
     "skills": [
@@ -209,6 +239,8 @@
     "slug": "ring",
     "name": "The Ring Fauvist Docent",
     "rarity": 3,
+    "released": "2026-04-16",
+    "season": 7,
     "base": { "quote": "I distinctly remember you people calling my work \"unrefined,\" \"savage\"... So why are ya having trouble looking away now? Look at you—it's like you're in love.", "voiceExt": "wav" },
     "max": { "quote": "Hear that? That's the feral melody of bones, all taken from different creatures, finally locking together. There—just a few tendons tugged, and it all clicks right into place, clean and snug... Hey, wait up. Are ya not even gonna pretend to hear me out before making a break for it? Well, if you don't wanna... Guess I'll just have to carve it into your bones instead. That tends to leave an unforgettable impression.", "voiceExt": "wav" },
     "skills": [
@@ -224,6 +256,8 @@
     "slug": "rosespanner",
     "name": "Rosespanner Workshop Rep",
     "rarity": 3,
+    "released": "2023-06-01",
+    "season": 2,
     "base": { "quote": "Hello, privet~ Presenting the rep of Rosespanner Workshop, I'm Rodya~", "voiceExt": "wav" },
     "max": { "quote": "Hm~? I'm already the rep, I don't see how I can get to a higher position~ Just get us more work instead!", "voiceExt": "wav" },
     "skills": [

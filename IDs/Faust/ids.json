@@ -3,6 +3,8 @@
     "slug": "lcb",
     "name": "LCB Sinner",
     "rarity": 1,
+    "released": "2023-02-27",
+    "season": 1,
     "max": { "quote": "It's Faust. A genius with whom you're lucky to cross paths even once in your life.", "voiceExt": "wav" },
     "skills": [
       { "slot": "skill1", "name": "Downward Slash" },
@@ -15,6 +17,8 @@
     "slug": "lcr",
     "name": "Lobotomy Corp. Remnant",
     "rarity": 2,
+    "released": "2023-02-27",
+    "season": 1,
     "base": { "quote": "This is Faust, a pleasure to meet you.", "voiceExt": "wav" },
     "max": { "quote": "I suppose I'll put forth some effort one more time.", "voiceExt": "wav" },
     "skills": [
@@ -28,6 +32,8 @@
     "slug": "wcorp",
     "name": "W Corp. L2 Cleanup Agent",
     "rarity": 2,
+    "released": "2023-02-27",
+    "season": 1,
     "base": { "quote": "Your problems... will be dealt with posthaste.", "voiceExt": "wav" },
     "max": { "quote": "I'm starting to get a good grasp of this place.", "voiceExt": "wav" },
     "skills": [
@@ -41,6 +47,8 @@
     "slug": "wh",
     "name": "Wuthering Heights Butler",
     "rarity": 2,
+    "released": "2024-04-04",
+    "season": 4,
     "base": { "quote": "Excuse me. Here is a cup of afternoon tea, courtesy of this house. Please, enjoy your time here." },
     "max": { "quote": "... Come this way, dear guests. For any and all uninvited guests, though we sincerely apologize for this impudence, we must ask you to immediately vacate the premises." },
     "skills": [
@@ -54,6 +62,8 @@
     "slug": "zs4",
     "name": "Zwei Assoc. South Section 4",
     "rarity": 2,
+    "released": "2023-08-10",
+    "season": 2,
     "base": { "quote": "Request received. This is Faust. Advancing to protection target location.", "voiceExt": "wav" },
     "max": { "quote": "Yes, indeed. It is only natural that greater responsibilities are assigned to finer agents. I look forward to working with you." },
     "skills": [
@@ -67,6 +77,8 @@
     "slug": "bl",
     "name": "Blade Lineage Salsu",
     "rarity": 3,
+    "released": "2024-02-22",
+    "season": 3,
     "base": { "quote": "A night before a battle is always so silent. Ah, and the moon has waxed full tonight, too.", "voiceExt": "wav" },
     "max": { "quote": "This is a good night to engage in a dance of blades. Particularly exquisite are the flowers blossoming from the tip of a moon-dipped blade. Why not go and appreciate the petals?", "voiceExt": "wav" },
     "skills": [
@@ -80,6 +92,8 @@
     "slug": "dawn",
     "name": "Dawn Office Fixer",
     "rarity": 3,
+    "released": "2026-07-09",
+    "season": 7,
     "base": { "quote": "Black needles. Symbols of an irregular, atypical pattern. Faust has surmised correctly. The architect of this incident... appears to have been that individual.", "voiceExt": "wav" },
     "max": { "quote": "Let us cut the conversation short, shall we? Herr Gregor, Sinclair... Let us proceed at once.", "artExt": "png", "portraitExt": "png", "voiceExt": "wav" },
     "skills": [
@@ -96,6 +110,8 @@
     "slug": "heishou",
     "name": "Heishou Pack - Mao Branch Adept",
     "rarity": 3,
+    "released": "2025-05-22",
+    "season": 6,
     "base": { "quote": "That answer will suffice, my lord.", "voiceExt": "wav" },
     "max": { "quote": "Your will is understood; that vision of righteousness shall swiftly be realized.", "voiceExt": "wav" },
     "skills": [
@@ -111,6 +127,8 @@
     "slug": "ring",
     "name": "The House of Spiders: The Ring Apprentice",
     "rarity": 3,
+    "released": "2026-04-02",
+    "season": 7,
     "base": { "quote": "Have you woken up, Fascia? Faust has been waiting—there is a new friend Faust wants to introduce to Fascia. How is it? Such a splendid piece of corpus our new friend has, yes?", "voiceExt": "wav" },
     "max": { "quote": "Focus your ears and listen. Listen to Fascia's heartbeat... this pulsating sound of life!", "voiceExt": "wav" },
     "skills": [
@@ -129,6 +147,8 @@
     "slug": "index",
     "name": "The Index Proselyte:【Paper Slip】",
     "rarity": 3,
+    "released": "2025-12-31",
+    "season": 7,
     "base": { "quote": "You may brood over curiosities regarding the Will of the Prescript, yet inquiry bears no weight in its execution. What is absolute can only be obeyed.", "voiceExt": "wav" },
     "max": { "quote": "A new Prescript has arrived: \"Behead seven dwellers of the Backstreets who resist when a blade touches their throat.\" The tally aligns—seven of you stand before me. I shall commence.", "voiceExt": "wav" },
     "skills": [
@@ -142,6 +162,8 @@
     "slug": "ardor",
     "name": "LCE E.G.O::Ardor Blossom Star",
     "rarity": 3,
+    "released": "2025-01-23",
+    "season": 5,
     "base": { "quote": "Subject's engagement threat level: moderately high. However, considering its self-destructive nature under specific circumstances… Ardor Blossom Moth final designation: WAW-5.", "voiceExt": "wav" },
     "max": { "quote": "Those enticed by the lapping flames will be incinerated without a trace.", "voiceExt": "wav" },
     "skills": [
@@ -156,6 +178,8 @@
     "slug": "regret",
     "name": "Lobotomy E.G.O::Regret",
     "rarity": 3,
+    "released": "2023-10-26",
+    "season": 2,
     "base": { "quote": "Starting work on Contained Abnormality T-01-54." }, 
     "max": { "quote": "Control Team Captain, Agent Faust. Commencing suppression of the Green Dawn Ordeal as per the Manager's orders." },
     "skills": [
@@ -169,6 +193,8 @@
     "slug": "mcr",
     "name": "MultiCrack Office Rep",
     "rarity": 3,
+    "released": "2024-08-08",
+    "season": 4,
     "base": { "quote": "While there are numerous deficiencies and points of failure to this plan, Faust will hone it into utter, unfailing perfection." },
     "max": { "quote": "The contract target has been taken care of. The meticulous preparation for this contract expedition has certainly borne fruit." },
     "skills": [
@@ -182,6 +208,8 @@
     "slug": "grips",
     "name": "The One Who Grips",
     "rarity": 3,
+    "released": "2023-03-23",
+    "season": 1,
     "base": { "quote": "Will you join me… in the great task to purify the abominable filth?", "voiceExt": "wav" },
     "max": { "quote": "Higher… Still higher! Let me advance… toward a purer body… Huhu!", "voiceExt": "wav" },
     "skills": [
@@ -195,6 +223,8 @@
     "slug": "sa4",
     "name": "Seven Assoc. South Section 4",
     "rarity": 3,
+    "released": "2023-09-07",
+    "season": 2,
     "base": { "quote": "Welcome. I will take your orders here.", "voiceExt": "wav" },
     "max": { "quote": "Yes, of course. You may call upon me at any time should the need arise. Unless it's tea time, that is.", "voiceExt": "wav" },
     "skills": [
@@ -208,6 +238,8 @@
     "slug": "se3",
     "name": "Shi Assoc. East Section 3",
     "rarity": 3,
+    "released": "2025-10-09",
+    "season": 6,
     "base": { "quote": "Rain pelts awake hearts, Alleyways puddle with steps; The rest is silence.", "voiceExt": "wav" },
     "max": { "quote": "Nock the arrow, pull, loose—it punches through the target, felling it. It is simple, manual labor with very little chance of error.", "voiceExt": "wav" },
     "skills": [

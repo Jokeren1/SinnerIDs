@@ -3,6 +3,8 @@
     "slug": "lcb",
     "name": "LCB Sinner",
     "rarity": 1,
+    "released": "2023-02-27",
+    "season": 1,
     "max": { "quote": "I'm Sinclair… Emil Sinclair. Oh, my number is, uhm… eleven.", "voiceExt": "wav" },
     "skills": [
       { "slot": "skill1", "name": "Downward Swing" },
@@ -15,6 +17,8 @@
     "slug": "red",
     "name": "Lobotomy E.G.O::Red Sheet",
     "rarity": 2,
+    "released": "2023-06-29",
+    "season": 2,
     "base": { "quote": "Ah... You've done it, you've... found me.", "voiceExt": "wav" },
     "max": { "quote": "For the liberation... I'll bear this, even if it's a curse.", "voiceExt": "wav" },
     "skills": [
@@ -28,6 +32,8 @@
     "slug": "jefe",
     "name": "Los Mariachis Jefe",
     "rarity": 2,
+    "released": "2023-02-27",
+    "season": 1,
     "base": { "quote": "Salutations... I've been told that this is... where I'll stir with entertainment.", "voiceExt": "wav" },
     "max": { "quote": "I'll repay you with merrier music.", "voiceExt": "wav" },
     "skills": [
@@ -41,6 +47,8 @@
     "slug": "molar",
     "name": "Molar Boatworks fixer",
     "rarity": 2,
+    "released": "2023-07-27",
+    "season": 2,
     "base": { "quote": "Mm... Are you here to get your boat fixed up? We'll take good care of it.", "voiceExt": "wav" },
     "max": { "quote": "The upgrade certainly improved the output... but it kinda feels redundant if all I'm doing with it is catching more crabs.", "voiceExt": "wav" },
     "skills": [
@@ -54,6 +62,8 @@
     "slug": "zweis",
     "name": "Zwei Assoc. South Section 6",
     "rarity": 2,
+    "released": "2023-02-27",
+    "season": 1,
     "base": { "quote": "I'll protect you with all I can, Manager! Oh, um... Don't go too far ahead...", "voiceExt": "wav" },
     "max": { "quote": "I'll work even harder! I'll be sure not to let you down.", "voiceExt": "wav" },
     "skills": [
@@ -67,6 +77,8 @@
     "slug": "zweiw",
     "name": "Zwei Assoc. West Section 3",
     "rarity": 2,
+    "released": "2024-10-10",
+    "season": 5,
     "base": { "quote": "We'll rescue the survivor like you requested, so… can you stop pointing that finger at me…?" },
     "max": { "quote": "Don't worry. You're my target… so I'll protect you no matter what." },
     "skills": [
@@ -80,6 +92,8 @@
     "slug": "bl",
     "name": "Blade Lineage Salsu",
     "rarity": 3,
+    "released": "2023-02-27",
+    "season": 1,
     "base": { "quote": "Tell me... What do I need to cut?", "voiceExt": "wav" },
     "max": { "quote": "I'll become a sharper blade.", "voiceExt": "wav" },
     "skills": [
@@ -93,6 +107,8 @@
     "slug": "cinq",
     "name": "Cinq Assoc. South Section 4 Director",
     "rarity": 3,
+    "released": "2023-12-21",
+    "season": 3,
     "base": { "quote": "O—oh, I'm sorry! W-was I too rough...?!" },
     "max": { "quote": "I'll show you impeccable focus. Though you will never see as I do." },
     "skills": [
@@ -106,6 +122,8 @@
     "slug": "dawn",
     "name": "Dawn Office Fixer",
     "rarity": 3,
+    "released": "2024-05-02",
+    "season": 4,
     "base": { "quote": "Sometimes I get hand tremors… I hope that doesn't make me look like a coward.", "voiceExt": "wav" },
     "max": { "quote": "No one's going to shed their tears on behalf of my sorrow.", "voiceExt": "wav" },
     "skills": [
@@ -123,6 +141,8 @@
     "slug": "devyat",
     "name": "Devyat' Assoc. North Section 3",
     "rarity": 3,
+    "released": "2024-11-28",
+    "season": 5,
     "base": { "quote": "I think I can lump this package with that one, and… let's see where this one's gotta go… W-why is the sorting process so complicated this time?" },
     "max": { "quote": "Ugh, I really hoped it wouldn't have to come to this, but I need to get there in time…! Poludnitsa, engage mode conversion!" },
     "skills": [
@@ -137,6 +157,8 @@
     "slug": "rouge",
     "name": "Haute Couture::The Crimson God of Le Rouge",
     "rarity": 3,
+    "released": "2026-10-15",
+    "season": 8,
     "base": { "quote": "Memories. Experiences. What could be the proof of \"me,\" I wonder? I've made the climb again to find the answer no one's been able to give me.", "voiceExt": "wav" },
     "max": { "quote": "At long last, the Buffet is served. We—I—shall devour this department store from foundation to apex, so that none among you shall ever scrape an empty plate again.", "voiceExt": "wav" },
     "skills": [
@@ -159,6 +181,8 @@
     "slug": "heishou",
     "name": "Heishou Pack - You Branch",
     "rarity": 3,
+    "released": "2025-08-28",
+    "season": 6,
     "base": { "quote": "The lord has finally permitted the roosters to crow. The time to exterminate the vermin infesting Hongyuan… has come.", "voiceExt": "wav" },
     "max": { "quote": "There's nothing unfair about the way you're going out. It's not bad luck or the lord's disfavor that killed you here today. It's your weakness.", "voiceExt": "wav" },
     "skills": [
@@ -172,6 +196,8 @@
     "slug": "pinky",
     "name": "The House of Spiders: The Pinky Apprentice",
     "rarity": 3,
+    "released": "2026-02-05",
+    "season": 7,
     "base": { "quote": "This lowly self of mine is yet to deserve the name of a Star. Until such a time arrives that I might inherit the title, I shall continue to be of service to my master and hone myself without end.", "voiceExt": "wav" },
     "max": { "quote": "A rare assignment my master has bestowed upon me. I shall treasure this chance, so as not to cast shame upon the Moonlit Azure Blade (月下靑刀) my master has imparted unto me.", "voiceExt": "wav" },
     "skills": [
@@ -186,6 +212,8 @@
     "slug": "middle",
     "name": "The Middle Little Brother",
     "rarity": 3,
+    "released": "2025-04-03",
+    "season": 5,
     "base": { "quote": "We crossed off everyone on the list for today, and… Alright, time to tell Big Brother we're all set to chase down those hair coupon thieves." },
     "max": { "quote": "Aha… Yeah, yeah. Pipe down, one at a time. Where's Big Brother headed to again?" },
     "skills": [
@@ -199,6 +227,8 @@
     "slug": "night",
     "name": "Night Drifter of the Drunken Palm",
     "rarity": 3,
+    "released": "2026-12-10",
+    "season": 8,
     "base": { "quote": "Easy, friend, no need for the sour face. Surely this old soul isn't the only poor, ragged drifter come to leech some liquor at this party.", "voiceExt": "wav" },
     "max": { "quote": "He emerges with a sole liquor bottle in hand, only to fade into the nightly shadow... And so the world has seen fit to name him Night Drifter of the Drunken Palm.", "voiceExt": "wav" },
     "skills": [
@@ -214,6 +244,8 @@
     "slug": "grip",
     "name": "The One Who Shall Grip",
     "rarity": 3,
+    "released": "2023-05-04",
+    "season": 1,
     "base": { "quote": "Everything—I'll burn it all... and my whole disgusting life, too.", "voiceExt": "wav" },
     "max": { "quote": "This doesn't really feel special. I have... always had talent... as the chosen one.", "voiceExt": "wav" },
     "skills": [
@@ -227,6 +259,8 @@
     "slug": "thumb",
     "name": "The Thumb East Soldato II",
     "rarity": 3,
+    "released": "2025-06-19",
+    "season": 6,
     "base": { "quote": "I listen carefully to every order I'm given. I… just look to the ground to not risk staring at my superiors straight in their eyes.", "voiceExt": "wav" },
     "max": { "quote": "Daring to breathe when you haven't even followed the underboss's command? Now that's quite discourteous.", "voiceExt": "wav" },
     "skills": [
@@ -240,6 +274,8 @@
     "slug": "wedge",
     "name": "Wedge Office Fixer",
     "rarity": 3,
+    "released": "2026-11-12",
+    "season": 8,
     "base": { "quote": "'Twas my spear that skewered the foe's throat last! Surely that kill is mine to claim? That leaves thee with two, young Sinclair. Fair's fair. What kind of logic is that? We both ran that one through—so that's two and a half each. Seriously, how do you say that with a straight face?", "voiceExt": "wav" },
     "max": { "quote": "Hey, don't glare at us now. We just poked you to make sure. Heh heh, I had heard that thou wert supposed to be \"nice\"—I expect naught else but the maximum generosity from thee!", "voiceExt": "wav" },
     "skills": [

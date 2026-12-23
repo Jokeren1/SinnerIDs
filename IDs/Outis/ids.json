@@ -2,7 +2,9 @@
   {
     "slug": "lcb",
     "name": "LCB Sinner",
-    "rarity": 2,
+    "rarity": 1,
+    "released": "2023-02-27",
+    "season": 1,
     "max": { "quote": "My name is Outis. I hope you'll remember it well.", "voiceExt": "wav" },
     "skills": [
       { "slot": "skill1", "name": "Pulled Blade" },
@@ -15,6 +17,8 @@
     "slug": "bl",
     "name": "Blade Lineage Salsu",
     "rarity": 2,
+    "released": "2023-02-27",
+    "season": 1,
     "base": { "quote": "I've followed the flow to this place, and I'll cut down all that impedes it.", "voiceExt": "wav" },
     "max": { "quote": "If you so wish... I shall serve you.", "voiceExt": "wav" },
     "skills": [
@@ -28,6 +32,8 @@
     "slug": "cinq",
     "name": "Cinq Assoc. South Section 4",
     "rarity": 2,
+    "released": "2023-12-21",
+    "season": 3,
     "base": { "quote": "Now, accept the duel. Or flee like the dirty coward you are." },
     "max": { "quote": "Yes, it is an honor to be acknowledged by you. I will not disappoint." },
     "skills": [
@@ -41,6 +47,8 @@
     "slug": "gcorp",
     "name": "G Corp. Head Manager",
     "rarity": 2,
+    "released": "2023-02-27",
+    "season": 1,
     "base": { "quote": "As of this moment, anyone who frowns at me will be dishonorably discharged.", "voiceExt": "wav" },
     "max": { "quote": "Salutations. I shall do my utmost to serve.", "voiceExt": "wav" },
     "skills": [
@@ -54,6 +62,8 @@
     "slug": "ring",
     "name": "The Ring Pointillist Student",
     "rarity": 2,
+    "released": "2024-05-16",
+    "season": 4,
     "base": { "quote": "You're getting an 'F', end of story. No, I don't accept appeals." },
     "max": { "quote": "Do you understand the allure of contours of light and shadow? The beauty born from countless collections of dots? No? Then allow me to enlighten you." },
     "skills": [
@@ -67,6 +77,8 @@
     "slug": "barber",
     "name": "The Barber of La Manchaland",
     "rarity": 3,
+    "released": "2024-10-17",
+    "season": 5,
     "base": { "quote": "Welcome. I'll show you what it means to really 'dress up'… You may look forward to it." },
     "max": { "quote": "How are the preparations for the Parade going? Costumes? Stage prop? Haah… you lazy bums. I will take over the final review of the preparations!" },
     "skills": [
@@ -80,6 +92,8 @@
     "slug": "heishou",
     "name": "Heishou Pack - Mao Branch",
     "rarity": 3,
+    "released": "2025-03-20",
+    "season": 5,
     "base": { "quote": "The hare has no name. I am nothing but an animal lurking in the shadows.", "voiceExt": "wav" },
     "max": { "quote": "Your foe has been eliminated. To where must I hop next?", "voiceExt": "wav" },
     "skills": [
@@ -93,6 +107,8 @@
     "slug": "middle",
     "name": "The House of Spiders: The Middle Nursefather",
     "rarity": 3,
+    "released": "2026-05-28",
+    "season": 7,
     "base": { "quote": "Kiddo, remember what Mama told you? You ever find anything you don't like, you can talk to me about it!", "voiceExt": "wav" },
     "max": { "quote": "... Good girl!", "voiceExt": "wav" },
     "skills": [
@@ -122,6 +138,8 @@
     "slug": "lca",
     "name": "LCA Udjat Vanguard Team 3 Leader",
     "rarity": 3,
+    "released": "2025-12-31",
+    "season": 7,
     "base": { "quote": "EM interceptor… faulty. Emergency shielding alloy… faulty. Rifle pressure regulator… hah. Faulty.", "voiceExt": "wav" },
     "max": { "quote": "Udjat Khamsa, Sitta, maneuver to our left with me. Udjat Talata, Ashara, circumnavigate the building to its back entrance. Remaining units, hold this position. Maintain pressure at will on the target.", "voiceExt": "wav" },
     "skills": [
@@ -135,6 +153,8 @@
     "slug": "magic",
     "name": "Lobotomy E.G.O::Magic Bullet",
     "rarity": 3,
+    "released": "2024-01-11",
+    "season": 3,
     "base": { "quote": "Don't step into my line of fire. Unless you'd like to be made a target of the Devil's Bullet, that is.", "voiceExt": "wav" },
     "max": { "quote": "I remember the day when it offered me the contract.", "voiceExt": "wav" },
     "skills": [
@@ -148,6 +168,8 @@
     "slug": "molar",
     "name": "Molar Office Fixer",
     "rarity": 3,
+    "released": "2023-09-14",
+    "season": 2,
     "base": { "quote": "Ah... What is it? Slowly, I've got a hell of a hangover.", "voiceExt": "wav" },
     "max": { "quote": "Do I really need to get involved in this...? But since you're asking nicely, sure.", "voiceExt": "wav" },
     "skills": [
@@ -161,6 +183,8 @@
     "slug": "seven",
     "name": "Seven Assoc. South Section 6 Director",
     "rarity": 3,
+    "released": "2023-04-06",
+    "season": 1,
     "base": { "quote": "Hm, it's Outis. What brings you here?", "voiceExt": "wav" },
     "max": { "quote": "This means more fieldwork for me, doesn't it... Well, fine. I won't turn down additional experience.", "voiceExt": "wav" },
     "skills": [
@@ -174,6 +198,8 @@
     "slug": "tcorp",
     "name": "T Corp. Class 3 VDCU Staff",
     "rarity": 3,
+    "released": "2025-07-31",
+    "season": 6,
     "base": { "quote": "You have thirty-one T Corp. central clock tower seconds to present your defense. No additional time will be allocated.", "voiceExt": "wav" },
     "max": { "quote": "You made me drop my hat… impressive. T-3 Repossessor Model - Mace, engage max activation.", "voiceExt": "wav" },
     "skills": [
@@ -187,6 +213,8 @@
     "slug": "wcorp",
     "name": "W Corp. L3 Cleanup Captain",
     "rarity": 3,
+    "released": "2024-07-25",
+    "season": 4,
     "base": { "quote": "Commencing train cleanup mission. Let's bring those passengers back to their seats." },
     "max": { "quote": "The homeward journey is…! Agh… it's still tumultuous." },
     "skills": [
@@ -200,6 +228,8 @@
     "slug": "wedge",
     "name": "Wedge Office Rep",
     "rarity": 3,
+    "released": "2026-11-12",
+    "season": 8,
     "base": { "quote": "That old friend left me with quite the troublesome little fellow...", "voiceExt": "wav" },
     "max": { "quote": "Rather generous with your intel, aren't you? An unwise habit when facing a hunter of the City. There are no more possible scenarios left to calculate—just a swift, sure thrust to stab you through.", "voiceExt": "wav" },
     "skills": [
@@ -217,6 +247,8 @@
     "slug": "butler",
     "name": "Wuthering Heights Chief Butler",
     "rarity": 3,
+    "released": "2024-03-28",
+    "season": 4,
     "base": { "quote": "Did you make sure to clean the dirt from your boots? I implore you to not touch a single thing, even furniture, in this manor without my explicit permission.", "voiceExt": "wav" },
     "max": { "quote": "Ah, a gift from the Mistress of the manor. I most graciously accept her offering.", "voiceExt": "wav" },
     "skills": [

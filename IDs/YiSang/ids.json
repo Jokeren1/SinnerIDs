@@ -3,6 +3,8 @@
     "slug": "lcb",
     "name": "LCB Sinner",
     "rarity": 1,
+    "released": "2023-02-27",
+    "season": 1,
     "max": { "quote": "I am Yi Sang. My name is all I have to say.", "voiceExt": "wav" },
     "skills": [
       { "slot": "skill1", "name": "Deflect" },
@@ -15,6 +17,8 @@
     "slug": "ds4",
     "name": "Dieci Assoc. South Section 4",
     "rarity": 2,
+    "released": "2024-01-25",
+    "season": 3,
     "base": { "quote": "I am Yi Sang. Please remain silent, as you find yourself at the temple of knowledge." },
     "max": { "quote": "Is that so... Then I must not grow complacent with my studies. I shall persevere." },
     "skills": [
@@ -28,6 +32,8 @@
     "slug": "lce",
     "name": "LCE E.G.O::Lantern",
     "rarity": 2,
+    "released": "2025-01-23",
+    "season": 5,
     "base": { "quote": "Ah, rest awhile here, dear fellow. … And now that you are indeed here, will you assist me in organizing this experiment data? Ah! Abscond from here you will not, for there is no escape until this work is complete.", "voiceExt": "wav"},
     "max": { "quote": "Ah, may I ask you to continue this pretense that you are yet to spy myy location? The escpaed Abnormality will soon find interest in me and approach... and I shall smite it with a single swing of this hammer.", "voiceExt": "wav" },
     "skills": [
@@ -41,6 +47,8 @@
     "slug": "mof",
     "name": "Molar Office Fixer",
     "rarity": 2,
+    "released": "2023-09-14",
+    "season": 2,
     "base": { "quote": "Alas, it appears that we must involve ourselves in this matter.", "voiceExt": "wav" },
     "max": { "quote": "Hm. This is quite the responsibility. I shall try my best to live up to your expectations.", "voiceExt": "wav" },
     "skills": [
@@ -54,6 +62,8 @@
     "slug": "tpf",
     "name": "The Pequod First Mate",
     "rarity": 2,
+    "released": "2023-12-07",
+    "season": 3,
     "base": { "quote": "You may call me Yi Sang. I am the first mate of the Pequod." }, 
     "max": { "quote": "Thus I must step up to the occasion, then...! Very well. Wield the harpoon I shall!" },
     "skills": [
@@ -67,6 +77,8 @@
     "slug": "sa6",
     "name": "Seven Assoc. South Section 6",
     "rarity": 2,
+    "released": "2023-02-27",
+    "season": 1,
     "base": { "quote": "You need not hide any secrets from me.", "voiceExt": "wav" }, 
     "max": { "quote": "It was as I expected.", "voiceExt": "wav" },
     "skills": [
@@ -80,6 +92,8 @@
     "slug": "bl",
     "name": "Blade Lineage Salsu",
     "rarity": 3,
+    "released": "2023-02-27",
+    "season": 1,
     "base": { "quote": "I know of the ways to cut through a heart with elegance and eccentricity.", "voiceExt": "wav" }, 
     "max": { "quote": "I shall stay by your side until my sword breaks.", "voiceExt": "wav" },
     "skills": [
@@ -93,6 +107,8 @@
     "slug": "spicebush",
     "name": "Effloresced E.G.O::SpiceBush",
     "rarity": 3,
+    "released": "2023-06-15",
+    "season": 2,
     "base": { "quote": "Welcome. Now what does your heart say... about what you see of my heart?", "voiceExt": "wav" }, 
     "max": { "quote": "Now... Behold. These flowers are in full glory. Once all these flowers have been stained red... that shall be when 'I' bloom as well.", "voiceExt": "wav" },
     "skills": [
@@ -106,6 +122,8 @@
     "slug": "noir",
     "name": "Haute Couture::Le Noir B3F Drying Room",
     "rarity": 3,
+    "released": "2026-11-26",
+    "season": 8,
     "base": { "quote": "Forbidden are we to take refuge from the sun 'neath the membrane of an umbrella, lest one mistake the duties of the rainshade for those of a sunshade. InstructingRefrainmentFromIndependentToils.", "voiceExt": "wav" }, 
     "max": { "quote": "ThriceDescendedSubterraneanTetragon. We are within a square made from the model of a square made as a model; thus, you are subject to oversight and control mine.", "voiceExt": "wav" },
     "skills": [
@@ -120,6 +138,8 @@
     "slug": "heishou",
     "name": "Heishou Pack - Wu Branch Adept Yi Sang",
     "rarity": 3,
+    "released": "2025-08-28",
+    "season": 6,
     "base": { "quote": "His Majesty's Hongyuan converges with your vision for Hongyuan at its culmination, young Miss. I intend to realize your dream that has failed to bloom, though his path be riddled with bloodshed. Thus, young Miss… please… never forgive this wretched guard of yours.", "voiceExt": "wav" }, 
     "max": { "quote": "Ride, beating of hooves. Rise, grains of sang. Ring, cries of war. Rest, for your flight shall meet a dead end. Thus I felled the rogue rebel as His Majesty has commanded- then, Hongyuan, march on... without fear.", "voiceExt": "wav" },
     "skills": [
@@ -134,6 +154,8 @@
     "slug": "index",
     "name": "The House of Spiders: The Index Nursefather",
     "rarity": 3,
+    "released": "2026-02-19",
+    "season": 7,
     "base": { "quote": "A life wherein one is granted not choices to make, but instead, choices made… *beep* Hah. Would that my darling daughter, too, could have felt the mirth that colors such a life.", "voiceExt": "wav" }, 
     "max": { "quote": "*beep* \"Lance the heart and hang upside-down.\" *beep* \"Peck away with a sword and gnaw.\" *beep* ... There is no cause for you to harbor resentment. Your death... must itself have been ordainged by the Prescript's pleasure.", "voiceExt": "wav" },
     "skills": [
@@ -145,9 +167,27 @@
     ]
   },
   {
+    "slug": "dimension",
+    "name": "LCE E.G.O::Dimension Shredder",
+    "rarity": 3,
+    "released": "2026-07-23",
+    "season": 7,
+    "base": { "quote": "Ah… your generosity is most appreciated—my taste buds shall find much delight in this morsel. … Should I convey unto you that I have shamelessly reconsidered my attendance for this \"team dinner\" I had so abashedly refused, might you… tolerate my presence thither?", "voiceExt": "wav" },
+    "max": { "quote": "I have delved into a multitude of dimensions to return, and yet…", "voiceExt": "wav" },
+    "skills": [
+      { "slot": "skill1", "name": "Dimensional Slice" },
+      { "slot": "skill2", "name": "Consecutive Dimensional Slice" },
+      { "slot": "skill3", "name": "Rip Space" },
+      { "slot": "skill3-2", "name": "Four-dimensional Refraction Time Series Severance" },
+      { "slot": "defense", "name": "Sidestep" }
+    ]
+  },
+  {
     "slug": "ls3",
     "name": "Liu Assoc. South Section 3",
     "rarity": 3,
+    "released": "2025-02-20",
+    "season": 5,
     "base": { "quote": "Such bustle and busyness this place harbors… Haah, why is it that my fellows find it to be of great difficulty to leave me be in my room?" }, 
     "max": { "quote": "It is unpleasant business to have noise compounded with bustle; I shall bring calm and silence to my presence." },
     "skills": [
@@ -161,6 +201,8 @@
     "slug": "solemn",
     "name": "Lobotomy E.G.O::Solemn Lament",
     "rarity": 3,
+    "released": "2024-09-05",
+    "season": 4,
     "base": { "quote": "Well do I understand your sentiment on death. Why not lay rest to the impulses in your heart for a moment and converse with me more?" }, 
     "max": { "quote": "It is a heavy gift that I shoulder; a twain of wayward souls in each of my palms, fingers held ever-closer. Where lies out destination now?" },
     "skills": [
@@ -174,6 +216,8 @@
     "slug": "fell",
     "name": "N Corp. E.G.O::Fell Bullet",
     "rarity": 3,
+    "released": "2025-07-03",
+    "season": 6,
     "base": { "quote": "They would point and jeer at the rags splattered with the blood of fellowship. The fools; only I can grasp the highest degree of tragedy upon this earth.", "voiceExt": "wav" }, 
     "max": { "quote": "Are we to embark on a mission? How many shall accompany us? Mm. I ask, for I must count my bullets ere it begins.", "voiceExt": "wav" },
     "skills": [
@@ -187,6 +231,8 @@
     "slug": "ring",
     "name": "The Ring Pointillist Student",
     "rarity": 3,
+    "released": "2024-05-16",
+    "season": 4,
     "base": { "quote": "Will you rekindle the inspiration within me anew? If not… then I can't say that I am terribly interested." }, 
     "max": { "quote": "Aha, you wished to watch as I evaluated them? Come hither; allow me to guide you to those that are worth viewing." },
     "skills": [
@@ -200,6 +246,8 @@
     "slug": "wcorp",
     "name": "W Corp. L3 Cleanup Agent",
     "rarity": 3,
+    "released": "2023-11-09",
+    "season": 2,
     "base": { "quote": "I prefer to not be disturbed during my morning commute... What is it?" }, 
     "max": { "quote": "You insinuate that I am rather capable? ... Very well. ...I would appreciate it if you would take note of my teaching abilities also." },
     "skills": [
